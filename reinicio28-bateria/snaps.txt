@@ -1,0 +1,9 @@
+SNAP inicio 04:12:32 vram_MB=1502 ws=159 ws_rss_MB=532
+SNAP tras-tanda 04:17:07 vram_MB=1530 ws=159 ws_rss_MB=532
+SNAP tras-pantallas 04:17:32 vram_MB=1561 ws=159 ws_rss_MB=532
+SNAP tras-hdr 04:34:50 vram_MB=1591 ws=159 ws_rss_MB=182
+SNAP tras-video 04:35:19 vram_MB=1546 ws=159 ws_rss_MB=182
+SNAP tras-vulkan 04:35:24 vram_MB=1546 ws=159 ws_rss_MB=182
+SNAP tras-apps 04:37:17 vram_MB=1542 ws=159 ws_rss_MB=240
+SNAP tras-hz 04:37:38 vram_MB=1531 ws=159 ws_rss_MB=241
+SNAP tras-dpms 04:38:05 vram_MB=1586 ws=159 ws_rss_MB=242

@@ -1,0 +1,5 @@
+2026-12-25 04:37:42.536 Df kernel[0:756] (NVGFramebuffer) NVGFB: power state 1
+2026-12-25 04:37:42.598 Df kernel[0:756] (NVGFramebuffer) NVGFB: DPMS off: ok
+2026-12-25 04:37:52.449 Df kernel[0:756] (NVGFramebuffer) NVGFB: power state 2
+2026-12-25 04:37:52.516 Df kernel[0:756] (NVGFramebuffer) NVGFB: DPMS on: ok
+2026-12-25 04:37:54.019 Df kernel[0:20a] (NVGFramebuffer) NVGFB: flip_ext #104128: head 0 mem <private> 1920x1080 pitch 7680 format 5 layout 1 sem 0x0/0/0 -> 0 (ok), flipResult 0, surface <private>, mode 1920x1080

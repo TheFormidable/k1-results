@@ -1,0 +1,9 @@
+/Users/ike/xnu-nvg-work/privado/bateria28/pantallas.png 1275870
+/Users/ike/xnu-nvg-work/privado/bateria28/hdr-despues.png 1513225
+/Users/ike/xnu-nvg-work/privado/bateria28/app-Chess.png 2119255
+/Users/ike/xnu-nvg-work/privado/bateria28/app-Maps.png 1700751
+/Users/ike/xnu-nvg-work/privado/bateria28/app-Freeform.png 1203045
+/Users/ike/xnu-nvg-work/privado/bateria28/app-Calculator.png 1645937
+/Users/ike/xnu-nvg-work/privado/bateria28/app-Weather.png 1995789
+/Users/ike/xnu-nvg-work/privado/bateria28/app-Font_Book.png 1608149
+/Users/ike/xnu-nvg-work/privado/bateria28/dpms-despues.png 1511195

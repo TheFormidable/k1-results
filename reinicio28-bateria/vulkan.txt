@@ -1,0 +1,8 @@
+sí: /usr/local/share/vulkan/icd.d/xnu-nvg_icd.json
+sí: /Library/GPUBundles/libnvg_vkapps.dylib
+sí: /Library/GPUBundles/xnu-nvg-vk/libvulkan.1.dylib
+sí: /Library/GPUBundles/xnu-nvg-vk/libnvg_vkredirect.dylib
+sí: /Library/LaunchAgents/com.theformidable.xnu-nvg.vkredirect.plist
+DYLD_INSERT_LIBRARIES de la sesión: /Library/GPUBundles/xnu-nvg-vk/libnvg_vkredirect.dylib
+INPROC_SMOKE FAIL exports
+rc=2

@@ -1,0 +1,5 @@
+inicio id 2 99.63 Hz
+a 60.00 Hz: err 0, 0.6 s, ahora id 1 60.00
+a 84.88 Hz: err 0, 0.5 s, ahora id 3 84.88
+a 59.88 Hz: err 0, 0.5 s, ahora id 4 59.88
+a 99.63 Hz: err 0, 0.5 s, ahora id 2 99.63

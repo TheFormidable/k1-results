@@ -1,0 +1,2 @@
+2026-12-25 04:34:22.246 Df kernel[0:33b] (NVGFramebuffer) NVGFB: color: asked and accepted bpc 10 format 0 vibrance 0
+2026-12-25 04:34:42.356 Df kernel[0:33b] (NVGFramebuffer) NVGFB: color: asked and accepted bpc 10 format 0 vibrance 0

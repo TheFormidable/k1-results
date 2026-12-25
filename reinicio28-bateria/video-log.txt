@@ -1,0 +1,13 @@
+2026-12-25 04:34:54.940 Df screencapture[33417:200e4] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal: video: H.264/HEVC decoder registered in screencapture: 0
+2026-12-25 04:34:55.044 Df screencapture[33417:200e4] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal: video: encoders registered in screencapture: 0
+2026-12-25 04:35:01.056 Df avconvert[33423:20165] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal: video: H.264/HEVC decoder registered in avconvert: 0
+2026-12-25 04:35:01.143 Df avconvert[33423:20165] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal: video: encoders registered in avconvert: 0
+2026-12-25 04:35:04.015 Df avconvert[33425:20199] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal: video: H.264/HEVC decoder registered in avconvert: 0
+2026-12-25 04:35:04.108 Df avconvert[33425:20199] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal: video: encoders registered in avconvert: 0
+2026-12-25 04:35:09.013 Df avconvert[33434:20232] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal: video: H.264/HEVC decoder registered in avconvert: 0
+2026-12-25 04:35:09.105 Df avconvert[33434:20232] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal: video: encoders registered in avconvert: 0
+2026-12-25 04:35:10.028 Df VTEncoderXPCService[33435:20252] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal: device parked for VTEncoderXPCService: the Vulkan device is made with the first GPU work
+2026-12-25 04:35:10.030 Df VTEncoderXPCService[33435:20252] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal: pipeline cache /var/folders/ft/c0d6vz3j5r38j9ht3zzq7sjw0000gn/C/com.theformidable.nvgmetal/pipelines/com.apple.coremedia.videoencoder/95f201141bf067af93a728e1487e7094392945e2bc695e694fc9329acc884648: 0 KiB
+2026-12-25 04:35:10.030 Df VTEncoderXPCService[33435:20252] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal: device NVIDIA GeForce RTX 5050 on accelerator port 16899 (registry id 0x100000418) for VTEncoderXPCService: 8151 MiB VRAM, keys /var/folders/ft/c0d6vz3j5r38j9ht3zzq7sjw0000gn/C/com.theformidable.nvgmetal/s3keys.bin, compute layout measured, graphics layout measured
+2026-12-25 04:35:13.990 Df avconvert[33439:20286] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal: video: H.264/HEVC decoder registered in avconvert: 0
+2026-12-25 04:35:14.084 Df avconvert[33439:20286] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal: video: encoders registered in avconvert: 0

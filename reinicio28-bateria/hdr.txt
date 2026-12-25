@@ -1,0 +1,6 @@
+Ahora: HDR apagado, modo 1920x1080 99.63 Hz
+encender: código -1701838623
+Con HDR: HDR encendido, modo 1920x1080 99.63 Hz
+Encendido. Mira el monitor y pulsa Enter para apagarlo (se apaga solo a los 5 minutos).
+apagar: código -1701838623
+Restaurado: HDR apagado, modo 1920x1080 99.63 Hz
