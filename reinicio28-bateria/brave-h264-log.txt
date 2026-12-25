@@ -1,0 +1,680 @@
+2026-12-25 05:16:23.573 Df Brave Browser[40276:7807a] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal: env NVG_CRASH_LOG=1 from /Users/Shared/xnu-nvg/env.txt (already set: kept)
+2026-12-25 05:16:23.573 Df Brave Browser[40276:7807a] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal: env NVG_HANG_TRACE=Claude Helper from /Users/Shared/xnu-nvg/env.txt (already set: kept)
+2026-12-25 05:16:23.573 Df Brave Browser[40276:7807a] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal: crash log on (NVG_CRASH_LOG=1): SIGSEGV/SIGBUS/SIGILL/SIGFPE/SIGABRT/SIGTRAP backtraces go to the unified log
+2026-12-25 05:16:24.179 Df Brave Browser[40276:7813f] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade: the 96 calls before (a refusal):
+2026-12-25 05:16:24.179 Df Brave Browser[40276:7813f] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   NVG_CONTROL_GENERIC cmd=0x20801701 object=0xbfef0301 native=0xbfef0301 size=16 rc=0 status=0x0
+2026-12-25 05:16:24.179 Df Brave Browser[40276:7813f] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xbfef0301 cmd=0x20801701 size=16 status=0x0
+2026-12-25 05:16:24.179 Df Brave Browser[40276:7813f] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xbfef0300 cmd=0x800292 size=804 status=0x0
+2026-12-25 05:16:24.179 Df Brave Browser[40276:7813f] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xbfef0073 cmd=0x730101 size=2 status=0x0
+2026-12-25 05:16:24.179 Df Brave Browser[40276:7813f] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xbfef0073 cmd=0x730101 size=2 status=0x0
+2026-12-25 05:16:24.179 Df Brave Browser[40276:7813f] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xbfef0301 cmd=0x20800403 size=8 status=0x0
+2026-12-25 05:16:24.179 Df Brave Browser[40276:7813f] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   ioctl fd=10 0xc04846d2 ok
+2026-12-25 05:16:24.179 Df Brave Browser[40276:7813f] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   ioctl fd=10 0xc90046c8 ok
+2026-12-25 05:16:24.179 Df Brave Browser[40276:7813f] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   alloc parent=0x0 object=0xc1d00674 class=0x0 status=0x0
+2026-12-25 05:16:24.179 Df Brave Browser[40276:7813f] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xc1d00674 cmd=0x204 size=4 status=0x0
+2026-12-25 05:16:24.179 Df Brave Browser[40276:7813f] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xc1d00674 cmd=0x301 size=16 status=0x0
+2026-12-25 05:16:24.179 Df Brave Browser[40276:7813f] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   alloc parent=0x0 object=0xc1d00675 class=0x0 status=0x0
+2026-12-25 05:16:24.179 Df Brave Browser[40276:7813f] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xc1d00675 cmd=0x288 size=3076 status=0x0
+2026-12-25 05:16:24.179 Df Brave Browser[40276:7813f] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   ioctl fd=10 0xc0104629 ok
+2026-12-25 05:16:24.179 Df Brave Browser[40276:7813f] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xc1d00674 cmd=0x201 size=128 status=0x0
+2026-12-25 05:16:24.179 Df Brave Browser[40276:7813f] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xc1d00674 cmd=0x202 size=40 status=0x0
+2026-12-25 05:16:24.179 Df Brave Browser[40276:7813f] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   ioctl fd=11 0xc00446c9 ok
+2026-12-25 05:16:24.179 Df Brave Browser[40276:7813f] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   ioctl fd=11 0xc23046d7 ok
+2026-12-25 05:16:24.179 Df Brave Browser[40276:7813f] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xc1d00674 cmd=0x205 size=32 status=0x0
+2026-12-25 05:16:24.179 Df Brave Browser[40276:7813f] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   NVG_OBSERVED_DEVICE_NATIVE client=0xc1d00674 native_object=0xbeef0003
+2026-12-25 05:16:24.179 Df Brave Browser[40276:7813f] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   NVG_ADVANCED_DEVICE_NATIVE client=0xc1d00674 native_object=0xbeef0003 va_size=0x10000000000
+2026-12-25 05:16:24.179 Df Brave Browser[40276:7813f] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   alloc parent=0xc1d00674 object=0xbeef0003 class=0x80 status=0x0
+2026-12-25 05:16:24.179 Df Brave Browser[40276:7813f] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xbeef0003 cmd=0x800292 size=804 status=0x0
+2026-12-25 05:16:24.179 Df Brave Browser[40276:7813f] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   NVG_CONTROL_GENERIC cmd=0x800280 object=0xbeef0003 native=0xbeef0003 size=4 rc=0 status=0x0
+2026-12-25 05:16:24.179 Df Brave Browser[40276:7813f] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xbeef0003 cmd=0x800280 size=4 status=0x0
+2026-12-25 05:16:24.179 Df Brave Browser[40276:7813f] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xc1d00674 cmd=0x202 size=40 status=0x0
+2026-12-25 05:16:24.179 Df Brave Browser[40276:7813f] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xc1d00674 cmd=0x201 size=128 status=0x0
+2026-12-25 05:16:24.179 Df Brave Browser[40276:7813f] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xc1d00674 cmd=0x202 size=40 status=0x0
+2026-12-25 05:16:24.179 Df Brave Browser[40276:7813f] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   ioctl fd=12 0xc00446c9 ok
+2026-12-25 05:16:24.179 Df Brave Browser[40276:7813f] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   alloc parent=0xbeef0003 object=0xbeef0004 class=0x2080 status=0x0
+2026-12-25 05:16:24.179 Df Brave Browser[40276:7813f] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   NVG_CONTROL_GENERIC cmd=0x20800142 object=0xbeef0004 native=0xbeef0004 size=4 rc=0 status=0x0
+2026-12-25 05:16:24.179 Df Brave Browser[40276:7813f] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xbeef0004 cmd=0x20800142 size=4 status=0x0
+2026-12-25 05:16:24.179 Df Brave Browser[40276:7813f] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xc1d00674 cmd=0x205 size=32 status=0x0
+2026-12-25 05:16:24.179 Df Brave Browser[40276:7813f] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   alloc parent=0xbeef0003 object=0xbeef0073 class=0x73 status=0x0
+2026-12-25 05:16:24.179 Df Brave Browser[40276:7813f] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   NVG_CONTROL_GENERIC cmd=0x20800102 object=0xbeef0004 native=0xbeef0004 size=588 rc=0 status=0x0
+2026-12-25 05:16:24.179 Df Brave Browser[40276:7813f] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xbeef0004 cmd=0x20800102 size=588 status=0x0
+2026-12-25 05:16:24.179 Df Brave Browser[40276:7813f] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   ioctl fd=11 0xc0384627 ok
+2026-12-25 05:16:24.179 Df Brave Browser[40276:7813f] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xbeef0004 cmd=0x20801301 size=16 status=0x0
+2026-12-25 05:16:24.179 Df Brave Browser[40276:7813f] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   NVG_LEGACY_FB_NATIVE rc=0 status=0x0 limit=0x1fd6fffff
+2026-12-25 05:16:24.179 Df Brave Browser[40276:7813f] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   ioctl fd=11 0xc0384627 ok
+2026-12-25 05:16:24.179 Df Brave Browser[40276:7813f] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   alloc parent=0xbeef0004 object=0xbeefc360 class=0xc661 status=0x0
+2026-12-25 05:16:24.179 Df Brave Browser[40276:7813f] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xc1d00674 cmd=0xd01 size=12 status=0x0
+2026-12-25 05:16:24.179 Df Brave Browser[40276:7813f] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   NVG_MAP_RM_REPLY status=0x0 flags=0x10000 bytes=65536 identity_mismatch=0x0 linear_present=1
+2026-12-25 05:16:24.179 Df Brave Browser[40276:7813f] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   NVG_MAP_IOKIT_REPLY kr=0x0 bytes=65536 address_present=1
+2026-12-25 05:16:24.179 Df Brave Browser[40276:7813f] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   NVG_PERSISTENT_MAP_PREPARE rc=0 status=0x0 rm=1 io=1 bytes=65536 bar1=1 guest_flags=0x0 hdevice=subdevice
+2026-12-25 05:16:24.179 Df Brave Browser[40276:7813f] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   ioctl fd=10 0xc038464e ok
+2026-12-25 05:16:24.179 Df Brave Browser[40276:7813f] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   NVG_PERSISTENT_MAP_UPDATE rc=0 status=0x0
+2026-12-25 05:16:24.179 Df Brave Browser[40276:7813f] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   ioctl fd=10 0xc028465e ok
+2026-12-25 05:16:24.179 Df Brave Browser[40276:7813f] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   alloc parent=0xbeef0004 object=0xbeefc660 class=0xc661 status=0x0
+2026-12-25 05:16:24.179 Df Brave Browser[40276:7813f] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xc1d00674 cmd=0xd01 size=12 status=0x0
+2026-12-25 05:16:24.179 Df Brave Browser[40276:7813f] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   NVG_MAP_RM_REPLY status=0x0 flags=0x0 bytes=65536 identity_mismatch=0x0 linear_present=1
+2026-12-25 05:16:24.179 Df Brave Browser[40276:7813f] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   NVG_MAP_IOKIT_REPLY kr=0x0 bytes=65536 address_present=1
+2026-12-25 05:16:24.179 Df Brave Browser[40276:7813f] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   NVG_PERSISTENT_MAP_PREPARE rc=0 status=0x0 rm=1 io=1 bytes=65536 bar1=0 guest_flags=0x0 hdevice=subdevice
+2026-12-25 05:16:24.179 Df Brave Browser[40276:7813f] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   ioctl fd=10 0xc038464e ok
+2026-12-25 05:16:24.179 Df Brave Browser[40276:7813f] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xbeef0003 cmd=0x80180d size=12 status=0x0
+2026-12-25 05:16:24.179 Df Brave Browser[40276:7813f] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xbeef0003 cmd=0x801806 size=192 status=0x0
+2026-12-25 05:16:24.179 Df Brave Browser[40276:7813f] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xbeef0003 cmd=0x801301 size=16 status=0x0
+2026-12-25 05:16:24.179 Df Brave Browser[40276:7813f] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xbeef0003 cmd=0x801701 size=16 status=0x0
+2026-12-25 05:16:24.179 Df Brave Browser[40276:7813f] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   NVG_CONTROL_GENERIC cmd=0x800289 object=0xbeef0003 native=0xbeef0003 size=8 rc=0 status=0x0
+2026-12-25 05:16:24.179 Df Brave Browser[40276:7813f] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xbeef0003 cmd=0x800289 size=8 status=0x0
+2026-12-25 05:16:24.179 Df Brave Browser[40276:7813f] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xbeef0003 cmd=0x801102 size=16 status=0x0
+2026-12-25 05:16:24.179 Df Brave Browser[40276:7813f] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xbeef0003 cmd=0x801104 size=16 status=0x0
+2026-12-25 05:16:24.179 Df Brave Browser[40276:7813f] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xbeef0004 cmd=0x20801823 size=420 status=0x0
+2026-12-25 05:16:24.179 Df Brave Browser[40276:7813f] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   NVG_CONTROL_GENERIC cmd=0x20801801 object=0xbeef0004 native=0xbeef0004 size=16 rc=0 status=0x0
+2026-12-25 05:16:24.179 Df Brave Browser[40276:7813f] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xbeef0004 cmd=0x20801801 size=16 status=0x0
+2026-12-25 05:16:24.179 Df Brave Browser[40276:7813f] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xbeef0004 cmd=0x20801301 size=16 status=0x0
+2026-12-25 05:16:24.179 Df Brave Browser[40276:7813f] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xbeef0004 cmd=0x20801301 size=16 status=0x0
+2026-12-25 05:16:24.179 Df Brave Browser[40276:7813f] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   NVG_CONTROL_GENERIC cmd=0x20801315 object=0xbeef0004 native=0xbeef0004 size=16 rc=0 status=0x0
+2026-12-25 05:16:24.179 Df Brave Browser[40276:7813f] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xbeef0004 cmd=0x20801315 size=16 status=0x0
+2026-12-25 05:16:24.179 Df Brave Browser[40276:7813f] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   NVG_CONTROL_GENERIC cmd=0x20801352 object=0xbeef0004 native=0xbeef0004 size=32 rc=0 status=0x0
+2026-12-25 05:16:24.179 Df Brave Browser[40276:7813f] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xbeef0004 cmd=0x20801352 size=32 status=0x0
+2026-12-25 05:16:24.179 Df Brave Browser[40276:7813f] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   NVG_CONTROL_GENERIC cmd=0x20800102 object=0xbeef0004 native=0xbeef0004 size=588 rc=0 status=0x0
+2026-12-25 05:16:24.179 Df Brave Browser[40276:7813f] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xbeef0004 cmd=0x20800102 size=588 status=0x0
+2026-12-25 05:16:24.179 Df Brave Browser[40276:7813f] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   NVG_CONTROL_GENERIC cmd=0x20800142 object=0xbeef0004 native=0xbeef0004 size=4 rc=0 status=0x0
+2026-12-25 05:16:24.179 Df Brave Browser[40276:7813f] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xbeef0004 cmd=0x20800142 size=4 status=0x0
+2026-12-25 05:16:24.179 Df Brave Browser[40276:7813f] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xbeef0004 cmd=0x2080012f size=1824 status=0x56
+2026-12-25 05:16:24.179 Df Brave Browser[40276:7813f] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   NVG_CONTROL_GENERIC cmd=0x20800119 object=0xbeef0004 native=0xbeef0004 size=4 rc=0 status=0x0
+2026-12-25 05:16:24.179 Df Brave Browser[40276:7813f] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xbeef0004 cmd=0x20800119 size=4 status=0x0
+2026-12-25 05:16:24.179 Df Brave Browser[40276:7813f] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xbeef0004 cmd=0x20801201 size=32 status=0x0
+2026-12-25 05:16:24.179 Df Brave Browser[40276:7813f] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xbeef0004 cmd=0x20801206 size=40 status=0x0
+2026-12-25 05:16:24.179 Df Brave Browser[40276:7813f] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xbeef0004 cmd=0x2080121b size=10264 status=0x0
+2026-12-25 05:16:24.179 Df Brave Browser[40276:7813f] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   NVG_CONTROL_GENERIC cmd=0x20801701 object=0xbeef0004 native=0xbeef0004 size=16 rc=0 status=0x0
+2026-12-25 05:16:24.179 Df Brave Browser[40276:7813f] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xbeef0004 cmd=0x20801701 size=16 status=0x0
+2026-12-25 05:16:24.179 Df Brave Browser[40276:7813f] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   NVG_CONTROL_GENERIC cmd=0x20808159 object=0xbeef0004 native=0xbeef0004 size=332 rc=0 status=0x0
+2026-12-25 05:16:24.179 Df Brave Browser[40276:7813f] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xbeef0004 cmd=0x20808159 size=332 status=0x0
+2026-12-25 05:16:24.179 Df Brave Browser[40276:7813f] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   NVG_CONTROL_GENERIC cmd=0x20800102 object=0xbeef0004 native=0xbeef0004 size=588 rc=0 status=0x0
+2026-12-25 05:16:24.179 Df Brave Browser[40276:7813f] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xbeef0004 cmd=0x20800102 size=588 status=0x0
+2026-12-25 05:16:24.179 Df Brave Browser[40276:7813f] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xbeef0003 cmd=0x800292 size=804 status=0x0
+2026-12-25 05:16:24.179 Df Brave Browser[40276:7813f] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xc1d00674 cmd=0x102 size=108 status=0x0
+2026-12-25 05:16:24.179 Df Brave Browser[40276:7813f] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   alloc parent=0xbeef0004 object=0xbeef00de class=0xde status=0x0
+2026-12-25 05:16:24.179 Df Brave Browser[40276:7813f] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xc1d00674 cmd=0xd01 size=12 status=0x0
+2026-12-25 05:16:24.179 Df Brave Browser[40276:7813f] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   NVG_MAP_RM_REPLY status=0x0 flags=0x8001 bytes=3184 identity_mismatch=0x0 linear_present=1
+2026-12-25 05:16:24.179 Df Brave Browser[40276:7813f] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   NVG_MAP_IOKIT_REPLY kr=0x0 bytes=3184 address_present=1
+2026-12-25 05:16:24.179 Df Brave Browser[40276:7813f] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   NVG_PERSISTENT_MAP_PREPARE rc=0 status=0x0 rm=1 io=1 bytes=3184 bar1=0 guest_flags=0x1 hdevice=subdevice
+2026-12-25 05:16:24.179 Df Brave Browser[40276:7813f] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   ioctl fd=10 0xc038464e ok
+2026-12-25 05:16:24.179 Df Brave Browser[40276:7813f] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   alloc parent=0xbeef0004 object=0xbeef9960 class=0x9096 status=0x0
+2026-12-25 05:16:24.179 Df Brave Browser[40276:7813f] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade #1: NVG_SYSMEM_RESULT rc=-1 object=0xbeef0014 flags=0x2010 limit=0xfff mapped=0 status=0x0
+2026-12-25 05:16:24.179 Df Brave Browser[40276:7813f] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade #2: NVG_IOCTL fd=11 request=0xc0384627 rc=-1 guest_errno=95
+2026-12-25 05:16:24.180 Df Brave Browser[40276:7813f] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade: the 1 calls before (a refusal):
+2026-12-25 05:16:24.180 Df Brave Browser[40276:7813f] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   ioctl fd=11 0xc0384627 rc=-1 errno=95
+2026-12-25 05:16:24.180 Df Brave Browser[40276:7813f] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade #3: NVG_SYSMEM_RESULT rc=-1 object=0xbeef0014 flags=0x1010 limit=0xfff mapped=0 status=0x0
+2026-12-25 05:16:24.180 Df Brave Browser[40276:7813f] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade #4: NVG_IOCTL fd=11 request=0xc0384627 rc=-1 guest_errno=95
+2026-12-25 05:16:24.519 Df Brave Browser[40276:7807a] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal: device parked for Brave Browser: the Vulkan device is made with the first GPU work
+2026-12-25 05:16:24.521 Df Brave Browser[40276:7807a] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal: pipeline cache /var/folders/ft/c0d6vz3j5r38j9ht3zzq7sjw0000gn/C/com.theformidable.nvgmetal/pipelines/com.brave.Browser/95f201141bf067af93a728e1487e7094392945e2bc695e694fc9329acc884648: 0 KiB
+2026-12-25 05:16:24.521 Df Brave Browser[40276:7807a] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal: caps: FAMILY_COMMON1    YES
+2026-12-25 05:16:24.521 Df Brave Browser[40276:7807a] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal: caps: FAMILY_COMMON2    YES
+2026-12-25 05:16:24.521 Df Brave Browser[40276:7807a] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal: caps: ICB               YES
+2026-12-25 05:16:24.521 Df Brave Browser[40276:7807a] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal: caps: ICB_GPU           YES
+2026-12-25 05:16:24.521 Df Brave Browser[40276:7807a] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal: caps: FAMILY_COMMON3    YES
+2026-12-25 05:16:24.521 Df Brave Browser[40276:7807a] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal: caps: FAMILY_MAC2       YES
+2026-12-25 05:16:24.521 Df Brave Browser[40276:7807a] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal: caps: FAMILY_METAL3     YES
+2026-12-25 05:16:24.521 Df Brave Browser[40276:7807a] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal: caps: ARGBUF_TIER2      YES
+2026-12-25 05:16:24.521 Df Brave Browser[40276:7807a] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal: caps: RW_TEXTURE_TIER1  YES
+2026-12-25 05:16:24.521 Df Brave Browser[40276:7807a] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal: caps: RW_TEXTURE_TIER2  YES
+2026-12-25 05:16:24.521 Df Brave Browser[40276:7807a] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal: caps: SAMPLE_POSITIONS  YES
+2026-12-25 05:16:24.521 Df Brave Browser[40276:7807a] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal: caps: BARYCENTRICS      YES
+2026-12-25 05:16:24.521 Df Brave Browser[40276:7807a] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal: caps: FUNCTION_POINTERS YES
+2026-12-25 05:16:24.521 Df Brave Browser[40276:7807a] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal: caps: FUNCTION_POINTERS_RENDER YES
+2026-12-25 05:16:24.521 Df Brave Browser[40276:7807a] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal: caps: DYNAMIC_LIBRARIES YES
+2026-12-25 05:16:24.521 Df Brave Browser[40276:7807a] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal: caps: VERTEX_AMPLIFICATION YES
+2026-12-25 05:16:24.521 Df Brave Browser[40276:7807a] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal: caps: RASTER_ORDER_GROUPS YES
+2026-12-25 05:16:24.521 Df Brave Browser[40276:7807a] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal: caps: RAYTRACING        NO: RAYTRACING: the device was made without ray tracing (acceleration structures and ray query)
+2026-12-25 05:16:24.521 Df Brave Browser[40276:7807a] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal: caps: SAMPLES_2         YES
+2026-12-25 05:16:24.521 Df Brave Browser[40276:7807a] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal: caps: SAMPLES_4         YES
+2026-12-25 05:16:24.521 Df Brave Browser[40276:7807a] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal: caps: SAMPLES_8         YES
+2026-12-25 05:16:24.521 Df Brave Browser[40276:7807a] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal: caps: ASTC              NO: ASTC: absent from the GPU
+2026-12-25 05:16:24.521 Df Brave Browser[40276:7807a] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal: caps: BC                YES
+2026-12-25 05:16:24.521 Df Brave Browser[40276:7807a] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal: caps: maxBufferLength   8546942976 (maxBufferSize 1099511627776, maxMemoryAllocationSize 18446744073709551615, Private heap 8546942976, Shared heap 25769803776)
+2026-12-25 05:16:24.521 Df Brave Browser[40276:7807a] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal: device NVIDIA GeForce RTX 5050 on accelerator port 119811 (registry id 0x100000418) for Brave Browser: 8151 MiB VRAM, keys /var/folders/ft/c0d6vz3j5r38j9ht3zzq7sjw0000gn/C/com.theformidable.nvgmetal/s3keys.bin, compute layout measured, graphics layout measured
+2026-12-25 05:16:24.523 Df Brave Browser[40276:7807a] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal: MetalFX: no DLSS on this device: MetalFX is not loaded in this process
+2026-12-25 05:16:24.524 Df Brave Browser[40276:78082] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal: video: H.264/HEVC decoder registered in Brave Browser: 0
+2026-12-25 05:16:24.661 Df Brave Browser[40276:78082] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal: video: encoders registered in Brave Browser: 0
+2026-12-25 05:16:51.571 Df Brave Browser[40420:78531] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal: env NVG_CRASH_LOG=1 from /Users/Shared/xnu-nvg/env.txt (already set: kept)
+2026-12-25 05:16:51.571 Df Brave Browser[40420:78531] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal: env NVG_HANG_TRACE=Claude Helper from /Users/Shared/xnu-nvg/env.txt (already set: kept)
+2026-12-25 05:16:51.571 Df Brave Browser[40420:78531] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal: crash log on (NVG_CRASH_LOG=1): SIGSEGV/SIGBUS/SIGILL/SIGFPE/SIGABRT/SIGTRAP backtraces go to the unified log
+2026-12-25 05:16:52.200 Df Brave Browser[40420:785ce] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade: the 96 calls before (a refusal):
+2026-12-25 05:16:52.200 Df Brave Browser[40420:785ce] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   NVG_CONTROL_GENERIC cmd=0x20801701 object=0xbfef0301 native=0xbfef0301 size=16 rc=0 status=0x0
+2026-12-25 05:16:52.200 Df Brave Browser[40420:785ce] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xbfef0301 cmd=0x20801701 size=16 status=0x0
+2026-12-25 05:16:52.200 Df Brave Browser[40420:785ce] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xbfef0300 cmd=0x800292 size=804 status=0x0
+2026-12-25 05:16:52.200 Df Brave Browser[40420:785ce] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xbfef0073 cmd=0x730101 size=2 status=0x0
+2026-12-25 05:16:52.200 Df Brave Browser[40420:785ce] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xbfef0073 cmd=0x730101 size=2 status=0x0
+2026-12-25 05:16:52.200 Df Brave Browser[40420:785ce] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xbfef0301 cmd=0x20800403 size=8 status=0x0
+2026-12-25 05:16:52.200 Df Brave Browser[40420:785ce] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   ioctl fd=10 0xc04846d2 ok
+2026-12-25 05:16:52.200 Df Brave Browser[40420:785ce] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   ioctl fd=10 0xc90046c8 ok
+2026-12-25 05:16:52.200 Df Brave Browser[40420:785ce] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   alloc parent=0x0 object=0xc1d0067e class=0x0 status=0x0
+2026-12-25 05:16:52.200 Df Brave Browser[40420:785ce] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xc1d0067e cmd=0x204 size=4 status=0x0
+2026-12-25 05:16:52.200 Df Brave Browser[40420:785ce] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xc1d0067e cmd=0x301 size=16 status=0x0
+2026-12-25 05:16:52.200 Df Brave Browser[40420:785ce] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   alloc parent=0x0 object=0xc1d0067f class=0x0 status=0x0
+2026-12-25 05:16:52.200 Df Brave Browser[40420:785ce] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xc1d0067f cmd=0x288 size=3076 status=0x0
+2026-12-25 05:16:52.200 Df Brave Browser[40420:785ce] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   ioctl fd=10 0xc0104629 ok
+2026-12-25 05:16:52.200 Df Brave Browser[40420:785ce] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xc1d0067e cmd=0x201 size=128 status=0x0
+2026-12-25 05:16:52.200 Df Brave Browser[40420:785ce] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xc1d0067e cmd=0x202 size=40 status=0x0
+2026-12-25 05:16:52.200 Df Brave Browser[40420:785ce] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   ioctl fd=11 0xc00446c9 ok
+2026-12-25 05:16:52.200 Df Brave Browser[40420:785ce] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   ioctl fd=11 0xc23046d7 ok
+2026-12-25 05:16:52.200 Df Brave Browser[40420:785ce] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xc1d0067e cmd=0x205 size=32 status=0x0
+2026-12-25 05:16:52.200 Df Brave Browser[40420:785ce] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   NVG_OBSERVED_DEVICE_NATIVE client=0xc1d0067e native_object=0xbeef0003
+2026-12-25 05:16:52.200 Df Brave Browser[40420:785ce] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   NVG_ADVANCED_DEVICE_NATIVE client=0xc1d0067e native_object=0xbeef0003 va_size=0x10000000000
+2026-12-25 05:16:52.200 Df Brave Browser[40420:785ce] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   alloc parent=0xc1d0067e object=0xbeef0003 class=0x80 status=0x0
+2026-12-25 05:16:52.200 Df Brave Browser[40420:785ce] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xbeef0003 cmd=0x800292 size=804 status=0x0
+2026-12-25 05:16:52.200 Df Brave Browser[40420:785ce] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   NVG_CONTROL_GENERIC cmd=0x800280 object=0xbeef0003 native=0xbeef0003 size=4 rc=0 status=0x0
+2026-12-25 05:16:52.200 Df Brave Browser[40420:785ce] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xbeef0003 cmd=0x800280 size=4 status=0x0
+2026-12-25 05:16:52.200 Df Brave Browser[40420:785ce] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xc1d0067e cmd=0x202 size=40 status=0x0
+2026-12-25 05:16:52.200 Df Brave Browser[40420:785ce] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xc1d0067e cmd=0x201 size=128 status=0x0
+2026-12-25 05:16:52.200 Df Brave Browser[40420:785ce] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xc1d0067e cmd=0x202 size=40 status=0x0
+2026-12-25 05:16:52.200 Df Brave Browser[40420:785ce] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   ioctl fd=12 0xc00446c9 ok
+2026-12-25 05:16:52.200 Df Brave Browser[40420:785ce] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   alloc parent=0xbeef0003 object=0xbeef0004 class=0x2080 status=0x0
+2026-12-25 05:16:52.200 Df Brave Browser[40420:785ce] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   NVG_CONTROL_GENERIC cmd=0x20800142 object=0xbeef0004 native=0xbeef0004 size=4 rc=0 status=0x0
+2026-12-25 05:16:52.200 Df Brave Browser[40420:785ce] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xbeef0004 cmd=0x20800142 size=4 status=0x0
+2026-12-25 05:16:52.200 Df Brave Browser[40420:785ce] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xc1d0067e cmd=0x205 size=32 status=0x0
+2026-12-25 05:16:52.200 Df Brave Browser[40420:785ce] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   alloc parent=0xbeef0003 object=0xbeef0073 class=0x73 status=0x0
+2026-12-25 05:16:52.200 Df Brave Browser[40420:785ce] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   NVG_CONTROL_GENERIC cmd=0x20800102 object=0xbeef0004 native=0xbeef0004 size=588 rc=0 status=0x0
+2026-12-25 05:16:52.200 Df Brave Browser[40420:785ce] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xbeef0004 cmd=0x20800102 size=588 status=0x0
+2026-12-25 05:16:52.200 Df Brave Browser[40420:785ce] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   ioctl fd=11 0xc0384627 ok
+2026-12-25 05:16:52.200 Df Brave Browser[40420:785ce] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xbeef0004 cmd=0x20801301 size=16 status=0x0
+2026-12-25 05:16:52.200 Df Brave Browser[40420:785ce] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   NVG_LEGACY_FB_NATIVE rc=0 status=0x0 limit=0x1fd6fffff
+2026-12-25 05:16:52.200 Df Brave Browser[40420:785ce] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   ioctl fd=11 0xc0384627 ok
+2026-12-25 05:16:52.200 Df Brave Browser[40420:785ce] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   alloc parent=0xbeef0004 object=0xbeefc360 class=0xc661 status=0x0
+2026-12-25 05:16:52.200 Df Brave Browser[40420:785ce] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xc1d0067e cmd=0xd01 size=12 status=0x0
+2026-12-25 05:16:52.200 Df Brave Browser[40420:785ce] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   NVG_MAP_RM_REPLY status=0x0 flags=0x10000 bytes=65536 identity_mismatch=0x0 linear_present=1
+2026-12-25 05:16:52.200 Df Brave Browser[40420:785ce] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   NVG_MAP_IOKIT_REPLY kr=0x0 bytes=65536 address_present=1
+2026-12-25 05:16:52.200 Df Brave Browser[40420:785ce] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   NVG_PERSISTENT_MAP_PREPARE rc=0 status=0x0 rm=1 io=1 bytes=65536 bar1=1 guest_flags=0x0 hdevice=subdevice
+2026-12-25 05:16:52.200 Df Brave Browser[40420:785ce] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   ioctl fd=10 0xc038464e ok
+2026-12-25 05:16:52.200 Df Brave Browser[40420:785ce] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   NVG_PERSISTENT_MAP_UPDATE rc=0 status=0x0
+2026-12-25 05:16:52.200 Df Brave Browser[40420:785ce] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   ioctl fd=10 0xc028465e ok
+2026-12-25 05:16:52.200 Df Brave Browser[40420:785ce] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   alloc parent=0xbeef0004 object=0xbeefc660 class=0xc661 status=0x0
+2026-12-25 05:16:52.200 Df Brave Browser[40420:785ce] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xc1d0067e cmd=0xd01 size=12 status=0x0
+2026-12-25 05:16:52.200 Df Brave Browser[40420:785ce] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   NVG_MAP_RM_REPLY status=0x0 flags=0x0 bytes=65536 identity_mismatch=0x0 linear_present=1
+2026-12-25 05:16:52.200 Df Brave Browser[40420:785ce] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   NVG_MAP_IOKIT_REPLY kr=0x0 bytes=65536 address_present=1
+2026-12-25 05:16:52.200 Df Brave Browser[40420:785ce] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   NVG_PERSISTENT_MAP_PREPARE rc=0 status=0x0 rm=1 io=1 bytes=65536 bar1=0 guest_flags=0x0 hdevice=subdevice
+2026-12-25 05:16:52.200 Df Brave Browser[40420:785ce] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   ioctl fd=10 0xc038464e ok
+2026-12-25 05:16:52.200 Df Brave Browser[40420:785ce] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xbeef0003 cmd=0x80180d size=12 status=0x0
+2026-12-25 05:16:52.200 Df Brave Browser[40420:785ce] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xbeef0003 cmd=0x801806 size=192 status=0x0
+2026-12-25 05:16:52.200 Df Brave Browser[40420:785ce] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xbeef0003 cmd=0x801301 size=16 status=0x0
+2026-12-25 05:16:52.200 Df Brave Browser[40420:785ce] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xbeef0003 cmd=0x801701 size=16 status=0x0
+2026-12-25 05:16:52.200 Df Brave Browser[40420:785ce] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   NVG_CONTROL_GENERIC cmd=0x800289 object=0xbeef0003 native=0xbeef0003 size=8 rc=0 status=0x0
+2026-12-25 05:16:52.200 Df Brave Browser[40420:785ce] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xbeef0003 cmd=0x800289 size=8 status=0x0
+2026-12-25 05:16:52.200 Df Brave Browser[40420:785ce] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xbeef0003 cmd=0x801102 size=16 status=0x0
+2026-12-25 05:16:52.200 Df Brave Browser[40420:785ce] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xbeef0003 cmd=0x801104 size=16 status=0x0
+2026-12-25 05:16:52.200 Df Brave Browser[40420:785ce] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xbeef0004 cmd=0x20801823 size=420 status=0x0
+2026-12-25 05:16:52.200 Df Brave Browser[40420:785ce] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   NVG_CONTROL_GENERIC cmd=0x20801801 object=0xbeef0004 native=0xbeef0004 size=16 rc=0 status=0x0
+2026-12-25 05:16:52.200 Df Brave Browser[40420:785ce] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xbeef0004 cmd=0x20801801 size=16 status=0x0
+2026-12-25 05:16:52.200 Df Brave Browser[40420:785ce] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xbeef0004 cmd=0x20801301 size=16 status=0x0
+2026-12-25 05:16:52.200 Df Brave Browser[40420:785ce] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xbeef0004 cmd=0x20801301 size=16 status=0x0
+2026-12-25 05:16:52.200 Df Brave Browser[40420:785ce] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   NVG_CONTROL_GENERIC cmd=0x20801315 object=0xbeef0004 native=0xbeef0004 size=16 rc=0 status=0x0
+2026-12-25 05:16:52.200 Df Brave Browser[40420:785ce] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xbeef0004 cmd=0x20801315 size=16 status=0x0
+2026-12-25 05:16:52.200 Df Brave Browser[40420:785ce] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   NVG_CONTROL_GENERIC cmd=0x20801352 object=0xbeef0004 native=0xbeef0004 size=32 rc=0 status=0x0
+2026-12-25 05:16:52.200 Df Brave Browser[40420:785ce] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xbeef0004 cmd=0x20801352 size=32 status=0x0
+2026-12-25 05:16:52.200 Df Brave Browser[40420:785ce] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   NVG_CONTROL_GENERIC cmd=0x20800102 object=0xbeef0004 native=0xbeef0004 size=588 rc=0 status=0x0
+2026-12-25 05:16:52.200 Df Brave Browser[40420:785ce] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xbeef0004 cmd=0x20800102 size=588 status=0x0
+2026-12-25 05:16:52.200 Df Brave Browser[40420:785ce] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   NVG_CONTROL_GENERIC cmd=0x20800142 object=0xbeef0004 native=0xbeef0004 size=4 rc=0 status=0x0
+2026-12-25 05:16:52.200 Df Brave Browser[40420:785ce] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xbeef0004 cmd=0x20800142 size=4 status=0x0
+2026-12-25 05:16:52.200 Df Brave Browser[40420:785ce] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xbeef0004 cmd=0x2080012f size=1824 status=0x56
+2026-12-25 05:16:52.200 Df Brave Browser[40420:785ce] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   NVG_CONTROL_GENERIC cmd=0x20800119 object=0xbeef0004 native=0xbeef0004 size=4 rc=0 status=0x0
+2026-12-25 05:16:52.200 Df Brave Browser[40420:785ce] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xbeef0004 cmd=0x20800119 size=4 status=0x0
+2026-12-25 05:16:52.200 Df Brave Browser[40420:785ce] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xbeef0004 cmd=0x20801201 size=32 status=0x0
+2026-12-25 05:16:52.200 Df Brave Browser[40420:785ce] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xbeef0004 cmd=0x20801206 size=40 status=0x0
+2026-12-25 05:16:52.200 Df Brave Browser[40420:785ce] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xbeef0004 cmd=0x2080121b size=10264 status=0x0
+2026-12-25 05:16:52.200 Df Brave Browser[40420:785ce] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   NVG_CONTROL_GENERIC cmd=0x20801701 object=0xbeef0004 native=0xbeef0004 size=16 rc=0 status=0x0
+2026-12-25 05:16:52.200 Df Brave Browser[40420:785ce] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xbeef0004 cmd=0x20801701 size=16 status=0x0
+2026-12-25 05:16:52.200 Df Brave Browser[40420:785ce] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   NVG_CONTROL_GENERIC cmd=0x20808159 object=0xbeef0004 native=0xbeef0004 size=332 rc=0 status=0x0
+2026-12-25 05:16:52.200 Df Brave Browser[40420:785ce] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xbeef0004 cmd=0x20808159 size=332 status=0x0
+2026-12-25 05:16:52.200 Df Brave Browser[40420:785ce] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   NVG_CONTROL_GENERIC cmd=0x20800102 object=0xbeef0004 native=0xbeef0004 size=588 rc=0 status=0x0
+2026-12-25 05:16:52.200 Df Brave Browser[40420:785ce] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xbeef0004 cmd=0x20800102 size=588 status=0x0
+2026-12-25 05:16:52.200 Df Brave Browser[40420:785ce] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xbeef0003 cmd=0x800292 size=804 status=0x0
+2026-12-25 05:16:52.200 Df Brave Browser[40420:785ce] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xc1d0067e cmd=0x102 size=108 status=0x0
+2026-12-25 05:16:52.200 Df Brave Browser[40420:785ce] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   alloc parent=0xbeef0004 object=0xbeef00de class=0xde status=0x0
+2026-12-25 05:16:52.200 Df Brave Browser[40420:785ce] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xc1d0067e cmd=0xd01 size=12 status=0x0
+2026-12-25 05:16:52.200 Df Brave Browser[40420:785ce] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   NVG_MAP_RM_REPLY status=0x0 flags=0x8001 bytes=3184 identity_mismatch=0x0 linear_present=1
+2026-12-25 05:16:52.200 Df Brave Browser[40420:785ce] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   NVG_MAP_IOKIT_REPLY kr=0x0 bytes=3184 address_present=1
+2026-12-25 05:16:52.200 Df Brave Browser[40420:785ce] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   NVG_PERSISTENT_MAP_PREPARE rc=0 status=0x0 rm=1 io=1 bytes=3184 bar1=0 guest_flags=0x1 hdevice=subdevice
+2026-12-25 05:16:52.200 Df Brave Browser[40420:785ce] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   ioctl fd=10 0xc038464e ok
+2026-12-25 05:16:52.200 Df Brave Browser[40420:785ce] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   alloc parent=0xbeef0004 object=0xbeef9960 class=0x9096 status=0x0
+2026-12-25 05:16:52.200 Df Brave Browser[40420:785ce] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade #1: NVG_SYSMEM_RESULT rc=-1 object=0xbeef0014 flags=0x2010 limit=0xfff mapped=0 status=0x0
+2026-12-25 05:16:52.200 Df Brave Browser[40420:785ce] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade #2: NVG_IOCTL fd=11 request=0xc0384627 rc=-1 guest_errno=95
+2026-12-25 05:16:52.200 Df Brave Browser[40420:785ce] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade: the 1 calls before (a refusal):
+2026-12-25 05:16:52.200 Df Brave Browser[40420:785ce] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   ioctl fd=11 0xc0384627 rc=-1 errno=95
+2026-12-25 05:16:52.200 Df Brave Browser[40420:785ce] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade #3: NVG_SYSMEM_RESULT rc=-1 object=0xbeef0014 flags=0x1010 limit=0xfff mapped=0 status=0x0
+2026-12-25 05:16:52.200 Df Brave Browser[40420:785ce] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade #4: NVG_IOCTL fd=11 request=0xc0384627 rc=-1 guest_errno=95
+2026-12-25 05:16:52.542 Df Brave Browser[40420:78531] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal: device parked for Brave Browser: the Vulkan device is made with the first GPU work
+2026-12-25 05:16:52.544 Df Brave Browser[40420:78531] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal: pipeline cache /var/folders/ft/c0d6vz3j5r38j9ht3zzq7sjw0000gn/C/com.theformidable.nvgmetal/pipelines/com.brave.Browser/95f201141bf067af93a728e1487e7094392945e2bc695e694fc9329acc884648: 0 KiB
+2026-12-25 05:16:52.544 Df Brave Browser[40420:78531] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal: caps: FAMILY_COMMON1    YES
+2026-12-25 05:16:52.544 Df Brave Browser[40420:78531] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal: caps: FAMILY_COMMON2    YES
+2026-12-25 05:16:52.544 Df Brave Browser[40420:78531] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal: caps: ICB               YES
+2026-12-25 05:16:52.544 Df Brave Browser[40420:78531] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal: caps: ICB_GPU           YES
+2026-12-25 05:16:52.544 Df Brave Browser[40420:78531] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal: caps: FAMILY_COMMON3    YES
+2026-12-25 05:16:52.544 Df Brave Browser[40420:78531] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal: caps: FAMILY_MAC2       YES
+2026-12-25 05:16:52.544 Df Brave Browser[40420:78531] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal: caps: FAMILY_METAL3     YES
+2026-12-25 05:16:52.544 Df Brave Browser[40420:78531] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal: caps: ARGBUF_TIER2      YES
+2026-12-25 05:16:52.544 Df Brave Browser[40420:78531] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal: caps: RW_TEXTURE_TIER1  YES
+2026-12-25 05:16:52.544 Df Brave Browser[40420:78531] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal: caps: RW_TEXTURE_TIER2  YES
+2026-12-25 05:16:52.544 Df Brave Browser[40420:78531] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal: caps: SAMPLE_POSITIONS  YES
+2026-12-25 05:16:52.544 Df Brave Browser[40420:78531] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal: caps: BARYCENTRICS      YES
+2026-12-25 05:16:52.544 Df Brave Browser[40420:78531] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal: caps: FUNCTION_POINTERS YES
+2026-12-25 05:16:52.544 Df Brave Browser[40420:78531] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal: caps: FUNCTION_POINTERS_RENDER YES
+2026-12-25 05:16:52.544 Df Brave Browser[40420:78531] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal: caps: DYNAMIC_LIBRARIES YES
+2026-12-25 05:16:52.544 Df Brave Browser[40420:78531] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal: caps: VERTEX_AMPLIFICATION YES
+2026-12-25 05:16:52.544 Df Brave Browser[40420:78531] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal: caps: RASTER_ORDER_GROUPS YES
+2026-12-25 05:16:52.544 Df Brave Browser[40420:78531] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal: caps: RAYTRACING        NO: RAYTRACING: the device was made without ray tracing (acceleration structures and ray query)
+2026-12-25 05:16:52.544 Df Brave Browser[40420:78531] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal: caps: SAMPLES_2         YES
+2026-12-25 05:16:52.544 Df Brave Browser[40420:78531] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal: caps: SAMPLES_4         YES
+2026-12-25 05:16:52.544 Df Brave Browser[40420:78531] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal: caps: SAMPLES_8         YES
+2026-12-25 05:16:52.544 Df Brave Browser[40420:78531] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal: caps: ASTC              NO: ASTC: absent from the GPU
+2026-12-25 05:16:52.544 Df Brave Browser[40420:78531] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal: caps: BC                YES
+2026-12-25 05:16:52.544 Df Brave Browser[40420:78531] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal: caps: maxBufferLength   8546942976 (maxBufferSize 1099511627776, maxMemoryAllocationSize 18446744073709551615, Private heap 8546942976, Shared heap 25769803776)
+2026-12-25 05:16:52.544 Df Brave Browser[40420:78531] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal: device NVIDIA GeForce RTX 5050 on accelerator port 97283 (registry id 0x100000418) for Brave Browser: 8151 MiB VRAM, keys /var/folders/ft/c0d6vz3j5r38j9ht3zzq7sjw0000gn/C/com.theformidable.nvgmetal/s3keys.bin, compute layout measured, graphics layout measured
+2026-12-25 05:16:52.546 Df Brave Browser[40420:78531] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal: MetalFX: no DLSS on this device: MetalFX is not loaded in this process
+2026-12-25 05:16:52.547 Df Brave Browser[40420:78569] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal: video: H.264/HEVC decoder registered in Brave Browser: 0
+2026-12-25 05:16:52.696 Df Brave Browser[40420:78569] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal: video: encoders registered in Brave Browser: 0
+2026-12-25 05:17:19.792 Df Brave Browser[40504:78932] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal: env NVG_CRASH_LOG=1 from /Users/Shared/xnu-nvg/env.txt (already set: kept)
+2026-12-25 05:17:19.792 Df Brave Browser[40504:78932] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal: env NVG_HANG_TRACE=Claude Helper from /Users/Shared/xnu-nvg/env.txt (already set: kept)
+2026-12-25 05:17:19.792 Df Brave Browser[40504:78932] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal: crash log on (NVG_CRASH_LOG=1): SIGSEGV/SIGBUS/SIGILL/SIGFPE/SIGABRT/SIGTRAP backtraces go to the unified log
+2026-12-25 05:17:20.401 Df Brave Browser[40504:789d7] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade: the 96 calls before (a refusal):
+2026-12-25 05:17:20.401 Df Brave Browser[40504:789d7] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   NVG_CONTROL_GENERIC cmd=0x20801701 object=0xbfef0301 native=0xbfef0301 size=16 rc=0 status=0x0
+2026-12-25 05:17:20.401 Df Brave Browser[40504:789d7] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xbfef0301 cmd=0x20801701 size=16 status=0x0
+2026-12-25 05:17:20.401 Df Brave Browser[40504:789d7] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xbfef0300 cmd=0x800292 size=804 status=0x0
+2026-12-25 05:17:20.401 Df Brave Browser[40504:789d7] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xbfef0073 cmd=0x730101 size=2 status=0x0
+2026-12-25 05:17:20.401 Df Brave Browser[40504:789d7] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xbfef0073 cmd=0x730101 size=2 status=0x0
+2026-12-25 05:17:20.401 Df Brave Browser[40504:789d7] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xbfef0301 cmd=0x20800403 size=8 status=0x0
+2026-12-25 05:17:20.401 Df Brave Browser[40504:789d7] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   ioctl fd=10 0xc04846d2 ok
+2026-12-25 05:17:20.401 Df Brave Browser[40504:789d7] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   ioctl fd=10 0xc90046c8 ok
+2026-12-25 05:17:20.401 Df Brave Browser[40504:789d7] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   alloc parent=0x0 object=0xc1d00688 class=0x0 status=0x0
+2026-12-25 05:17:20.401 Df Brave Browser[40504:789d7] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xc1d00688 cmd=0x204 size=4 status=0x0
+2026-12-25 05:17:20.401 Df Brave Browser[40504:789d7] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xc1d00688 cmd=0x301 size=16 status=0x0
+2026-12-25 05:17:20.401 Df Brave Browser[40504:789d7] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   alloc parent=0x0 object=0xc1d00689 class=0x0 status=0x0
+2026-12-25 05:17:20.401 Df Brave Browser[40504:789d7] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xc1d00689 cmd=0x288 size=3076 status=0x0
+2026-12-25 05:17:20.401 Df Brave Browser[40504:789d7] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   ioctl fd=10 0xc0104629 ok
+2026-12-25 05:17:20.401 Df Brave Browser[40504:789d7] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xc1d00688 cmd=0x201 size=128 status=0x0
+2026-12-25 05:17:20.401 Df Brave Browser[40504:789d7] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xc1d00688 cmd=0x202 size=40 status=0x0
+2026-12-25 05:17:20.401 Df Brave Browser[40504:789d7] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   ioctl fd=11 0xc00446c9 ok
+2026-12-25 05:17:20.401 Df Brave Browser[40504:789d7] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   ioctl fd=11 0xc23046d7 ok
+2026-12-25 05:17:20.401 Df Brave Browser[40504:789d7] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xc1d00688 cmd=0x205 size=32 status=0x0
+2026-12-25 05:17:20.401 Df Brave Browser[40504:789d7] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   NVG_OBSERVED_DEVICE_NATIVE client=0xc1d00688 native_object=0xbeef0003
+2026-12-25 05:17:20.401 Df Brave Browser[40504:789d7] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   NVG_ADVANCED_DEVICE_NATIVE client=0xc1d00688 native_object=0xbeef0003 va_size=0x10000000000
+2026-12-25 05:17:20.401 Df Brave Browser[40504:789d7] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   alloc parent=0xc1d00688 object=0xbeef0003 class=0x80 status=0x0
+2026-12-25 05:17:20.401 Df Brave Browser[40504:789d7] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xbeef0003 cmd=0x800292 size=804 status=0x0
+2026-12-25 05:17:20.401 Df Brave Browser[40504:789d7] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   NVG_CONTROL_GENERIC cmd=0x800280 object=0xbeef0003 native=0xbeef0003 size=4 rc=0 status=0x0
+2026-12-25 05:17:20.401 Df Brave Browser[40504:789d7] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xbeef0003 cmd=0x800280 size=4 status=0x0
+2026-12-25 05:17:20.401 Df Brave Browser[40504:789d7] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xc1d00688 cmd=0x202 size=40 status=0x0
+2026-12-25 05:17:20.401 Df Brave Browser[40504:789d7] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xc1d00688 cmd=0x201 size=128 status=0x0
+2026-12-25 05:17:20.401 Df Brave Browser[40504:789d7] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xc1d00688 cmd=0x202 size=40 status=0x0
+2026-12-25 05:17:20.401 Df Brave Browser[40504:789d7] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   ioctl fd=12 0xc00446c9 ok
+2026-12-25 05:17:20.401 Df Brave Browser[40504:789d7] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   alloc parent=0xbeef0003 object=0xbeef0004 class=0x2080 status=0x0
+2026-12-25 05:17:20.401 Df Brave Browser[40504:789d7] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   NVG_CONTROL_GENERIC cmd=0x20800142 object=0xbeef0004 native=0xbeef0004 size=4 rc=0 status=0x0
+2026-12-25 05:17:20.401 Df Brave Browser[40504:789d7] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xbeef0004 cmd=0x20800142 size=4 status=0x0
+2026-12-25 05:17:20.401 Df Brave Browser[40504:789d7] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xc1d00688 cmd=0x205 size=32 status=0x0
+2026-12-25 05:17:20.401 Df Brave Browser[40504:789d7] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   alloc parent=0xbeef0003 object=0xbeef0073 class=0x73 status=0x0
+2026-12-25 05:17:20.401 Df Brave Browser[40504:789d7] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   NVG_CONTROL_GENERIC cmd=0x20800102 object=0xbeef0004 native=0xbeef0004 size=588 rc=0 status=0x0
+2026-12-25 05:17:20.401 Df Brave Browser[40504:789d7] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xbeef0004 cmd=0x20800102 size=588 status=0x0
+2026-12-25 05:17:20.401 Df Brave Browser[40504:789d7] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   ioctl fd=11 0xc0384627 ok
+2026-12-25 05:17:20.401 Df Brave Browser[40504:789d7] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xbeef0004 cmd=0x20801301 size=16 status=0x0
+2026-12-25 05:17:20.401 Df Brave Browser[40504:789d7] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   NVG_LEGACY_FB_NATIVE rc=0 status=0x0 limit=0x1fd6fffff
+2026-12-25 05:17:20.401 Df Brave Browser[40504:789d7] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   ioctl fd=11 0xc0384627 ok
+2026-12-25 05:17:20.401 Df Brave Browser[40504:789d7] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   alloc parent=0xbeef0004 object=0xbeefc360 class=0xc661 status=0x0
+2026-12-25 05:17:20.401 Df Brave Browser[40504:789d7] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xc1d00688 cmd=0xd01 size=12 status=0x0
+2026-12-25 05:17:20.401 Df Brave Browser[40504:789d7] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   NVG_MAP_RM_REPLY status=0x0 flags=0x10000 bytes=65536 identity_mismatch=0x0 linear_present=1
+2026-12-25 05:17:20.401 Df Brave Browser[40504:789d7] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   NVG_MAP_IOKIT_REPLY kr=0x0 bytes=65536 address_present=1
+2026-12-25 05:17:20.401 Df Brave Browser[40504:789d7] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   NVG_PERSISTENT_MAP_PREPARE rc=0 status=0x0 rm=1 io=1 bytes=65536 bar1=1 guest_flags=0x0 hdevice=subdevice
+2026-12-25 05:17:20.401 Df Brave Browser[40504:789d7] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   ioctl fd=10 0xc038464e ok
+2026-12-25 05:17:20.401 Df Brave Browser[40504:789d7] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   NVG_PERSISTENT_MAP_UPDATE rc=0 status=0x0
+2026-12-25 05:17:20.401 Df Brave Browser[40504:789d7] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   ioctl fd=10 0xc028465e ok
+2026-12-25 05:17:20.401 Df Brave Browser[40504:789d7] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   alloc parent=0xbeef0004 object=0xbeefc660 class=0xc661 status=0x0
+2026-12-25 05:17:20.401 Df Brave Browser[40504:789d7] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xc1d00688 cmd=0xd01 size=12 status=0x0
+2026-12-25 05:17:20.401 Df Brave Browser[40504:789d7] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   NVG_MAP_RM_REPLY status=0x0 flags=0x0 bytes=65536 identity_mismatch=0x0 linear_present=1
+2026-12-25 05:17:20.401 Df Brave Browser[40504:789d7] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   NVG_MAP_IOKIT_REPLY kr=0x0 bytes=65536 address_present=1
+2026-12-25 05:17:20.401 Df Brave Browser[40504:789d7] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   NVG_PERSISTENT_MAP_PREPARE rc=0 status=0x0 rm=1 io=1 bytes=65536 bar1=0 guest_flags=0x0 hdevice=subdevice
+2026-12-25 05:17:20.401 Df Brave Browser[40504:789d7] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   ioctl fd=10 0xc038464e ok
+2026-12-25 05:17:20.401 Df Brave Browser[40504:789d7] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xbeef0003 cmd=0x80180d size=12 status=0x0
+2026-12-25 05:17:20.401 Df Brave Browser[40504:789d7] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xbeef0003 cmd=0x801806 size=192 status=0x0
+2026-12-25 05:17:20.401 Df Brave Browser[40504:789d7] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xbeef0003 cmd=0x801301 size=16 status=0x0
+2026-12-25 05:17:20.401 Df Brave Browser[40504:789d7] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xbeef0003 cmd=0x801701 size=16 status=0x0
+2026-12-25 05:17:20.401 Df Brave Browser[40504:789d7] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   NVG_CONTROL_GENERIC cmd=0x800289 object=0xbeef0003 native=0xbeef0003 size=8 rc=0 status=0x0
+2026-12-25 05:17:20.401 Df Brave Browser[40504:789d7] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xbeef0003 cmd=0x800289 size=8 status=0x0
+2026-12-25 05:17:20.401 Df Brave Browser[40504:789d7] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xbeef0003 cmd=0x801102 size=16 status=0x0
+2026-12-25 05:17:20.401 Df Brave Browser[40504:789d7] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xbeef0003 cmd=0x801104 size=16 status=0x0
+2026-12-25 05:17:20.401 Df Brave Browser[40504:789d7] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xbeef0004 cmd=0x20801823 size=420 status=0x0
+2026-12-25 05:17:20.401 Df Brave Browser[40504:789d7] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   NVG_CONTROL_GENERIC cmd=0x20801801 object=0xbeef0004 native=0xbeef0004 size=16 rc=0 status=0x0
+2026-12-25 05:17:20.401 Df Brave Browser[40504:789d7] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xbeef0004 cmd=0x20801801 size=16 status=0x0
+2026-12-25 05:17:20.401 Df Brave Browser[40504:789d7] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xbeef0004 cmd=0x20801301 size=16 status=0x0
+2026-12-25 05:17:20.401 Df Brave Browser[40504:789d7] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xbeef0004 cmd=0x20801301 size=16 status=0x0
+2026-12-25 05:17:20.401 Df Brave Browser[40504:789d7] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   NVG_CONTROL_GENERIC cmd=0x20801315 object=0xbeef0004 native=0xbeef0004 size=16 rc=0 status=0x0
+2026-12-25 05:17:20.401 Df Brave Browser[40504:789d7] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xbeef0004 cmd=0x20801315 size=16 status=0x0
+2026-12-25 05:17:20.401 Df Brave Browser[40504:789d7] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   NVG_CONTROL_GENERIC cmd=0x20801352 object=0xbeef0004 native=0xbeef0004 size=32 rc=0 status=0x0
+2026-12-25 05:17:20.401 Df Brave Browser[40504:789d7] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xbeef0004 cmd=0x20801352 size=32 status=0x0
+2026-12-25 05:17:20.401 Df Brave Browser[40504:789d7] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   NVG_CONTROL_GENERIC cmd=0x20800102 object=0xbeef0004 native=0xbeef0004 size=588 rc=0 status=0x0
+2026-12-25 05:17:20.401 Df Brave Browser[40504:789d7] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xbeef0004 cmd=0x20800102 size=588 status=0x0
+2026-12-25 05:17:20.401 Df Brave Browser[40504:789d7] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   NVG_CONTROL_GENERIC cmd=0x20800142 object=0xbeef0004 native=0xbeef0004 size=4 rc=0 status=0x0
+2026-12-25 05:17:20.401 Df Brave Browser[40504:789d7] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xbeef0004 cmd=0x20800142 size=4 status=0x0
+2026-12-25 05:17:20.401 Df Brave Browser[40504:789d7] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xbeef0004 cmd=0x2080012f size=1824 status=0x56
+2026-12-25 05:17:20.401 Df Brave Browser[40504:789d7] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   NVG_CONTROL_GENERIC cmd=0x20800119 object=0xbeef0004 native=0xbeef0004 size=4 rc=0 status=0x0
+2026-12-25 05:17:20.401 Df Brave Browser[40504:789d7] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xbeef0004 cmd=0x20800119 size=4 status=0x0
+2026-12-25 05:17:20.401 Df Brave Browser[40504:789d7] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xbeef0004 cmd=0x20801201 size=32 status=0x0
+2026-12-25 05:17:20.401 Df Brave Browser[40504:789d7] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xbeef0004 cmd=0x20801206 size=40 status=0x0
+2026-12-25 05:17:20.401 Df Brave Browser[40504:789d7] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xbeef0004 cmd=0x2080121b size=10264 status=0x0
+2026-12-25 05:17:20.401 Df Brave Browser[40504:789d7] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   NVG_CONTROL_GENERIC cmd=0x20801701 object=0xbeef0004 native=0xbeef0004 size=16 rc=0 status=0x0
+2026-12-25 05:17:20.401 Df Brave Browser[40504:789d7] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xbeef0004 cmd=0x20801701 size=16 status=0x0
+2026-12-25 05:17:20.401 Df Brave Browser[40504:789d7] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   NVG_CONTROL_GENERIC cmd=0x20808159 object=0xbeef0004 native=0xbeef0004 size=332 rc=0 status=0x0
+2026-12-25 05:17:20.401 Df Brave Browser[40504:789d7] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xbeef0004 cmd=0x20808159 size=332 status=0x0
+2026-12-25 05:17:20.401 Df Brave Browser[40504:789d7] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   NVG_CONTROL_GENERIC cmd=0x20800102 object=0xbeef0004 native=0xbeef0004 size=588 rc=0 status=0x0
+2026-12-25 05:17:20.401 Df Brave Browser[40504:789d7] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xbeef0004 cmd=0x20800102 size=588 status=0x0
+2026-12-25 05:17:20.401 Df Brave Browser[40504:789d7] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xbeef0003 cmd=0x800292 size=804 status=0x0
+2026-12-25 05:17:20.401 Df Brave Browser[40504:789d7] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xc1d00688 cmd=0x102 size=108 status=0x0
+2026-12-25 05:17:20.401 Df Brave Browser[40504:789d7] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   alloc parent=0xbeef0004 object=0xbeef00de class=0xde status=0x0
+2026-12-25 05:17:20.401 Df Brave Browser[40504:789d7] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xc1d00688 cmd=0xd01 size=12 status=0x0
+2026-12-25 05:17:20.401 Df Brave Browser[40504:789d7] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   NVG_MAP_RM_REPLY status=0x0 flags=0x8001 bytes=3184 identity_mismatch=0x0 linear_present=1
+2026-12-25 05:17:20.401 Df Brave Browser[40504:789d7] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   NVG_MAP_IOKIT_REPLY kr=0x0 bytes=3184 address_present=1
+2026-12-25 05:17:20.401 Df Brave Browser[40504:789d7] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   NVG_PERSISTENT_MAP_PREPARE rc=0 status=0x0 rm=1 io=1 bytes=3184 bar1=0 guest_flags=0x1 hdevice=subdevice
+2026-12-25 05:17:20.401 Df Brave Browser[40504:789d7] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   ioctl fd=10 0xc038464e ok
+2026-12-25 05:17:20.401 Df Brave Browser[40504:789d7] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   alloc parent=0xbeef0004 object=0xbeef9960 class=0x9096 status=0x0
+2026-12-25 05:17:20.401 Df Brave Browser[40504:789d7] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade #1: NVG_SYSMEM_RESULT rc=-1 object=0xbeef0014 flags=0x2010 limit=0xfff mapped=0 status=0x0
+2026-12-25 05:17:20.401 Df Brave Browser[40504:789d7] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade #2: NVG_IOCTL fd=11 request=0xc0384627 rc=-1 guest_errno=95
+2026-12-25 05:17:20.401 Df Brave Browser[40504:789d7] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade: the 1 calls before (a refusal):
+2026-12-25 05:17:20.401 Df Brave Browser[40504:789d7] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   ioctl fd=11 0xc0384627 rc=-1 errno=95
+2026-12-25 05:17:20.401 Df Brave Browser[40504:789d7] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade #3: NVG_SYSMEM_RESULT rc=-1 object=0xbeef0014 flags=0x1010 limit=0xfff mapped=0 status=0x0
+2026-12-25 05:17:20.401 Df Brave Browser[40504:789d7] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade #4: NVG_IOCTL fd=11 request=0xc0384627 rc=-1 guest_errno=95
+2026-12-25 05:17:20.752 Df Brave Browser[40504:78932] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal: device parked for Brave Browser: the Vulkan device is made with the first GPU work
+2026-12-25 05:17:20.754 Df Brave Browser[40504:78932] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal: pipeline cache /var/folders/ft/c0d6vz3j5r38j9ht3zzq7sjw0000gn/C/com.theformidable.nvgmetal/pipelines/com.brave.Browser/95f201141bf067af93a728e1487e7094392945e2bc695e694fc9329acc884648: 0 KiB
+2026-12-25 05:17:20.754 Df Brave Browser[40504:78932] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal: caps: FAMILY_COMMON1    YES
+2026-12-25 05:17:20.754 Df Brave Browser[40504:78932] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal: caps: FAMILY_COMMON2    YES
+2026-12-25 05:17:20.754 Df Brave Browser[40504:78932] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal: caps: ICB               YES
+2026-12-25 05:17:20.754 Df Brave Browser[40504:78932] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal: caps: ICB_GPU           YES
+2026-12-25 05:17:20.754 Df Brave Browser[40504:78932] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal: caps: FAMILY_COMMON3    YES
+2026-12-25 05:17:20.754 Df Brave Browser[40504:78932] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal: caps: FAMILY_MAC2       YES
+2026-12-25 05:17:20.754 Df Brave Browser[40504:78932] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal: caps: FAMILY_METAL3     YES
+2026-12-25 05:17:20.754 Df Brave Browser[40504:78932] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal: caps: ARGBUF_TIER2      YES
+2026-12-25 05:17:20.754 Df Brave Browser[40504:78932] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal: caps: RW_TEXTURE_TIER1  YES
+2026-12-25 05:17:20.754 Df Brave Browser[40504:78932] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal: caps: RW_TEXTURE_TIER2  YES
+2026-12-25 05:17:20.754 Df Brave Browser[40504:78932] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal: caps: SAMPLE_POSITIONS  YES
+2026-12-25 05:17:20.754 Df Brave Browser[40504:78932] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal: caps: BARYCENTRICS      YES
+2026-12-25 05:17:20.754 Df Brave Browser[40504:78932] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal: caps: FUNCTION_POINTERS YES
+2026-12-25 05:17:20.754 Df Brave Browser[40504:78932] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal: caps: FUNCTION_POINTERS_RENDER YES
+2026-12-25 05:17:20.754 Df Brave Browser[40504:78932] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal: caps: DYNAMIC_LIBRARIES YES
+2026-12-25 05:17:20.754 Df Brave Browser[40504:78932] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal: caps: VERTEX_AMPLIFICATION YES
+2026-12-25 05:17:20.754 Df Brave Browser[40504:78932] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal: caps: RASTER_ORDER_GROUPS YES
+2026-12-25 05:17:20.754 Df Brave Browser[40504:78932] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal: caps: RAYTRACING        NO: RAYTRACING: the device was made without ray tracing (acceleration structures and ray query)
+2026-12-25 05:17:20.754 Df Brave Browser[40504:78932] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal: caps: SAMPLES_2         YES
+2026-12-25 05:17:20.754 Df Brave Browser[40504:78932] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal: caps: SAMPLES_4         YES
+2026-12-25 05:17:20.754 Df Brave Browser[40504:78932] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal: caps: SAMPLES_8         YES
+2026-12-25 05:17:20.754 Df Brave Browser[40504:78932] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal: caps: ASTC              NO: ASTC: absent from the GPU
+2026-12-25 05:17:20.754 Df Brave Browser[40504:78932] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal: caps: BC                YES
+2026-12-25 05:17:20.754 Df Brave Browser[40504:78932] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal: caps: maxBufferLength   8546942976 (maxBufferSize 1099511627776, maxMemoryAllocationSize 18446744073709551615, Private heap 8546942976, Shared heap 25769803776)
+2026-12-25 05:17:20.754 Df Brave Browser[40504:78932] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal: device NVIDIA GeForce RTX 5050 on accelerator port 120835 (registry id 0x100000418) for Brave Browser: 8151 MiB VRAM, keys /var/folders/ft/c0d6vz3j5r38j9ht3zzq7sjw0000gn/C/com.theformidable.nvgmetal/s3keys.bin, compute layout measured, graphics layout measured
+2026-12-25 05:17:20.756 Df Brave Browser[40504:78932] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal: MetalFX: no DLSS on this device: MetalFX is not loaded in this process
+2026-12-25 05:17:20.757 Df Brave Browser[40504:7893b] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal: video: H.264/HEVC decoder registered in Brave Browser: 0
+2026-12-25 05:17:20.899 Df Brave Browser[40504:7893b] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal: video: encoders registered in Brave Browser: 0
+2026-12-25 05:17:59.030 Df Brave Browser[40609:78e55] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal: env NVG_CRASH_LOG=1 from /Users/Shared/xnu-nvg/env.txt (already set: kept)
+2026-12-25 05:17:59.030 Df Brave Browser[40609:78e55] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal: env NVG_HANG_TRACE=Claude Helper from /Users/Shared/xnu-nvg/env.txt (already set: kept)
+2026-12-25 05:17:59.030 Df Brave Browser[40609:78e55] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal: crash log on (NVG_CRASH_LOG=1): SIGSEGV/SIGBUS/SIGILL/SIGFPE/SIGABRT/SIGTRAP backtraces go to the unified log
+2026-12-25 05:17:59.638 Df Brave Browser[40609:78f09] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade: the 96 calls before (a refusal):
+2026-12-25 05:17:59.638 Df Brave Browser[40609:78f09] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   NVG_CONTROL_GENERIC cmd=0x20801701 object=0xbfef0301 native=0xbfef0301 size=16 rc=0 status=0x0
+2026-12-25 05:17:59.638 Df Brave Browser[40609:78f09] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xbfef0301 cmd=0x20801701 size=16 status=0x0
+2026-12-25 05:17:59.638 Df Brave Browser[40609:78f09] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xbfef0300 cmd=0x800292 size=804 status=0x0
+2026-12-25 05:17:59.638 Df Brave Browser[40609:78f09] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xbfef0073 cmd=0x730101 size=2 status=0x0
+2026-12-25 05:17:59.638 Df Brave Browser[40609:78f09] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xbfef0073 cmd=0x730101 size=2 status=0x0
+2026-12-25 05:17:59.638 Df Brave Browser[40609:78f09] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xbfef0301 cmd=0x20800403 size=8 status=0x0
+2026-12-25 05:17:59.638 Df Brave Browser[40609:78f09] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   ioctl fd=10 0xc04846d2 ok
+2026-12-25 05:17:59.638 Df Brave Browser[40609:78f09] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   ioctl fd=10 0xc90046c8 ok
+2026-12-25 05:17:59.638 Df Brave Browser[40609:78f09] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   alloc parent=0x0 object=0xc1d00692 class=0x0 status=0x0
+2026-12-25 05:17:59.638 Df Brave Browser[40609:78f09] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xc1d00692 cmd=0x204 size=4 status=0x0
+2026-12-25 05:17:59.638 Df Brave Browser[40609:78f09] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xc1d00692 cmd=0x301 size=16 status=0x0
+2026-12-25 05:17:59.638 Df Brave Browser[40609:78f09] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   alloc parent=0x0 object=0xc1d00693 class=0x0 status=0x0
+2026-12-25 05:17:59.638 Df Brave Browser[40609:78f09] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xc1d00693 cmd=0x288 size=3076 status=0x0
+2026-12-25 05:17:59.638 Df Brave Browser[40609:78f09] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   ioctl fd=10 0xc0104629 ok
+2026-12-25 05:17:59.638 Df Brave Browser[40609:78f09] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xc1d00692 cmd=0x201 size=128 status=0x0
+2026-12-25 05:17:59.638 Df Brave Browser[40609:78f09] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xc1d00692 cmd=0x202 size=40 status=0x0
+2026-12-25 05:17:59.638 Df Brave Browser[40609:78f09] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   ioctl fd=11 0xc00446c9 ok
+2026-12-25 05:17:59.638 Df Brave Browser[40609:78f09] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   ioctl fd=11 0xc23046d7 ok
+2026-12-25 05:17:59.638 Df Brave Browser[40609:78f09] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xc1d00692 cmd=0x205 size=32 status=0x0
+2026-12-25 05:17:59.638 Df Brave Browser[40609:78f09] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   NVG_OBSERVED_DEVICE_NATIVE client=0xc1d00692 native_object=0xbeef0003
+2026-12-25 05:17:59.638 Df Brave Browser[40609:78f09] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   NVG_ADVANCED_DEVICE_NATIVE client=0xc1d00692 native_object=0xbeef0003 va_size=0x10000000000
+2026-12-25 05:17:59.638 Df Brave Browser[40609:78f09] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   alloc parent=0xc1d00692 object=0xbeef0003 class=0x80 status=0x0
+2026-12-25 05:17:59.638 Df Brave Browser[40609:78f09] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xbeef0003 cmd=0x800292 size=804 status=0x0
+2026-12-25 05:17:59.638 Df Brave Browser[40609:78f09] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   NVG_CONTROL_GENERIC cmd=0x800280 object=0xbeef0003 native=0xbeef0003 size=4 rc=0 status=0x0
+2026-12-25 05:17:59.638 Df Brave Browser[40609:78f09] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xbeef0003 cmd=0x800280 size=4 status=0x0
+2026-12-25 05:17:59.638 Df Brave Browser[40609:78f09] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xc1d00692 cmd=0x202 size=40 status=0x0
+2026-12-25 05:17:59.638 Df Brave Browser[40609:78f09] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xc1d00692 cmd=0x201 size=128 status=0x0
+2026-12-25 05:17:59.638 Df Brave Browser[40609:78f09] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xc1d00692 cmd=0x202 size=40 status=0x0
+2026-12-25 05:17:59.638 Df Brave Browser[40609:78f09] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   ioctl fd=12 0xc00446c9 ok
+2026-12-25 05:17:59.638 Df Brave Browser[40609:78f09] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   alloc parent=0xbeef0003 object=0xbeef0004 class=0x2080 status=0x0
+2026-12-25 05:17:59.638 Df Brave Browser[40609:78f09] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   NVG_CONTROL_GENERIC cmd=0x20800142 object=0xbeef0004 native=0xbeef0004 size=4 rc=0 status=0x0
+2026-12-25 05:17:59.638 Df Brave Browser[40609:78f09] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xbeef0004 cmd=0x20800142 size=4 status=0x0
+2026-12-25 05:17:59.638 Df Brave Browser[40609:78f09] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xc1d00692 cmd=0x205 size=32 status=0x0
+2026-12-25 05:17:59.638 Df Brave Browser[40609:78f09] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   alloc parent=0xbeef0003 object=0xbeef0073 class=0x73 status=0x0
+2026-12-25 05:17:59.638 Df Brave Browser[40609:78f09] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   NVG_CONTROL_GENERIC cmd=0x20800102 object=0xbeef0004 native=0xbeef0004 size=588 rc=0 status=0x0
+2026-12-25 05:17:59.638 Df Brave Browser[40609:78f09] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xbeef0004 cmd=0x20800102 size=588 status=0x0
+2026-12-25 05:17:59.638 Df Brave Browser[40609:78f09] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   ioctl fd=11 0xc0384627 ok
+2026-12-25 05:17:59.638 Df Brave Browser[40609:78f09] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xbeef0004 cmd=0x20801301 size=16 status=0x0
+2026-12-25 05:17:59.638 Df Brave Browser[40609:78f09] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   NVG_LEGACY_FB_NATIVE rc=0 status=0x0 limit=0x1fd6fffff
+2026-12-25 05:17:59.638 Df Brave Browser[40609:78f09] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   ioctl fd=11 0xc0384627 ok
+2026-12-25 05:17:59.638 Df Brave Browser[40609:78f09] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   alloc parent=0xbeef0004 object=0xbeefc360 class=0xc661 status=0x0
+2026-12-25 05:17:59.638 Df Brave Browser[40609:78f09] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xc1d00692 cmd=0xd01 size=12 status=0x0
+2026-12-25 05:17:59.638 Df Brave Browser[40609:78f09] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   NVG_MAP_RM_REPLY status=0x0 flags=0x10000 bytes=65536 identity_mismatch=0x0 linear_present=1
+2026-12-25 05:17:59.638 Df Brave Browser[40609:78f09] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   NVG_MAP_IOKIT_REPLY kr=0x0 bytes=65536 address_present=1
+2026-12-25 05:17:59.638 Df Brave Browser[40609:78f09] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   NVG_PERSISTENT_MAP_PREPARE rc=0 status=0x0 rm=1 io=1 bytes=65536 bar1=1 guest_flags=0x0 hdevice=subdevice
+2026-12-25 05:17:59.638 Df Brave Browser[40609:78f09] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   ioctl fd=10 0xc038464e ok
+2026-12-25 05:17:59.638 Df Brave Browser[40609:78f09] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   NVG_PERSISTENT_MAP_UPDATE rc=0 status=0x0
+2026-12-25 05:17:59.638 Df Brave Browser[40609:78f09] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   ioctl fd=10 0xc028465e ok
+2026-12-25 05:17:59.638 Df Brave Browser[40609:78f09] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   alloc parent=0xbeef0004 object=0xbeefc660 class=0xc661 status=0x0
+2026-12-25 05:17:59.638 Df Brave Browser[40609:78f09] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xc1d00692 cmd=0xd01 size=12 status=0x0
+2026-12-25 05:17:59.638 Df Brave Browser[40609:78f09] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   NVG_MAP_RM_REPLY status=0x0 flags=0x0 bytes=65536 identity_mismatch=0x0 linear_present=1
+2026-12-25 05:17:59.638 Df Brave Browser[40609:78f09] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   NVG_MAP_IOKIT_REPLY kr=0x0 bytes=65536 address_present=1
+2026-12-25 05:17:59.638 Df Brave Browser[40609:78f09] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   NVG_PERSISTENT_MAP_PREPARE rc=0 status=0x0 rm=1 io=1 bytes=65536 bar1=0 guest_flags=0x0 hdevice=subdevice
+2026-12-25 05:17:59.638 Df Brave Browser[40609:78f09] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   ioctl fd=10 0xc038464e ok
+2026-12-25 05:17:59.638 Df Brave Browser[40609:78f09] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xbeef0003 cmd=0x80180d size=12 status=0x0
+2026-12-25 05:17:59.638 Df Brave Browser[40609:78f09] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xbeef0003 cmd=0x801806 size=192 status=0x0
+2026-12-25 05:17:59.638 Df Brave Browser[40609:78f09] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xbeef0003 cmd=0x801301 size=16 status=0x0
+2026-12-25 05:17:59.638 Df Brave Browser[40609:78f09] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xbeef0003 cmd=0x801701 size=16 status=0x0
+2026-12-25 05:17:59.638 Df Brave Browser[40609:78f09] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   NVG_CONTROL_GENERIC cmd=0x800289 object=0xbeef0003 native=0xbeef0003 size=8 rc=0 status=0x0
+2026-12-25 05:17:59.638 Df Brave Browser[40609:78f09] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xbeef0003 cmd=0x800289 size=8 status=0x0
+2026-12-25 05:17:59.638 Df Brave Browser[40609:78f09] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xbeef0003 cmd=0x801102 size=16 status=0x0
+2026-12-25 05:17:59.638 Df Brave Browser[40609:78f09] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xbeef0003 cmd=0x801104 size=16 status=0x0
+2026-12-25 05:17:59.638 Df Brave Browser[40609:78f09] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xbeef0004 cmd=0x20801823 size=420 status=0x0
+2026-12-25 05:17:59.638 Df Brave Browser[40609:78f09] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   NVG_CONTROL_GENERIC cmd=0x20801801 object=0xbeef0004 native=0xbeef0004 size=16 rc=0 status=0x0
+2026-12-25 05:17:59.638 Df Brave Browser[40609:78f09] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xbeef0004 cmd=0x20801801 size=16 status=0x0
+2026-12-25 05:17:59.638 Df Brave Browser[40609:78f09] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xbeef0004 cmd=0x20801301 size=16 status=0x0
+2026-12-25 05:17:59.638 Df Brave Browser[40609:78f09] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xbeef0004 cmd=0x20801301 size=16 status=0x0
+2026-12-25 05:17:59.638 Df Brave Browser[40609:78f09] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   NVG_CONTROL_GENERIC cmd=0x20801315 object=0xbeef0004 native=0xbeef0004 size=16 rc=0 status=0x0
+2026-12-25 05:17:59.638 Df Brave Browser[40609:78f09] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xbeef0004 cmd=0x20801315 size=16 status=0x0
+2026-12-25 05:17:59.638 Df Brave Browser[40609:78f09] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   NVG_CONTROL_GENERIC cmd=0x20801352 object=0xbeef0004 native=0xbeef0004 size=32 rc=0 status=0x0
+2026-12-25 05:17:59.638 Df Brave Browser[40609:78f09] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xbeef0004 cmd=0x20801352 size=32 status=0x0
+2026-12-25 05:17:59.638 Df Brave Browser[40609:78f09] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   NVG_CONTROL_GENERIC cmd=0x20800102 object=0xbeef0004 native=0xbeef0004 size=588 rc=0 status=0x0
+2026-12-25 05:17:59.638 Df Brave Browser[40609:78f09] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xbeef0004 cmd=0x20800102 size=588 status=0x0
+2026-12-25 05:17:59.638 Df Brave Browser[40609:78f09] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   NVG_CONTROL_GENERIC cmd=0x20800142 object=0xbeef0004 native=0xbeef0004 size=4 rc=0 status=0x0
+2026-12-25 05:17:59.638 Df Brave Browser[40609:78f09] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xbeef0004 cmd=0x20800142 size=4 status=0x0
+2026-12-25 05:17:59.638 Df Brave Browser[40609:78f09] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xbeef0004 cmd=0x2080012f size=1824 status=0x56
+2026-12-25 05:17:59.638 Df Brave Browser[40609:78f09] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   NVG_CONTROL_GENERIC cmd=0x20800119 object=0xbeef0004 native=0xbeef0004 size=4 rc=0 status=0x0
+2026-12-25 05:17:59.638 Df Brave Browser[40609:78f09] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xbeef0004 cmd=0x20800119 size=4 status=0x0
+2026-12-25 05:17:59.638 Df Brave Browser[40609:78f09] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xbeef0004 cmd=0x20801201 size=32 status=0x0
+2026-12-25 05:17:59.638 Df Brave Browser[40609:78f09] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xbeef0004 cmd=0x20801206 size=40 status=0x0
+2026-12-25 05:17:59.638 Df Brave Browser[40609:78f09] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xbeef0004 cmd=0x2080121b size=10264 status=0x0
+2026-12-25 05:17:59.638 Df Brave Browser[40609:78f09] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   NVG_CONTROL_GENERIC cmd=0x20801701 object=0xbeef0004 native=0xbeef0004 size=16 rc=0 status=0x0
+2026-12-25 05:17:59.638 Df Brave Browser[40609:78f09] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xbeef0004 cmd=0x20801701 size=16 status=0x0
+2026-12-25 05:17:59.638 Df Brave Browser[40609:78f09] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   NVG_CONTROL_GENERIC cmd=0x20808159 object=0xbeef0004 native=0xbeef0004 size=332 rc=0 status=0x0
+2026-12-25 05:17:59.638 Df Brave Browser[40609:78f09] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xbeef0004 cmd=0x20808159 size=332 status=0x0
+2026-12-25 05:17:59.638 Df Brave Browser[40609:78f09] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   NVG_CONTROL_GENERIC cmd=0x20800102 object=0xbeef0004 native=0xbeef0004 size=588 rc=0 status=0x0
+2026-12-25 05:17:59.638 Df Brave Browser[40609:78f09] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xbeef0004 cmd=0x20800102 size=588 status=0x0
+2026-12-25 05:17:59.638 Df Brave Browser[40609:78f09] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xbeef0003 cmd=0x800292 size=804 status=0x0
+2026-12-25 05:17:59.638 Df Brave Browser[40609:78f09] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xc1d00692 cmd=0x102 size=108 status=0x0
+2026-12-25 05:17:59.638 Df Brave Browser[40609:78f09] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   alloc parent=0xbeef0004 object=0xbeef00de class=0xde status=0x0
+2026-12-25 05:17:59.638 Df Brave Browser[40609:78f09] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xc1d00692 cmd=0xd01 size=12 status=0x0
+2026-12-25 05:17:59.638 Df Brave Browser[40609:78f09] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   NVG_MAP_RM_REPLY status=0x0 flags=0x8001 bytes=3184 identity_mismatch=0x0 linear_present=1
+2026-12-25 05:17:59.638 Df Brave Browser[40609:78f09] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   NVG_MAP_IOKIT_REPLY kr=0x0 bytes=3184 address_present=1
+2026-12-25 05:17:59.638 Df Brave Browser[40609:78f09] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   NVG_PERSISTENT_MAP_PREPARE rc=0 status=0x0 rm=1 io=1 bytes=3184 bar1=0 guest_flags=0x1 hdevice=subdevice
+2026-12-25 05:17:59.638 Df Brave Browser[40609:78f09] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   ioctl fd=10 0xc038464e ok
+2026-12-25 05:17:59.638 Df Brave Browser[40609:78f09] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   alloc parent=0xbeef0004 object=0xbeef9960 class=0x9096 status=0x0
+2026-12-25 05:17:59.638 Df Brave Browser[40609:78f09] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade #1: NVG_SYSMEM_RESULT rc=-1 object=0xbeef0014 flags=0x2010 limit=0xfff mapped=0 status=0x0
+2026-12-25 05:17:59.638 Df Brave Browser[40609:78f09] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade #2: NVG_IOCTL fd=11 request=0xc0384627 rc=-1 guest_errno=95
+2026-12-25 05:17:59.639 Df Brave Browser[40609:78f09] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade: the 1 calls before (a refusal):
+2026-12-25 05:17:59.639 Df Brave Browser[40609:78f09] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   ioctl fd=11 0xc0384627 rc=-1 errno=95
+2026-12-25 05:17:59.639 Df Brave Browser[40609:78f09] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade #3: NVG_SYSMEM_RESULT rc=-1 object=0xbeef0014 flags=0x1010 limit=0xfff mapped=0 status=0x0
+2026-12-25 05:17:59.639 Df Brave Browser[40609:78f09] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade #4: NVG_IOCTL fd=11 request=0xc0384627 rc=-1 guest_errno=95
+2026-12-25 05:17:59.977 Df Brave Browser[40609:78e55] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal: device parked for Brave Browser: the Vulkan device is made with the first GPU work
+2026-12-25 05:17:59.979 Df Brave Browser[40609:78e55] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal: pipeline cache /var/folders/ft/c0d6vz3j5r38j9ht3zzq7sjw0000gn/C/com.theformidable.nvgmetal/pipelines/com.brave.Browser/95f201141bf067af93a728e1487e7094392945e2bc695e694fc9329acc884648: 0 KiB
+2026-12-25 05:17:59.979 Df Brave Browser[40609:78e55] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal: caps: FAMILY_COMMON1    YES
+2026-12-25 05:17:59.979 Df Brave Browser[40609:78e55] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal: caps: FAMILY_COMMON2    YES
+2026-12-25 05:17:59.979 Df Brave Browser[40609:78e55] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal: caps: ICB               YES
+2026-12-25 05:17:59.979 Df Brave Browser[40609:78e55] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal: caps: ICB_GPU           YES
+2026-12-25 05:17:59.979 Df Brave Browser[40609:78e55] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal: caps: FAMILY_COMMON3    YES
+2026-12-25 05:17:59.979 Df Brave Browser[40609:78e55] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal: caps: FAMILY_MAC2       YES
+2026-12-25 05:17:59.979 Df Brave Browser[40609:78e55] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal: caps: FAMILY_METAL3     YES
+2026-12-25 05:17:59.979 Df Brave Browser[40609:78e55] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal: caps: ARGBUF_TIER2      YES
+2026-12-25 05:17:59.979 Df Brave Browser[40609:78e55] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal: caps: RW_TEXTURE_TIER1  YES
+2026-12-25 05:17:59.979 Df Brave Browser[40609:78e55] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal: caps: RW_TEXTURE_TIER2  YES
+2026-12-25 05:17:59.979 Df Brave Browser[40609:78e55] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal: caps: SAMPLE_POSITIONS  YES
+2026-12-25 05:17:59.979 Df Brave Browser[40609:78e55] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal: caps: BARYCENTRICS      YES
+2026-12-25 05:17:59.979 Df Brave Browser[40609:78e55] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal: caps: FUNCTION_POINTERS YES
+2026-12-25 05:17:59.979 Df Brave Browser[40609:78e55] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal: caps: FUNCTION_POINTERS_RENDER YES
+2026-12-25 05:17:59.979 Df Brave Browser[40609:78e55] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal: caps: DYNAMIC_LIBRARIES YES
+2026-12-25 05:17:59.979 Df Brave Browser[40609:78e55] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal: caps: VERTEX_AMPLIFICATION YES
+2026-12-25 05:17:59.979 Df Brave Browser[40609:78e55] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal: caps: RASTER_ORDER_GROUPS YES
+2026-12-25 05:17:59.979 Df Brave Browser[40609:78e55] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal: caps: RAYTRACING        NO: RAYTRACING: the device was made without ray tracing (acceleration structures and ray query)
+2026-12-25 05:17:59.979 Df Brave Browser[40609:78e55] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal: caps: SAMPLES_2         YES
+2026-12-25 05:17:59.979 Df Brave Browser[40609:78e55] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal: caps: SAMPLES_4         YES
+2026-12-25 05:17:59.979 Df Brave Browser[40609:78e55] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal: caps: SAMPLES_8         YES
+2026-12-25 05:17:59.979 Df Brave Browser[40609:78e55] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal: caps: ASTC              NO: ASTC: absent from the GPU
+2026-12-25 05:17:59.979 Df Brave Browser[40609:78e55] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal: caps: BC                YES
+2026-12-25 05:17:59.979 Df Brave Browser[40609:78e55] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal: caps: maxBufferLength   8546942976 (maxBufferSize 1099511627776, maxMemoryAllocationSize 18446744073709551615, Private heap 8546942976, Shared heap 25769803776)
+2026-12-25 05:17:59.979 Df Brave Browser[40609:78e55] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal: device NVIDIA GeForce RTX 5050 on accelerator port 121603 (registry id 0x100000418) for Brave Browser: 8151 MiB VRAM, keys /var/folders/ft/c0d6vz3j5r38j9ht3zzq7sjw0000gn/C/com.theformidable.nvgmetal/s3keys.bin, compute layout measured, graphics layout measured
+2026-12-25 05:17:59.981 Df Brave Browser[40609:78e55] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal: MetalFX: no DLSS on this device: MetalFX is not loaded in this process
+2026-12-25 05:17:59.982 Df Brave Browser[40609:78ea0] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal: video: H.264/HEVC decoder registered in Brave Browser: 0
+2026-12-25 05:18:00.132 Df Brave Browser[40609:78ea0] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal: video: encoders registered in Brave Browser: 0
+2026-12-25 05:18:38.144 Df Brave Browser[40700:79325] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal: env NVG_CRASH_LOG=1 from /Users/Shared/xnu-nvg/env.txt (already set: kept)
+2026-12-25 05:18:38.144 Df Brave Browser[40700:79325] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal: env NVG_HANG_TRACE=Claude Helper from /Users/Shared/xnu-nvg/env.txt (already set: kept)
+2026-12-25 05:18:38.144 Df Brave Browser[40700:79325] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal: crash log on (NVG_CRASH_LOG=1): SIGSEGV/SIGBUS/SIGILL/SIGFPE/SIGABRT/SIGTRAP backtraces go to the unified log
+2026-12-25 05:18:38.774 Df Brave Browser[40700:793c8] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade: the 96 calls before (a refusal):
+2026-12-25 05:18:38.774 Df Brave Browser[40700:793c8] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   NVG_CONTROL_GENERIC cmd=0x20801701 object=0xbfef0301 native=0xbfef0301 size=16 rc=0 status=0x0
+2026-12-25 05:18:38.774 Df Brave Browser[40700:793c8] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xbfef0301 cmd=0x20801701 size=16 status=0x0
+2026-12-25 05:18:38.774 Df Brave Browser[40700:793c8] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xbfef0300 cmd=0x800292 size=804 status=0x0
+2026-12-25 05:18:38.774 Df Brave Browser[40700:793c8] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xbfef0073 cmd=0x730101 size=2 status=0x0
+2026-12-25 05:18:38.774 Df Brave Browser[40700:793c8] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xbfef0073 cmd=0x730101 size=2 status=0x0
+2026-12-25 05:18:38.774 Df Brave Browser[40700:793c8] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xbfef0301 cmd=0x20800403 size=8 status=0x0
+2026-12-25 05:18:38.774 Df Brave Browser[40700:793c8] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   ioctl fd=10 0xc04846d2 ok
+2026-12-25 05:18:38.774 Df Brave Browser[40700:793c8] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   ioctl fd=10 0xc90046c8 ok
+2026-12-25 05:18:38.774 Df Brave Browser[40700:793c8] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   alloc parent=0x0 object=0xc1d0069c class=0x0 status=0x0
+2026-12-25 05:18:38.774 Df Brave Browser[40700:793c8] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xc1d0069c cmd=0x204 size=4 status=0x0
+2026-12-25 05:18:38.774 Df Brave Browser[40700:793c8] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xc1d0069c cmd=0x301 size=16 status=0x0
+2026-12-25 05:18:38.774 Df Brave Browser[40700:793c8] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   alloc parent=0x0 object=0xc1d0069d class=0x0 status=0x0
+2026-12-25 05:18:38.774 Df Brave Browser[40700:793c8] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xc1d0069d cmd=0x288 size=3076 status=0x0
+2026-12-25 05:18:38.774 Df Brave Browser[40700:793c8] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   ioctl fd=10 0xc0104629 ok
+2026-12-25 05:18:38.774 Df Brave Browser[40700:793c8] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xc1d0069c cmd=0x201 size=128 status=0x0
+2026-12-25 05:18:38.774 Df Brave Browser[40700:793c8] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xc1d0069c cmd=0x202 size=40 status=0x0
+2026-12-25 05:18:38.774 Df Brave Browser[40700:793c8] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   ioctl fd=11 0xc00446c9 ok
+2026-12-25 05:18:38.774 Df Brave Browser[40700:793c8] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   ioctl fd=11 0xc23046d7 ok
+2026-12-25 05:18:38.774 Df Brave Browser[40700:793c8] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xc1d0069c cmd=0x205 size=32 status=0x0
+2026-12-25 05:18:38.774 Df Brave Browser[40700:793c8] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   NVG_OBSERVED_DEVICE_NATIVE client=0xc1d0069c native_object=0xbeef0003
+2026-12-25 05:18:38.774 Df Brave Browser[40700:793c8] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   NVG_ADVANCED_DEVICE_NATIVE client=0xc1d0069c native_object=0xbeef0003 va_size=0x10000000000
+2026-12-25 05:18:38.774 Df Brave Browser[40700:793c8] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   alloc parent=0xc1d0069c object=0xbeef0003 class=0x80 status=0x0
+2026-12-25 05:18:38.774 Df Brave Browser[40700:793c8] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xbeef0003 cmd=0x800292 size=804 status=0x0
+2026-12-25 05:18:38.774 Df Brave Browser[40700:793c8] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   NVG_CONTROL_GENERIC cmd=0x800280 object=0xbeef0003 native=0xbeef0003 size=4 rc=0 status=0x0
+2026-12-25 05:18:38.774 Df Brave Browser[40700:793c8] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xbeef0003 cmd=0x800280 size=4 status=0x0
+2026-12-25 05:18:38.774 Df Brave Browser[40700:793c8] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xc1d0069c cmd=0x202 size=40 status=0x0
+2026-12-25 05:18:38.774 Df Brave Browser[40700:793c8] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xc1d0069c cmd=0x201 size=128 status=0x0
+2026-12-25 05:18:38.774 Df Brave Browser[40700:793c8] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xc1d0069c cmd=0x202 size=40 status=0x0
+2026-12-25 05:18:38.774 Df Brave Browser[40700:793c8] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   ioctl fd=12 0xc00446c9 ok
+2026-12-25 05:18:38.774 Df Brave Browser[40700:793c8] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   alloc parent=0xbeef0003 object=0xbeef0004 class=0x2080 status=0x0
+2026-12-25 05:18:38.774 Df Brave Browser[40700:793c8] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   NVG_CONTROL_GENERIC cmd=0x20800142 object=0xbeef0004 native=0xbeef0004 size=4 rc=0 status=0x0
+2026-12-25 05:18:38.774 Df Brave Browser[40700:793c8] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xbeef0004 cmd=0x20800142 size=4 status=0x0
+2026-12-25 05:18:38.774 Df Brave Browser[40700:793c8] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xc1d0069c cmd=0x205 size=32 status=0x0
+2026-12-25 05:18:38.774 Df Brave Browser[40700:793c8] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   alloc parent=0xbeef0003 object=0xbeef0073 class=0x73 status=0x0
+2026-12-25 05:18:38.774 Df Brave Browser[40700:793c8] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   NVG_CONTROL_GENERIC cmd=0x20800102 object=0xbeef0004 native=0xbeef0004 size=588 rc=0 status=0x0
+2026-12-25 05:18:38.774 Df Brave Browser[40700:793c8] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xbeef0004 cmd=0x20800102 size=588 status=0x0
+2026-12-25 05:18:38.774 Df Brave Browser[40700:793c8] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   ioctl fd=11 0xc0384627 ok
+2026-12-25 05:18:38.774 Df Brave Browser[40700:793c8] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xbeef0004 cmd=0x20801301 size=16 status=0x0
+2026-12-25 05:18:38.774 Df Brave Browser[40700:793c8] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   NVG_LEGACY_FB_NATIVE rc=0 status=0x0 limit=0x1fd6fffff
+2026-12-25 05:18:38.774 Df Brave Browser[40700:793c8] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   ioctl fd=11 0xc0384627 ok
+2026-12-25 05:18:38.774 Df Brave Browser[40700:793c8] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   alloc parent=0xbeef0004 object=0xbeefc360 class=0xc661 status=0x0
+2026-12-25 05:18:38.774 Df Brave Browser[40700:793c8] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xc1d0069c cmd=0xd01 size=12 status=0x0
+2026-12-25 05:18:38.774 Df Brave Browser[40700:793c8] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   NVG_MAP_RM_REPLY status=0x0 flags=0x10000 bytes=65536 identity_mismatch=0x0 linear_present=1
+2026-12-25 05:18:38.774 Df Brave Browser[40700:793c8] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   NVG_MAP_IOKIT_REPLY kr=0x0 bytes=65536 address_present=1
+2026-12-25 05:18:38.774 Df Brave Browser[40700:793c8] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   NVG_PERSISTENT_MAP_PREPARE rc=0 status=0x0 rm=1 io=1 bytes=65536 bar1=1 guest_flags=0x0 hdevice=subdevice
+2026-12-25 05:18:38.774 Df Brave Browser[40700:793c8] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   ioctl fd=10 0xc038464e ok
+2026-12-25 05:18:38.774 Df Brave Browser[40700:793c8] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   NVG_PERSISTENT_MAP_UPDATE rc=0 status=0x0
+2026-12-25 05:18:38.774 Df Brave Browser[40700:793c8] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   ioctl fd=10 0xc028465e ok
+2026-12-25 05:18:38.774 Df Brave Browser[40700:793c8] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   alloc parent=0xbeef0004 object=0xbeefc660 class=0xc661 status=0x0
+2026-12-25 05:18:38.774 Df Brave Browser[40700:793c8] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xc1d0069c cmd=0xd01 size=12 status=0x0
+2026-12-25 05:18:38.774 Df Brave Browser[40700:793c8] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   NVG_MAP_RM_REPLY status=0x0 flags=0x0 bytes=65536 identity_mismatch=0x0 linear_present=1
+2026-12-25 05:18:38.774 Df Brave Browser[40700:793c8] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   NVG_MAP_IOKIT_REPLY kr=0x0 bytes=65536 address_present=1
+2026-12-25 05:18:38.774 Df Brave Browser[40700:793c8] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   NVG_PERSISTENT_MAP_PREPARE rc=0 status=0x0 rm=1 io=1 bytes=65536 bar1=0 guest_flags=0x0 hdevice=subdevice
+2026-12-25 05:18:38.774 Df Brave Browser[40700:793c8] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   ioctl fd=10 0xc038464e ok
+2026-12-25 05:18:38.774 Df Brave Browser[40700:793c8] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xbeef0003 cmd=0x80180d size=12 status=0x0
+2026-12-25 05:18:38.774 Df Brave Browser[40700:793c8] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xbeef0003 cmd=0x801806 size=192 status=0x0
+2026-12-25 05:18:38.774 Df Brave Browser[40700:793c8] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xbeef0003 cmd=0x801301 size=16 status=0x0
+2026-12-25 05:18:38.774 Df Brave Browser[40700:793c8] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xbeef0003 cmd=0x801701 size=16 status=0x0
+2026-12-25 05:18:38.774 Df Brave Browser[40700:793c8] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   NVG_CONTROL_GENERIC cmd=0x800289 object=0xbeef0003 native=0xbeef0003 size=8 rc=0 status=0x0
+2026-12-25 05:18:38.774 Df Brave Browser[40700:793c8] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xbeef0003 cmd=0x800289 size=8 status=0x0
+2026-12-25 05:18:38.774 Df Brave Browser[40700:793c8] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xbeef0003 cmd=0x801102 size=16 status=0x0
+2026-12-25 05:18:38.774 Df Brave Browser[40700:793c8] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xbeef0003 cmd=0x801104 size=16 status=0x0
+2026-12-25 05:18:38.774 Df Brave Browser[40700:793c8] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xbeef0004 cmd=0x20801823 size=420 status=0x0
+2026-12-25 05:18:38.774 Df Brave Browser[40700:793c8] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   NVG_CONTROL_GENERIC cmd=0x20801801 object=0xbeef0004 native=0xbeef0004 size=16 rc=0 status=0x0
+2026-12-25 05:18:38.774 Df Brave Browser[40700:793c8] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xbeef0004 cmd=0x20801801 size=16 status=0x0
+2026-12-25 05:18:38.774 Df Brave Browser[40700:793c8] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xbeef0004 cmd=0x20801301 size=16 status=0x0
+2026-12-25 05:18:38.774 Df Brave Browser[40700:793c8] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xbeef0004 cmd=0x20801301 size=16 status=0x0
+2026-12-25 05:18:38.774 Df Brave Browser[40700:793c8] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   NVG_CONTROL_GENERIC cmd=0x20801315 object=0xbeef0004 native=0xbeef0004 size=16 rc=0 status=0x0
+2026-12-25 05:18:38.774 Df Brave Browser[40700:793c8] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xbeef0004 cmd=0x20801315 size=16 status=0x0
+2026-12-25 05:18:38.774 Df Brave Browser[40700:793c8] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   NVG_CONTROL_GENERIC cmd=0x20801352 object=0xbeef0004 native=0xbeef0004 size=32 rc=0 status=0x0
+2026-12-25 05:18:38.774 Df Brave Browser[40700:793c8] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xbeef0004 cmd=0x20801352 size=32 status=0x0
+2026-12-25 05:18:38.774 Df Brave Browser[40700:793c8] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   NVG_CONTROL_GENERIC cmd=0x20800102 object=0xbeef0004 native=0xbeef0004 size=588 rc=0 status=0x0
+2026-12-25 05:18:38.774 Df Brave Browser[40700:793c8] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xbeef0004 cmd=0x20800102 size=588 status=0x0
+2026-12-25 05:18:38.774 Df Brave Browser[40700:793c8] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   NVG_CONTROL_GENERIC cmd=0x20800142 object=0xbeef0004 native=0xbeef0004 size=4 rc=0 status=0x0
+2026-12-25 05:18:38.774 Df Brave Browser[40700:793c8] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xbeef0004 cmd=0x20800142 size=4 status=0x0
+2026-12-25 05:18:38.774 Df Brave Browser[40700:793c8] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xbeef0004 cmd=0x2080012f size=1824 status=0x56
+2026-12-25 05:18:38.774 Df Brave Browser[40700:793c8] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   NVG_CONTROL_GENERIC cmd=0x20800119 object=0xbeef0004 native=0xbeef0004 size=4 rc=0 status=0x0
+2026-12-25 05:18:38.774 Df Brave Browser[40700:793c8] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xbeef0004 cmd=0x20800119 size=4 status=0x0
+2026-12-25 05:18:38.774 Df Brave Browser[40700:793c8] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xbeef0004 cmd=0x20801201 size=32 status=0x0
+2026-12-25 05:18:38.774 Df Brave Browser[40700:793c8] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xbeef0004 cmd=0x20801206 size=40 status=0x0
+2026-12-25 05:18:38.774 Df Brave Browser[40700:793c8] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xbeef0004 cmd=0x2080121b size=10264 status=0x0
+2026-12-25 05:18:38.774 Df Brave Browser[40700:793c8] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   NVG_CONTROL_GENERIC cmd=0x20801701 object=0xbeef0004 native=0xbeef0004 size=16 rc=0 status=0x0
+2026-12-25 05:18:38.774 Df Brave Browser[40700:793c8] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xbeef0004 cmd=0x20801701 size=16 status=0x0
+2026-12-25 05:18:38.774 Df Brave Browser[40700:793c8] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   NVG_CONTROL_GENERIC cmd=0x20808159 object=0xbeef0004 native=0xbeef0004 size=332 rc=0 status=0x0
+2026-12-25 05:18:38.774 Df Brave Browser[40700:793c8] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xbeef0004 cmd=0x20808159 size=332 status=0x0
+2026-12-25 05:18:38.774 Df Brave Browser[40700:793c8] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   NVG_CONTROL_GENERIC cmd=0x20800102 object=0xbeef0004 native=0xbeef0004 size=588 rc=0 status=0x0
+2026-12-25 05:18:38.774 Df Brave Browser[40700:793c8] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xbeef0004 cmd=0x20800102 size=588 status=0x0
+2026-12-25 05:18:38.774 Df Brave Browser[40700:793c8] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xbeef0003 cmd=0x800292 size=804 status=0x0
+2026-12-25 05:18:38.774 Df Brave Browser[40700:793c8] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xc1d0069c cmd=0x102 size=108 status=0x0
+2026-12-25 05:18:38.774 Df Brave Browser[40700:793c8] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   alloc parent=0xbeef0004 object=0xbeef00de class=0xde status=0x0
+2026-12-25 05:18:38.774 Df Brave Browser[40700:793c8] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xc1d0069c cmd=0xd01 size=12 status=0x0
+2026-12-25 05:18:38.774 Df Brave Browser[40700:793c8] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   NVG_MAP_RM_REPLY status=0x0 flags=0x8001 bytes=3184 identity_mismatch=0x0 linear_present=1
+2026-12-25 05:18:38.774 Df Brave Browser[40700:793c8] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   NVG_MAP_IOKIT_REPLY kr=0x0 bytes=3184 address_present=1
+2026-12-25 05:18:38.774 Df Brave Browser[40700:793c8] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   NVG_PERSISTENT_MAP_PREPARE rc=0 status=0x0 rm=1 io=1 bytes=3184 bar1=0 guest_flags=0x1 hdevice=subdevice
+2026-12-25 05:18:38.774 Df Brave Browser[40700:793c8] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   ioctl fd=10 0xc038464e ok
+2026-12-25 05:18:38.774 Df Brave Browser[40700:793c8] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   alloc parent=0xbeef0004 object=0xbeef9960 class=0x9096 status=0x0
+2026-12-25 05:18:38.774 Df Brave Browser[40700:793c8] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade #1: NVG_SYSMEM_RESULT rc=-1 object=0xbeef0014 flags=0x2010 limit=0xfff mapped=0 status=0x0
+2026-12-25 05:18:38.774 Df Brave Browser[40700:793c8] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade #2: NVG_IOCTL fd=11 request=0xc0384627 rc=-1 guest_errno=95
+2026-12-25 05:18:38.775 Df Brave Browser[40700:793c8] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade: the 1 calls before (a refusal):
+2026-12-25 05:18:38.775 Df Brave Browser[40700:793c8] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   ioctl fd=11 0xc0384627 rc=-1 errno=95
+2026-12-25 05:18:38.775 Df Brave Browser[40700:793c8] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade #3: NVG_SYSMEM_RESULT rc=-1 object=0xbeef0014 flags=0x1010 limit=0xfff mapped=0 status=0x0
+2026-12-25 05:18:38.775 Df Brave Browser[40700:793c8] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade #4: NVG_IOCTL fd=11 request=0xc0384627 rc=-1 guest_errno=95
+2026-12-25 05:18:39.127 Df Brave Browser[40700:79325] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal: device parked for Brave Browser: the Vulkan device is made with the first GPU work
+2026-12-25 05:18:39.129 Df Brave Browser[40700:79325] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal: pipeline cache /var/folders/ft/c0d6vz3j5r38j9ht3zzq7sjw0000gn/C/com.theformidable.nvgmetal/pipelines/com.brave.Browser/95f201141bf067af93a728e1487e7094392945e2bc695e694fc9329acc884648: 0 KiB
+2026-12-25 05:18:39.129 Df Brave Browser[40700:79325] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal: caps: FAMILY_COMMON1    YES
+2026-12-25 05:18:39.129 Df Brave Browser[40700:79325] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal: caps: FAMILY_COMMON2    YES
+2026-12-25 05:18:39.129 Df Brave Browser[40700:79325] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal: caps: ICB               YES
+2026-12-25 05:18:39.129 Df Brave Browser[40700:79325] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal: caps: ICB_GPU           YES
+2026-12-25 05:18:39.129 Df Brave Browser[40700:79325] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal: caps: FAMILY_COMMON3    YES
+2026-12-25 05:18:39.129 Df Brave Browser[40700:79325] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal: caps: FAMILY_MAC2       YES
+2026-12-25 05:18:39.129 Df Brave Browser[40700:79325] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal: caps: FAMILY_METAL3     YES
+2026-12-25 05:18:39.129 Df Brave Browser[40700:79325] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal: caps: ARGBUF_TIER2      YES
+2026-12-25 05:18:39.129 Df Brave Browser[40700:79325] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal: caps: RW_TEXTURE_TIER1  YES
+2026-12-25 05:18:39.129 Df Brave Browser[40700:79325] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal: caps: RW_TEXTURE_TIER2  YES
+2026-12-25 05:18:39.129 Df Brave Browser[40700:79325] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal: caps: SAMPLE_POSITIONS  YES
+2026-12-25 05:18:39.129 Df Brave Browser[40700:79325] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal: caps: BARYCENTRICS      YES
+2026-12-25 05:18:39.129 Df Brave Browser[40700:79325] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal: caps: FUNCTION_POINTERS YES
+2026-12-25 05:18:39.129 Df Brave Browser[40700:79325] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal: caps: FUNCTION_POINTERS_RENDER YES
+2026-12-25 05:18:39.129 Df Brave Browser[40700:79325] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal: caps: DYNAMIC_LIBRARIES YES
+2026-12-25 05:18:39.129 Df Brave Browser[40700:79325] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal: caps: VERTEX_AMPLIFICATION YES
+2026-12-25 05:18:39.129 Df Brave Browser[40700:79325] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal: caps: RASTER_ORDER_GROUPS YES
+2026-12-25 05:18:39.129 Df Brave Browser[40700:79325] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal: caps: RAYTRACING        NO: RAYTRACING: the device was made without ray tracing (acceleration structures and ray query)
+2026-12-25 05:18:39.129 Df Brave Browser[40700:79325] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal: caps: SAMPLES_2         YES
+2026-12-25 05:18:39.129 Df Brave Browser[40700:79325] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal: caps: SAMPLES_4         YES
+2026-12-25 05:18:39.129 Df Brave Browser[40700:79325] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal: caps: SAMPLES_8         YES
+2026-12-25 05:18:39.129 Df Brave Browser[40700:79325] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal: caps: ASTC              NO: ASTC: absent from the GPU
+2026-12-25 05:18:39.129 Df Brave Browser[40700:79325] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal: caps: BC                YES
+2026-12-25 05:18:39.129 Df Brave Browser[40700:79325] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal: caps: maxBufferLength   8546942976 (maxBufferSize 1099511627776, maxMemoryAllocationSize 18446744073709551615, Private heap 8546942976, Shared heap 25769803776)
+2026-12-25 05:18:39.129 Df Brave Browser[40700:79325] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal: device NVIDIA GeForce RTX 5050 on accelerator port 93699 (registry id 0x100000418) for Brave Browser: 8151 MiB VRAM, keys /var/folders/ft/c0d6vz3j5r38j9ht3zzq7sjw0000gn/C/com.theformidable.nvgmetal/s3keys.bin, compute layout measured, graphics layout measured
+2026-12-25 05:18:39.131 Df Brave Browser[40700:79325] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal: MetalFX: no DLSS on this device: MetalFX is not loaded in this process
+2026-12-25 05:18:39.132 Df Brave Browser[40700:7932d] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal: video: H.264/HEVC decoder registered in Brave Browser: 0
+2026-12-25 05:18:39.277 Df Brave Browser[40700:7932d] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal: video: encoders registered in Brave Browser: 0

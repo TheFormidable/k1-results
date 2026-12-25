@@ -1,0 +1,5 @@
+[v.mov acelerado] R3 {"v.mov":{"t":0,"rs":1,"ns":2,"err":null,"dec":0,"tot":0,"drop":0,"wh":"1920x1080","paused":false,"pe":""}}
+[vh.mov acelerado] R3 {"vh.mov":{"t":4.2,"rs":4,"ns":1,"err":null,"dec":247,"tot":247,"drop":1,"wh":"1920x1080","paused":true,"pe":""}}
+[vh.mov,v.mov acelerado] R3 {"vh.mov":{"t":4.2,"rs":4,"ns":1,"err":null,"dec":247,"tot":247,"drop":3,"wh":"1920x1080","paused":true,"pe":""},"v.mov":{"t":0,"rs":1,"ns":2,"err":null,"dec":0,"tot":0,"drop":0,"wh":"1920x1080","paused":false,"pe":""}}
+[v.mov,vh.mov acelerado] R3 {"v.mov":{"t":0,"rs":1,"ns":2,"err":null,"dec":0,"tot":0,"drop":0,"wh":"1920x1080","paused":false,"pe":""},"vh.mov":{"t":4.2,"rs":4,"ns":1,"err":null,"dec":247,"tot":247,"drop":0,"wh":"1920x1080","paused":true,"pe":""}}
+[v.mov --disable-accelerated-video-decode] R3 {"v.mov":{"t":4.2,"rs":4,"ns":1,"err":null,"dec":247,"tot":247,"drop":10,"wh":"1920x1080","paused":true,"pe":""}}
