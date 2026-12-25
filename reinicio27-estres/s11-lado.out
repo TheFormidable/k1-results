@@ -1,0 +1,6 @@
+s11 r1 nvgmetal_tile rc=0 NVGMETAL_TILE PASS
+s11 r1 mpslanczos rc=0 MPSLANCZOS PASS
+ioclass r1: IOSurface = 260 IOSurfaceClient = 305 NVGA2DContext = 1 NVGAccelerator = 1 NVGACLContext = 0 NVGACommandQueue = 0 NVGADevice = 25 NVGADeviceControl = 1 NVGADisplayMachine = 1 NVGADisplayPipe = 1 NVGAEventMachine = 1 NVGAGLContext = 0 NVGAMemoryMap = 5 NVGAResource = 240 NVGARMCarrier = 32 NVGARMTClient = 2883 NVGASharedUserClient = 25 NVGASurface = 7 NVGASysMemory = 239 NVGATask = 26 NVGAUserClient = 18 NVGAVideoContext = 0 NVGAVidMemory = 240 NVGDisplayDevice = 1 NVGFramebuffer = 1 NVGFramebufferClaim = 1 NVGNVDAFramebuffer = 1 
+s11 r2 nvgmetal_tile rc=0 NVGMETAL_TILE PASS
+s11 r2 mpslanczos rc=0 MPSLANCZOS PASS
+ioclass r2: IOSurface = 381 IOSurfaceClient = 454 NVGA2DContext = 1 NVGAccelerator = 1 NVGACLContext = 0 NVGACommandQueue = 0 NVGADevice = 26 NVGADeviceControl = 1 NVGADisplayMachine = 1 NVGADisplayPipe = 1 NVGAEventMachine = 1 NVGAGLContext = 0 NVGAMemoryMap = 5 NVGAResource = 361 NVGARMCarrier = 32 NVGARMTClient = 3055 NVGASharedUserClient = 26 NVGASurface = 7 NVGASysMemory = 360 NVGATask = 27 NVGAUserClient = 20 NVGAVideoContext = 0 NVGAVidMemory = 361 NVGDisplayDevice = 1 NVGFramebuffer = 1 NVGFramebufferClaim = 1 NVGNVDAFramebuffer = 1 

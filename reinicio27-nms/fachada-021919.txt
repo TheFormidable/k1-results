@@ -1,0 +1,103 @@
+2026-12-25 02:19:19.515 Df No Man's Sky[14074:14546] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade: the 96 calls before (a refusal):
+2026-12-25 02:19:19.515 Df No Man's Sky[14074:14546] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   NVG_CONTROL_GENERIC cmd=0x20801701 object=0xbfef0301 native=0xbfef0301 size=16 rc=0 status=0x0
+2026-12-25 02:19:19.515 Df No Man's Sky[14074:14546] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xbfef0301 cmd=0x20801701 size=16 status=0x0
+2026-12-25 02:19:19.515 Df No Man's Sky[14074:14546] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xbfef0300 cmd=0x800292 size=804 status=0x0
+2026-12-25 02:19:19.515 Df No Man's Sky[14074:14546] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xbfef0073 cmd=0x730101 size=2 status=0x0
+2026-12-25 02:19:19.515 Df No Man's Sky[14074:14546] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xbfef0073 cmd=0x730101 size=2 status=0x0
+2026-12-25 02:19:19.515 Df No Man's Sky[14074:14546] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xbfef0301 cmd=0x20800403 size=8 status=0x0
+2026-12-25 02:19:19.515 Df No Man's Sky[14074:14546] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   ioctl fd=10 0xc04846d2 ok
+2026-12-25 02:19:19.515 Df No Man's Sky[14074:14546] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   ioctl fd=10 0xc90046c8 ok
+2026-12-25 02:19:19.515 Df No Man's Sky[14074:14546] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   alloc parent=0x0 object=0xc1d007db class=0x0 status=0x0
+2026-12-25 02:19:19.515 Df No Man's Sky[14074:14546] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xc1d007db cmd=0x204 size=4 status=0x0
+2026-12-25 02:19:19.515 Df No Man's Sky[14074:14546] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xc1d007db cmd=0x301 size=16 status=0x0
+2026-12-25 02:19:19.515 Df No Man's Sky[14074:14546] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   alloc parent=0x0 object=0xc1d007dc class=0x0 status=0x0
+2026-12-25 02:19:19.515 Df No Man's Sky[14074:14546] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xc1d007dc cmd=0x288 size=3076 status=0x0
+2026-12-25 02:19:19.515 Df No Man's Sky[14074:14546] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   ioctl fd=10 0xc0104629 ok
+2026-12-25 02:19:19.515 Df No Man's Sky[14074:14546] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xc1d007db cmd=0x201 size=128 status=0x0
+2026-12-25 02:19:19.515 Df No Man's Sky[14074:14546] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xc1d007db cmd=0x202 size=40 status=0x0
+2026-12-25 02:19:19.515 Df No Man's Sky[14074:14546] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   ioctl fd=11 0xc00446c9 ok
+2026-12-25 02:19:19.515 Df No Man's Sky[14074:14546] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   ioctl fd=11 0xc23046d7 ok
+2026-12-25 02:19:19.515 Df No Man's Sky[14074:14546] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xc1d007db cmd=0x205 size=32 status=0x0
+2026-12-25 02:19:19.515 Df No Man's Sky[14074:14546] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   NVG_OBSERVED_DEVICE_NATIVE client=0xc1d007db native_object=0xbeef0003
+2026-12-25 02:19:19.515 Df No Man's Sky[14074:14546] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   NVG_ADVANCED_DEVICE_NATIVE client=0xc1d007db native_object=0xbeef0003 va_size=0x10000000000
+2026-12-25 02:19:19.515 Df No Man's Sky[14074:14546] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   alloc parent=0xc1d007db object=0xbeef0003 class=0x80 status=0x0
+2026-12-25 02:19:19.515 Df No Man's Sky[14074:14546] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xbeef0003 cmd=0x800292 size=804 status=0x0
+2026-12-25 02:19:19.515 Df No Man's Sky[14074:14546] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   NVG_CONTROL_GENERIC cmd=0x800280 object=0xbeef0003 native=0xbeef0003 size=4 rc=0 status=0x0
+2026-12-25 02:19:19.515 Df No Man's Sky[14074:14546] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xbeef0003 cmd=0x800280 size=4 status=0x0
+2026-12-25 02:19:19.515 Df No Man's Sky[14074:14546] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xc1d007db cmd=0x202 size=40 status=0x0
+2026-12-25 02:19:19.515 Df No Man's Sky[14074:14546] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xc1d007db cmd=0x201 size=128 status=0x0
+2026-12-25 02:19:19.515 Df No Man's Sky[14074:14546] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xc1d007db cmd=0x202 size=40 status=0x0
+2026-12-25 02:19:19.515 Df No Man's Sky[14074:14546] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   ioctl fd=12 0xc00446c9 ok
+2026-12-25 02:19:19.515 Df No Man's Sky[14074:14546] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   alloc parent=0xbeef0003 object=0xbeef0004 class=0x2080 status=0x0
+2026-12-25 02:19:19.515 Df No Man's Sky[14074:14546] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   NVG_CONTROL_GENERIC cmd=0x20800142 object=0xbeef0004 native=0xbeef0004 size=4 rc=0 status=0x0
+2026-12-25 02:19:19.515 Df No Man's Sky[14074:14546] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xbeef0004 cmd=0x20800142 size=4 status=0x0
+2026-12-25 02:19:19.515 Df No Man's Sky[14074:14546] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xc1d007db cmd=0x205 size=32 status=0x0
+2026-12-25 02:19:19.515 Df No Man's Sky[14074:14546] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   alloc parent=0xbeef0003 object=0xbeef0073 class=0x73 status=0x0
+2026-12-25 02:19:19.515 Df No Man's Sky[14074:14546] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   NVG_CONTROL_GENERIC cmd=0x20800102 object=0xbeef0004 native=0xbeef0004 size=588 rc=0 status=0x0
+2026-12-25 02:19:19.515 Df No Man's Sky[14074:14546] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xbeef0004 cmd=0x20800102 size=588 status=0x0
+2026-12-25 02:19:19.515 Df No Man's Sky[14074:14546] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   ioctl fd=11 0xc0384627 ok
+2026-12-25 02:19:19.515 Df No Man's Sky[14074:14546] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xbeef0004 cmd=0x20801301 size=16 status=0x0
+2026-12-25 02:19:19.515 Df No Man's Sky[14074:14546] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   NVG_LEGACY_FB_NATIVE rc=0 status=0x0 limit=0x1fd6fffff
+2026-12-25 02:19:19.515 Df No Man's Sky[14074:14546] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   ioctl fd=11 0xc0384627 ok
+2026-12-25 02:19:19.515 Df No Man's Sky[14074:14546] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   alloc parent=0xbeef0004 object=0xbeefc360 class=0xc661 status=0x0
+2026-12-25 02:19:19.515 Df No Man's Sky[14074:14546] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xc1d007db cmd=0xd01 size=12 status=0x0
+2026-12-25 02:19:19.515 Df No Man's Sky[14074:14546] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   NVG_MAP_RM_REPLY status=0x0 flags=0x10000 bytes=65536 identity_mismatch=0x0 linear_present=1
+2026-12-25 02:19:19.515 Df No Man's Sky[14074:14546] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   NVG_MAP_IOKIT_REPLY kr=0x0 bytes=65536 address_present=1
+2026-12-25 02:19:19.515 Df No Man's Sky[14074:14546] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   NVG_PERSISTENT_MAP_PREPARE rc=0 status=0x0 rm=1 io=1 bytes=65536 bar1=1 guest_flags=0x0 hdevice=subdevice
+2026-12-25 02:19:19.515 Df No Man's Sky[14074:14546] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   ioctl fd=10 0xc038464e ok
+2026-12-25 02:19:19.515 Df No Man's Sky[14074:14546] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   NVG_PERSISTENT_MAP_UPDATE rc=0 status=0x0
+2026-12-25 02:19:19.515 Df No Man's Sky[14074:14546] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   ioctl fd=10 0xc028465e ok
+2026-12-25 02:19:19.515 Df No Man's Sky[14074:14546] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   alloc parent=0xbeef0004 object=0xbeefc660 class=0xc661 status=0x0
+2026-12-25 02:19:19.515 Df No Man's Sky[14074:14546] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xc1d007db cmd=0xd01 size=12 status=0x0
+2026-12-25 02:19:19.515 Df No Man's Sky[14074:14546] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   NVG_MAP_RM_REPLY status=0x0 flags=0x0 bytes=65536 identity_mismatch=0x0 linear_present=1
+2026-12-25 02:19:19.515 Df No Man's Sky[14074:14546] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   NVG_MAP_IOKIT_REPLY kr=0x0 bytes=65536 address_present=1
+2026-12-25 02:19:19.515 Df No Man's Sky[14074:14546] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   NVG_PERSISTENT_MAP_PREPARE rc=0 status=0x0 rm=1 io=1 bytes=65536 bar1=0 guest_flags=0x0 hdevice=subdevice
+2026-12-25 02:19:19.515 Df No Man's Sky[14074:14546] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   ioctl fd=10 0xc038464e ok
+2026-12-25 02:19:19.515 Df No Man's Sky[14074:14546] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xbeef0003 cmd=0x80180d size=12 status=0x0
+2026-12-25 02:19:19.515 Df No Man's Sky[14074:14546] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xbeef0003 cmd=0x801806 size=192 status=0x0
+2026-12-25 02:19:19.515 Df No Man's Sky[14074:14546] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xbeef0003 cmd=0x801301 size=16 status=0x0
+2026-12-25 02:19:19.515 Df No Man's Sky[14074:14546] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xbeef0003 cmd=0x801701 size=16 status=0x0
+2026-12-25 02:19:19.515 Df No Man's Sky[14074:14546] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   NVG_CONTROL_GENERIC cmd=0x800289 object=0xbeef0003 native=0xbeef0003 size=8 rc=0 status=0x0
+2026-12-25 02:19:19.515 Df No Man's Sky[14074:14546] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xbeef0003 cmd=0x800289 size=8 status=0x0
+2026-12-25 02:19:19.515 Df No Man's Sky[14074:14546] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xbeef0003 cmd=0x801102 size=16 status=0x0
+2026-12-25 02:19:19.515 Df No Man's Sky[14074:14546] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xbeef0003 cmd=0x801104 size=16 status=0x0
+2026-12-25 02:19:19.515 Df No Man's Sky[14074:14546] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xbeef0004 cmd=0x20801823 size=420 status=0x0
+2026-12-25 02:19:19.515 Df No Man's Sky[14074:14546] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   NVG_CONTROL_GENERIC cmd=0x20801801 object=0xbeef0004 native=0xbeef0004 size=16 rc=0 status=0x0
+2026-12-25 02:19:19.515 Df No Man's Sky[14074:14546] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xbeef0004 cmd=0x20801801 size=16 status=0x0
+2026-12-25 02:19:19.515 Df No Man's Sky[14074:14546] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xbeef0004 cmd=0x20801301 size=16 status=0x0
+2026-12-25 02:19:19.515 Df No Man's Sky[14074:14546] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xbeef0004 cmd=0x20801301 size=16 status=0x0
+2026-12-25 02:19:19.515 Df No Man's Sky[14074:14546] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   NVG_CONTROL_GENERIC cmd=0x20801315 object=0xbeef0004 native=0xbeef0004 size=16 rc=0 status=0x0
+2026-12-25 02:19:19.515 Df No Man's Sky[14074:14546] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xbeef0004 cmd=0x20801315 size=16 status=0x0
+2026-12-25 02:19:19.515 Df No Man's Sky[14074:14546] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   NVG_CONTROL_GENERIC cmd=0x20801352 object=0xbeef0004 native=0xbeef0004 size=32 rc=0 status=0x0
+2026-12-25 02:19:19.515 Df No Man's Sky[14074:14546] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xbeef0004 cmd=0x20801352 size=32 status=0x0
+2026-12-25 02:19:19.515 Df No Man's Sky[14074:14546] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   NVG_CONTROL_GENERIC cmd=0x20800102 object=0xbeef0004 native=0xbeef0004 size=588 rc=0 status=0x0
+2026-12-25 02:19:19.515 Df No Man's Sky[14074:14546] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xbeef0004 cmd=0x20800102 size=588 status=0x0
+2026-12-25 02:19:19.515 Df No Man's Sky[14074:14546] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   NVG_CONTROL_GENERIC cmd=0x20800142 object=0xbeef0004 native=0xbeef0004 size=4 rc=0 status=0x0
+2026-12-25 02:19:19.515 Df No Man's Sky[14074:14546] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xbeef0004 cmd=0x20800142 size=4 status=0x0
+2026-12-25 02:19:19.515 Df No Man's Sky[14074:14546] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xbeef0004 cmd=0x2080012f size=1824 status=0x56
+2026-12-25 02:19:19.515 Df No Man's Sky[14074:14546] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   NVG_CONTROL_GENERIC cmd=0x20800119 object=0xbeef0004 native=0xbeef0004 size=4 rc=0 status=0x0
+2026-12-25 02:19:19.515 Df No Man's Sky[14074:14546] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xbeef0004 cmd=0x20800119 size=4 status=0x0
+2026-12-25 02:19:19.515 Df No Man's Sky[14074:14546] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xbeef0004 cmd=0x20801201 size=32 status=0x0
+2026-12-25 02:19:19.515 Df No Man's Sky[14074:14546] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xbeef0004 cmd=0x20801206 size=40 status=0x0
+2026-12-25 02:19:19.515 Df No Man's Sky[14074:14546] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xbeef0004 cmd=0x2080121b size=10264 status=0x0
+2026-12-25 02:19:19.515 Df No Man's Sky[14074:14546] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   NVG_CONTROL_GENERIC cmd=0x20801701 object=0xbeef0004 native=0xbeef0004 size=16 rc=0 status=0x0
+2026-12-25 02:19:19.515 Df No Man's Sky[14074:14546] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xbeef0004 cmd=0x20801701 size=16 status=0x0
+2026-12-25 02:19:19.515 Df No Man's Sky[14074:14546] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   NVG_CONTROL_GENERIC cmd=0x20808159 object=0xbeef0004 native=0xbeef0004 size=332 rc=0 status=0x0
+2026-12-25 02:19:19.515 Df No Man's Sky[14074:14546] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xbeef0004 cmd=0x20808159 size=332 status=0x0
+2026-12-25 02:19:19.515 Df No Man's Sky[14074:14546] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   NVG_CONTROL_GENERIC cmd=0x20800102 object=0xbeef0004 native=0xbeef0004 size=588 rc=0 status=0x0
+2026-12-25 02:19:19.515 Df No Man's Sky[14074:14546] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xbeef0004 cmd=0x20800102 size=588 status=0x0
+2026-12-25 02:19:19.515 Df No Man's Sky[14074:14546] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xbeef0003 cmd=0x800292 size=804 status=0x0
+2026-12-25 02:19:19.515 Df No Man's Sky[14074:14546] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xc1d007db cmd=0x102 size=108 status=0x0
+2026-12-25 02:19:19.515 Df No Man's Sky[14074:14546] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   alloc parent=0xbeef0004 object=0xbeef00de class=0xde status=0x0
+2026-12-25 02:19:19.515 Df No Man's Sky[14074:14546] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xc1d007db cmd=0xd01 size=12 status=0x0
+2026-12-25 02:19:19.515 Df No Man's Sky[14074:14546] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   NVG_MAP_RM_REPLY status=0x0 flags=0x8001 bytes=3184 identity_mismatch=0x0 linear_present=1
+2026-12-25 02:19:19.515 Df No Man's Sky[14074:14546] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   NVG_MAP_IOKIT_REPLY kr=0x0 bytes=3184 address_present=1
+2026-12-25 02:19:19.515 Df No Man's Sky[14074:14546] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   NVG_PERSISTENT_MAP_PREPARE rc=0 status=0x0 rm=1 io=1 bytes=3184 bar1=0 guest_flags=0x1 hdevice=subdevice
+2026-12-25 02:19:19.515 Df No Man's Sky[14074:14546] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   ioctl fd=10 0xc038464e ok
+2026-12-25 02:19:19.515 Df No Man's Sky[14074:14546] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   alloc parent=0xbeef0004 object=0xbeef9960 class=0x9096 status=0x0
+2026-12-25 02:19:19.515 Df No Man's Sky[14074:14546] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade #1: NVG_SYSMEM_RESULT rc=-1 object=0xbeef0014 flags=0x2010 limit=0xfff mapped=0 status=0x0
+2026-12-25 02:19:19.515 Df No Man's Sky[14074:14546] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade #2: NVG_IOCTL fd=11 request=0xc0384627 rc=-1 guest_errno=95
+2026-12-25 02:19:19.516 Df No Man's Sky[14074:14546] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade: the 1 calls before (a refusal):
+2026-12-25 02:19:19.516 Df No Man's Sky[14074:14546] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   ioctl fd=11 0xc0384627 rc=-1 errno=95
+2026-12-25 02:19:19.516 Df No Man's Sky[14074:14546] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade #3: NVG_SYSMEM_RESULT rc=-1 object=0xbeef0014 flags=0x1010 limit=0xfff mapped=0 status=0x0
+2026-12-25 02:19:19.516 Df No Man's Sky[14074:14546] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade #4: NVG_IOCTL fd=11 request=0xc0384627 rc=-1 guest_errno=95

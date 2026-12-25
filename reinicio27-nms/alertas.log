@@ -1,0 +1,6 @@
+2026-12-25 02:19:19.515 Df No Man's Sky[14074:14546] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade: the 96 calls before (a refusal):
+2026-12-25 02:19:19.516 Df No Man's Sky[14074:14546] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade: the 1 calls before (a refusal):
+2026-12-25 02:19:21.960 Df No Man's Sky[14074:1452b] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal: MetalFX: temporal scaler factory routed through NVGMetal (DLSS for NVGMetal devices when ready)
+2026-12-25 02:19:22.385 Df No Man's Sky[14074:14509] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal: MetalFX: +supportsDevice: for NVGMTLDevice -> YES (DLSS)
+2026-12-25 02:19:22.867 Df No Man's Sky[14074:14509] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal: MetalFX: +supportedInputContentMaxScaleForDevice: for NVGMTLDevice -> 2.00 (Apple)
+2026-12-25 02:19:54.040 Df No Man's Sky[14074:1452a] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal: pipeline recipes: 624 of 624 ready in 32083 ms (0 refused, 0 of another build)

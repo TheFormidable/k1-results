@@ -1,0 +1,7 @@
+02:01-02:07: Isaac vio el vídeo de Brave (Short) a ~2 fps. Prueba larga pausada (SIGSTOP) a las 02:01 en la ronda 3; procesos míos parados:
+solo shells y sleep (ningún binario de GPU). Con ellos parados, 10 capturas de la zona del vídeo (~0,2 s cada una) daban 8 distintas
+(el vídeo cambiaba). Los maté a las 02:06; 20 capturas en 4,6 s daban 12 distintas. Sin sample ni registros de esperas de 500 ms.
+Brave no decodificaba con NVGVideo (software). bluetoothd se reinicia cada ~31 s desde 01:22 (falla com.apple.securityd.xpc).
+0 Xid. Isaac cerró Brave y todo volvió a la normalidad.
+
+Despertar 25-dic: dormido 02:12:47 (head dark ok; STANDBY 0x0, 1803 MiB de VRAM guardados), despierto 02:13:38-39 (BAR1 repuesto, RESUME 0x0, canales reanudados, NVGFB system wake ok). 0 Xid. WindowServer 159 sigue (sin reinicio). Isaac: audio bien.

@@ -1,0 +1,18 @@
+SNAP inicio 01:36:41 vram_MB=1574 ws_pid=159 ws_rss_MB=404 free_pg=1295604 wired_pg=915997 xid_hash=0 kern_avisos=0
+SNAP antes1 01:36:42 vram_MB=1574 ws_pid=159 ws_rss_MB=404 free_pg=1294120 wired_pg=916050 xid_hash=0 kern_avisos=0
+tanda1 rc=1
+RESUMEN: 81 PASS, 1 FAIL, 11 SKIP -> /Users/ike/xnu-nvg-work/wt-diario/k1-results/tanda-20261225-013643/checks.txt
+RESULTADO: 1 FALLOS (arriba)
+CHECK FAIL MTL M27 — pretrans COLGADO (>90s)
+CHECK FAIL MTL M27 — pretrans COLGADO (>90s)
+app Chess 3 veces abrir/cerrar
+app Maps 3 veces abrir/cerrar
+SNAP despues1 01:48:33 vram_MB=1441 ws_pid=159 ws_rss_MB=423 free_pg=1150368 wired_pg=919921 xid_hash=0 kern_avisos=2
+SNAP antes2 01:49:46 vram_MB=1490 ws_pid=159 ws_rss_MB=423 free_pg=1092115 wired_pg=920425 xid_hash=0 kern_avisos=2
+tanda2 rc=0
+RESUMEN: 82 PASS, 0 FAIL, 11 SKIP -> /Users/ike/xnu-nvg-work/wt-diario/k1-results/tanda-20261225-014949/checks.txt
+RESULTADO: TODO BIEN
+app Chess 3 veces abrir/cerrar
+app Maps 3 veces abrir/cerrar
+SNAP despues2 01:55:24 vram_MB=1796 ws_pid=159 ws_rss_MB=424 free_pg=503949 wired_pg=968642 xid_hash=0 kern_avisos=4
+SNAP antes3 01:56:12 vram_MB=1788 ws_pid=159 ws_rss_MB=424 free_pg=512225 wired_pg=968287 xid_hash=0 kern_avisos=4
