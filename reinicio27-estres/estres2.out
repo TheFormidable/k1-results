@@ -1,2 +1,17 @@
 SNAP inicio 02:07:11 vram_MB=1607 ws_pid=159 ws_rss_MB=427 free_pg=661944 wired_pg=1010002 xid_hash=0 kern_avisos=0
 SNAP antes3 02:07:13 vram_MB=1607 ws_pid=159 ws_rss_MB=427 free_pg=658904 wired_pg=1003825 xid_hash=0 kern_avisos=0
+tanda3 rc=0
+RESUMEN: 82 PASS, 0 FAIL, 11 SKIP -> /Users/ike/xnu-nvg-work/wt-diario/k1-results/tanda-20261225-020713/checks.txt
+RESULTADO: TODO BIEN
+app Chess 3 veces abrir/cerrar
+app Maps 3 veces abrir/cerrar
+SNAP despues3 02:28:26 vram_MB=1409 ws_pid=159 ws_rss_MB=397 free_pg=1627836 wired_pg=956945 xid_hash=0 kern_avisos=4
+s11 r3 nvgmetal_tile rc=0 NVGMETAL_TILE PASS
+s11 r3 mpslanczos rc=0 MPSLANCZOS PASS
+SNAP antes4 02:29:01 vram_MB=1321 ws_pid=159 ws_rss_MB=397 free_pg=1586118 wired_pg=956602 xid_hash=0 kern_avisos=4
+tanda4 rc=0
+RESUMEN: 82 PASS, 0 FAIL, 11 SKIP -> /Users/ike/xnu-nvg-work/wt-diario/k1-results/tanda-20261225-022904/checks.txt
+RESULTADO: TODO BIEN
+app Chess 3 veces abrir/cerrar
+/Users/ike/xnu-nvg-work/wt-diario/k1-results/reinicio27-estres/estres2.sh: line 13: 18490 Terminated: 15          sleep 12
+rc=143

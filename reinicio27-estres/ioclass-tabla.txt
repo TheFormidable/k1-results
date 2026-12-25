@@ -1,0 +1,6 @@
+inicio  IOSurface=258 NVGAResource=239 NVGAVidMemory=239 NVGASysMemory=238 NVGARMTClient=3113 NVGADevice=27 
+r1      IOSurface=260 NVGAResource=240 NVGAVidMemory=240 NVGASysMemory=239 NVGARMTClient=2883 NVGADevice=25 
+r2      IOSurface=381 NVGAResource=361 NVGAVidMemory=361 NVGASysMemory=360 NVGARMTClient=3055 NVGADevice=26 
+r3      IOSurface=145 NVGAResource=120 NVGAVidMemory=120 NVGASysMemory=119 NVGARMTClient=2544 NVGADevice=21 
+ahora   IOSurface=639 NVGAResource=587 NVGAVidMemory=587 NVGASysMemory=586 NVGARMTClient=3042 NVGADevice=25 
+ahora60 IOSurface=234 NVGAResource=206 NVGAVidMemory=206 NVGASysMemory=205 NVGARMTClient=2701 NVGADevice=22 

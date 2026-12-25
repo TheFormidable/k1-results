@@ -111,3 +111,7 @@ CHECK PASS MTL Compilación de shaders: ninguno recompilado sin optimizar — 0 
 == esperando a 45-mtl-ws
 == 45-mtl-ws: se repite en reposo
 == 45-mtl-ws
+CHECK PASS MTL Presentación / WindowServer — en reposo: 15 % de CPU, RSS 395 MB (-2 MB/min)
+RESUMEN: 82 PASS, 0 FAIL, 11 SKIP -> /Users/ike/xnu-nvg-work/wt-diario/k1-results/tanda-20261225-020713/checks.txt
+TIEMPO: 1168 s
+RESULTADO: TODO BIEN
