@@ -1,0 +1,13 @@
+2026-12-25 00:24:25.734 Df avconvert[2637:44ce] [org.xnu-nvg.nvgvideo:encoder] NVGVideo H.264 (Vulkan Video) encoder registered: 0
+2026-12-25 00:24:25.734 Df avconvert[2637:44ce] [org.xnu-nvg.nvgvideo:encoder] NVGVideo HEVC (Vulkan Video) encoder registered: 0
+2026-12-25 00:24:25.734 Df avconvert[2637:44ce] [org.xnu-nvg.nvgvideo:encoder] NVGVideo AV1 (Vulkan Video) encoder registered: 0
+2026-12-25 00:24:26.688 Df avconvert[2637:44e5] [org.xnu-nvg.nvgvideo:encoder] property EncoderUsage not supported
+2026-12-25 00:24:26.688 Df avconvert[2637:44e5] [org.xnu-nvg.nvgvideo:encoder] 1920x1080 session started
+2026-12-25 00:24:26.689 Df avconvert[2637:44e5] [org.xnu-nvg.nvgvideo:encoder] property EncoderUsage not supported
+2026-12-25 00:24:26.689 Df avconvert[2637:44e5] [org.xnu-nvg.nvgvideo:encoder] 1920x1080 session started
+2026-12-25 00:24:26.689 Df avconvert[2637:44e5] [org.xnu-nvg.nvgvideo:encoder] AllowFrameReordering asked: this encoder writes no B pictures
+2026-12-25 00:24:26.797 Df avconvert[2637:450d] [org.xnu-nvg.nvgvideo:decoder] destination attributes: {     PixelFormatType =     (         875704438,         875704422     ); }
+2026-12-25 00:24:26.797 Df avconvert[2637:450d] [org.xnu-nvg.nvgvideo:decoder] pool 1920x1080 '420v': client format ours, own pool yes
+2026-12-25 00:24:26.800 Df avconvert[2637:450d] [org.xnu-nvg.nvgvideo:decoder] host: first frame written into the buffer's pages (NVGVIDEO_HOST)
+2026-12-25 00:24:26.817 Df avconvert[2637:4508] [org.xnu-nvg.nvgvideo:encoder] hvc1 1920x1080 8-bit, 30.00 fps, VBR 7500000 bit/s (cap 0), QP 0, key every 30
+2026-12-25 00:24:27.286 Df avconvert[2637:44ce] [org.xnu-nvg.nvgvideo:decoder] host: 90 frames into the buffer's pages, 0 moved

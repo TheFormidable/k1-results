@@ -1,0 +1,5 @@
+debug.nmhda_on: 0 -> 1
+debug.nmhda_on: 1 -> 2
+debug.nmhda_on: 2 -> 3
+debug.nmhda_on: 3 -> 4
+2026-12-25 00:21:32 audio HDMI encendido
