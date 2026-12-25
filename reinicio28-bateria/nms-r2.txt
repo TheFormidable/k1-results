@@ -1,0 +1,12 @@
+04:54:11 vram_MB=1666 pid=37611
+04:54:21 vram_MB=2998 pid=
+04:54:31 vram_MB=3457 pid=
+04:54:41 vram_MB=3422 pid=
+04:54:51 vram_MB=3422 pid=
+04:55:01 vram_MB=3422 pid=
+04:55:11 vram_MB=3422 pid=
+04:55:21 vram_MB=3422 pid=
+04:55:32 vram_MB=3422 pid=
+04:55:42 vram_MB=3422 pid=
+04:55:52 vram_MB=3431 pid=
+04:56:02 vram_MB=3421 pid=

@@ -1,0 +1,19 @@
+CHECK PASS audio HDMI: dispositivo HDMI (MSI MP242L) presente y salida por omisión
+CHECK PASS audio HDMI: afplay rc=0 (oírlo: no verificado)
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+  File "/Applications/Xcode.app/Contents/Developer/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/json/__init__.py", line 346, in loads
+    return _default_decoder.decode(s)
+  File "/Applications/Xcode.app/Contents/Developer/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/json/decoder.py", line 337, in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+  File "/Applications/Xcode.app/Contents/Developer/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/json/decoder.py", line 353, in raw_decode
+    obj, end = self.scan_once(s, idx)
+json.decoder.JSONDecodeError: Expecting property name enclosed in double quotes: line 1 column 2 (char 1)
+CHECK PASS Brave WebGL2: 
+CHECK FAIL Brave webgpu: sin resultado
+CHECK FAIL Brave h264: sin resultado
+CHECK FAIL Brave hevc: sin resultado
+CHECK INFO Brave chrome://gpu: captura brave-gpu.png (privado)
+CHECK FAIL NMS: pid ninguno, 0 Xid
+CHECK PASS ronda 2: 0 Xid desde 2026-12-25 04:51:50; WindowServer 159
+RONDA2_FIN
