@@ -1,0 +1,23 @@
+recuperacion-app: WindowServer 161, Xid 0; sonda /Users/ike/xnu-nvg-work/b5/app-head/nvgmetal_recover sobre /Library/GPUBundles/NVGMetal.bundle
+Reconstrucción sin fallo de GPU en un programa de prueba (no en el escritorio). Tarda menos de 1 minuto.
+sonda rc=0: NVGMETAL_RECOVER PASS 9/9
+lose: the device counts as lost (no GPU fault), generation 0
+frame 120: first good frame 0.20 s after the fault
+good frames before the fault: 120
+seconds to the first error: -1.00
+seconds to the first good frame: 0.20
+failed frames: 0
+device rebuilt after a GPU fault: 1
+rebuild failed: 0
+   1 nvg: rebuild: 1 of 8 textures on imports had a handle whose value is a memory of the new device now
+   1 nvg: rebuild: 2 no-copy buffers imported again (2 from the core's own mapping of their pages), 0 at a new GPU address
+NVG_HEAP_FREE_PINNED: 0
+NVG_FREE_REFUSED: 0
+NVG_DMA_UNMAP_REFUSED: 0
+NVG_HEAP_FREE_UNBOUND: 8
+NVG_DMA_UNMAP_UNTRACKED: 0
+NVG_OSDESC_REFUSED: 0
+WindowServer: 161 (el mismo)
+Xid del kernel: 0 antes, 0 después
+recuperacion-app: ficheros en /Users/ike/xnu-nvg-work/k1-results/b5-app-20261225/20261226-120047.*
+rc=0
