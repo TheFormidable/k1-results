@@ -1,0 +1,39 @@
+== comprobaciones antes 15:18:16
+RESULTADO: TODO BIEN
+== carga vram sola 15:22:52
+== carga metal-render sola 15:23:54
+== carga metal-compute sola 15:23:56
+== carga metal-texturas sola 15:23:57
+== carga metal-sincronizacion sola 15:23:59
+== carga metal-tile sola 15:24:00
+== carga metal-presentacion sola 15:24:01
+== carga vulkan sola 15:24:04
+== carga video-vulkan sola 15:24:07
+== carga videotoolbox sola 15:24:10
+== carga opengl sola 15:24:30
+== carga cuda sola 15:24:32
+== carga recuperar sola 15:24:35
+reparto de VRAM: en uso 1261 MB, las otras cargas pidieron 381 MB; carga-vram deja libres 2154 MB de la tarjeta
+== 13 cargas a la vez durante 600 s 15:24:44
+CHECK PASS DURA carga-vram — 10 vueltas, 0 fallos
+CHECK FAIL DURA carga-metal-render — 1 vueltas bien, 3 fallos; rc 1: FAIL depth-clear@256: 528 colour, 720 depth texels wrong;FAIL depth-less-pass@256: 0 colour, 16 depth texels wrong;
+CHECK FAIL DURA carga-metal-compute — 175 vueltas bien, 1 fallos; rc 139: nvg: framebuffer fetch without copies (feedback loop + dynamic_rendering_local_read);
+CHECK FAIL DURA carga-metal-texturas — 1 vueltas bien, 3 fallos; rc 1: FAIL ws-size BGRA8 1024x1024: 64 bytes wrong;FAIL ws-size RGBA16F 1024x1024: 190 bytes wrong;
+CHECK PASS DURA carga-metal-sincronizacion — 158 vueltas, 0 fallos
+CHECK FAIL DURA carga-metal-tile — 20 vueltas bien, 3 fallos; rc 1: NVGMETAL_TILE FAIL;NVGMETAL_TILE FAIL;
+CHECK PASS DURA carga-metal-presentacion — 71 vueltas, 0 fallos
+CHECK PASS DURA carga-vulkan — 130 vueltas, 0 fallos
+CHECK FAIL DURA carga-video-vulkan — 61 vueltas bien, 2 fallos; rc 1: nvgvideo_gpu: 27 clips, 1 failed: FAIL;
+CHECK PASS DURA carga-videotoolbox — 16 vueltas, 0 fallos
+CHECK FAIL DURA carga-opengl — 85 vueltas bien, 1 fallos; rc 1: FAIL glff: ;FAIL glff: ;
+CHECK FAIL DURA carga-cuda — 9 vueltas bien, 3 fallos; rc 1: CUDA_DYLIB_GPU REFUSED cuDevicePrimaryCtxRetain(&ctx, dev) = 2 (CUDA_ERROR_OUT_OF_MEMORY);
+CHECK PASS DURA carga-recuperar — 44 vueltas, 0 fallos
+CHECK FAIL DURA estabilidad — 4 de 13 cargas se retiraron por fallos: no aguantó todo a la vez
+== memoria llena con las sondas 15:35:14
+CHECK FAIL DURA vram-llena — datos erróneos metal-render (sola-metal-render 31); datos erróneos metal-texturas (sola-metal-texturas 6); datos erróneos metal-tile (sola-metal-tile 9); datos erróneos metal-render (juntas 36); datos erróneos metal-texturas (juntas 36); datos erróneos metal-tile (juntas 10); datos erróneos metal-render (juntas-sin-freno 2);
+CHECK PASS DURA memoria — VRAM 1261 -> 1356 MB, WindowServer 369 -> 189 MB (tope: +1024 MB cada uno)
+== comprobaciones despues 16:05:44
+RESULTADO: TODO BIEN
+== resumen: 162 PASS, 9 FAIL, 22 SKIP
+Afirmaciones con prueba automática: 23 bien, 4 fallan, 0 sin resultado; 14 a mano, 2 sin prueba, 2 no verificadas.
+VEREDICTO: NO APTO (9 fallos)

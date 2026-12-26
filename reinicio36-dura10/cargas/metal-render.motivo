@@ -1,0 +1,1 @@
+rc 1: FAIL depth-clear@256: 528 colour, 720 depth texels wrong;FAIL depth-less-pass@256: 0 colour, 16 depth texels wrong;

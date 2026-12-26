@@ -1,0 +1,2 @@
+/Users/ike/xnu-nvg-work/wt-diario/tools/prueba/cargas/50-opengl.sh: line 7: 39048 Segmentation fault: 11  "$P/glff" 4 > "$1/glff.txt" 2>&1
+FAIL glff: 

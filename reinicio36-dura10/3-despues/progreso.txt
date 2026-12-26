@@ -1,0 +1,28 @@
+== 10-rmp 16:05:44
+== 10-rmp fin 42 s
+== 20-fbr 16:06:26
+== 20-fbr fin 76 s
+== 45-mtl-ws 16:07:42 (en paralelo)
+== 30-acc 16:07:42
+== 30-acc fin 4 s
+== 40-air 16:07:46
+== 40-air fin 8 s
+== 46-mtl-rechazos 16:07:54
+== 46-mtl-rechazos fin 7 s
+== 47-mtl-parallel-ds 16:08:01
+== 47-mtl-parallel-ds fin 1 s
+== 48-mtl-dontcare 16:08:02
+== 48-mtl-dontcare fin 1 s
+== 49-mtl-ab-ring 16:08:03
+== 49-mtl-ab-ring fin 2 s
+== 50-mtl-sondas 16:08:05
+== 50-mtl-sondas fin 68 s
+== 60-gl 16:09:13
+== 60-gl fin 7 s
+== 62-vulkan 16:09:21
+== 62-vulkan fin 15 s
+== 63-recuperacion 16:09:36
+== 63-recuperacion fin 3 s
+== 80-mtl-compilacion 16:09:39
+== 80-mtl-compilacion fin 26 s
+== 45-mtl-ws fin 146 s

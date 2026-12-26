@@ -1,0 +1,46 @@
+BIEN           Arranque: Arranca con el RM 620.85.02 y sin errores de GPU (Xid)
+BIEN           Arranque: Enlace PCIe, ReBAR y BAR1
+BIEN           Arranque: Telemetría de la GPU (temperatura, VRAM)
+A MANO         Arranque: Arranque desde el disco interno (docs/B1-B4-INTERNO.md)
+BIEN           Pantalla: Gamma
+BIEN           Pantalla: El driver lee que el monitor admite HDR
+BIEN           Pantalla: Apagar y encender la pantalla
+A MANO         Pantalla: Salida HDR10 y color a 10 bits (tools/pruebas/hdr.sh)
+A MANO         Pantalla: Cambio de Hz, rotación y Ajustes > Pantallas (a ojo en Ajustes)
+A MANO         Pantalla: Desconectar y conectar el HDMI (tools/pruebas/hdmi.sh)
+BIEN           Audio: El puerto de audio HDMI se publica
+A MANO         Audio: Se oye por el monitor, también tras dormir (oírlo)
+A MANO         Energía: Dormir y despertar (menú Apple > Reposo, y 0 Xid)
+BIEN           Escritorio: WindowServer en reposo sin gastar CPU ni memoria
+BIEN           Escritorio: Superficies del escritorio (IOSurface) en VRAM
+A MANO         Escritorio: Captura de pantalla (Mayús+Cmd+3)
+A MANO         Escritorio: Terminal, Ajedrez y apps de Apple se ven bien (tools/tanda_final.sh apps)
+BIEN           Metal: Cómputo, render y shaders (AIR a NVIDIA)
+BIEN           Metal: Mesh, ICB, argument buffers y texturas
+BIEN           Metal: Ray tracing (opcional)
+FALLA          Metal: Tile shading y sincronización
+BIEN           Metal: MPS Lanczos y MetalFX espacial
+BIEN           Metal: Límite de FPS
+NO VERIFICADO  Metal: DLSS en un juego (ningún juego de este equipo lo pide)
+A MANO         Metal: DLSS Frame Generation (solo MetalTest; HDR RGBA16F no lo admite NVIDIA)
+BIEN           OpenGL: OpenGL de NVIDIA para las apps
+BIEN           Vulkan: Vulkan para apps
+BIEN           Vulkan: Smooth Motion en apps Vulkan
+A MANO         Vulkan: Minecraft con Vulkan (jugar y mirar FPS)
+BIEN           Vídeo: Decodificar H.264, HEVC, AV1 y VP9 con Vulkan Video
+BIEN           Vídeo: Decodificar H.264 y HEVC con VideoToolbox
+BIEN           Vídeo: Codificar H.264 y HEVC con VideoToolbox
+A MANO         Vídeo: Vídeo en Brave y QuickTime (a ojo)
+FALLA          CUDA: CUDA por la librería nativa, sin mezclar memoria entre procesos (con --cuda)
+A MANO         CUDA: API completa de CUDA y OptiX (tools/tanda/70-cuda.sh, con permiso por arranque)
+A MANO         CUDA: Motores de IA (llama.cpp, Ollama, Strata, PolyStrata, Basalt) (abrir cada app)
+FALLA          Fiabilidad: Con la VRAM casi llena no se corrompe la memoria
+FALLA          Fiabilidad: Aguanta horas con todo a la vez
+BIEN           Fiabilidad: Devuelve la memoria al acabar
+BIEN           Recuperación: La GPU se reconstruye en una app (sin fallo real)
+A MANO         Recuperación: Recuperación tras un fallo real, en app y escritorio (tools/pruebas/recuperacion-app.sh y recuperacion.sh, con alguien delante)
+SIN PRUEBA     Instalación: Instalar, volver y quitar en un Mac limpio (solo simulado (tools/install/test_xnvg.sh))
+SIN PRUEBA     Fallos: Sin cuadros negros en Strata sin el rodeo de WebKit (causa abierta)
+NO VERIFICADO  Otros: HiDPI, más de 100 Hz, DSC, VRR, varios monitores, ASPM L1, otras GPU (este equipo no lo permite)
+BIEN           Recuperación: Recuperación activada en el escritorio
+Afirmaciones con prueba automática: 23 bien, 4 fallan, 0 sin resultado; 14 a mano, 2 sin prueba, 2 no verificadas.
