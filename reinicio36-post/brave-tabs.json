@@ -1,0 +1,9 @@
+[ {
+   "description": "",
+   "devtoolsFrontendUrl": "https://chrome-devtools-frontend.appspot.com/serve_rev/@7f787fb072e48b9d49afea29a657e411b96e5d1/inspector.html?ws=127.0.0.1:9338/devtools/page/DC4628CABC7D1F480ECBE9615F9560E8",
+   "id": "DC4628CABC7D1F480ECBE9615F9560E8",
+   "title": "R2 {&quot;webgl&quot;:&quot;ANGLE (NVIDIA, ANGLE Metal Renderer: NVIDIA GeForce RTX 5050, Unspecified Version)&quot;,&quot;webglpx&quot;:&quot;0,255,0,255&quot;,&quot;webgpu&quot;:&quot;OK nvidia blackwell buf=1,2,3,4&quot;,&quot;h264&quot;:&quot;t=4.0 frames=239 drop=0 1920x1080&quot;,&quot;hevc&quot;:&quot;t=4.0 frames=223 drop=0 1920x1080&quot;}",
+   "type": "page",
+   "url": "file:///Users/ike/xnu-nvg-work/bateria32-web/prueba.html",
+   "webSocketDebuggerUrl": "ws://127.0.0.1:9338/devtools/page/DC4628CABC7D1F480ECBE9615F9560E8"
+} ]

@@ -1,0 +1,11 @@
+despertar visto: 2026-12-25 20:52:55 (espera 0 s)
+SNAP inicio 11:51:05 vram_MB=856 ws=161 ws_rss_MB=360
+SNAP tras-surf0 11:51:15 vram_MB=856 ws=161 ws_rss_MB=360
+SNAP tras-tanda 11:54:29 vram_MB=849 ws=161 ws_rss_MB=360
+SNAP tras-dlss 11:54:52 vram_MB=849 ws=161 ws_rss_MB=360
+SNAP tras-smooth 11:55:20 vram_MB=849 ws=161 ws_rss_MB=360
+SNAP tras-video 11:55:46 vram_MB=899 ws=161 ws_rss_MB=360
+SNAP tras-vulkan 11:55:51 vram_MB=899 ws=161 ws_rss_MB=360
+SNAP tras-brave 11:56:11 vram_MB=972 ws=161 ws_rss_MB=361
+SNAP tras-corta 11:58:55 vram_MB=963 ws=161 ws_rss_MB=361
+SNAP tras-surf1 11:59:07 vram_MB=963 ws=161 ws_rss_MB=361
