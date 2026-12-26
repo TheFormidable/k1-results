@@ -1,0 +1,17 @@
+despertar visto: 2026-12-25 20:52:55 (espera 0 s)
+SNAP inicio 00:52:58 vram_MB=1263 ws=159 ws_rss_MB=556
+== surf0 00:52:58
+SNAP tras-surf0 00:53:09 vram_MB=1263 ws=159 ws_rss_MB=556
+== smooth 00:53:10
+CHECK PASS Smooth Motion por defecto, sin variables (env de sesión=1): VKPRESENT_PROBE PASS app presented 240 in 17.78 s (13.5/s); NVG_VKAPPS swapchain 640x360 mode 2: presented 480 shown 480
+CHECK PASS Smooth Motion: 0 Xid/hash_mismatch
+SNAP tras-smooth 00:53:33 vram_MB=1262 ws=159 ws_rss_MB=556
+== tanda 00:53:33
+CHECK PASS tanda (sin 70-cuda): RESUMEN: 82 PASS, 0 FAIL, 11 SKIP -> /Users/ike/xnu-nvg-work/wt-diario/k1-results/tanda-20261226-005334/checks.txt
+CHECK PASS tanda: 0 Xid/hash_mismatch
+SNAP tras-tanda 00:56:49 vram_MB=1262 ws=159 ws_rss_MB=556
+== surf1 00:56:50
+SNAP tras-surf1 00:57:01 vram_MB=1262 ws=159 ws_rss_MB=556
+CHECK PASS batería entera: 0 Xid/hash_mismatch desde 2026-12-26 00:52:56; WindowServer 159
+BATERIA_FIN
+rc=0

@@ -1,0 +1,6 @@
+despertar visto: 2026-12-25 20:52:55 (espera 0 s)
+SNAP inicio 00:52:58 vram_MB=1263 ws=159 ws_rss_MB=556
+SNAP tras-surf0 00:53:09 vram_MB=1263 ws=159 ws_rss_MB=556
+SNAP tras-smooth 00:53:33 vram_MB=1262 ws=159 ws_rss_MB=556
+SNAP tras-tanda 00:56:49 vram_MB=1262 ws=159 ws_rss_MB=556
+SNAP tras-surf1 00:57:01 vram_MB=1262 ws=159 ws_rss_MB=556
