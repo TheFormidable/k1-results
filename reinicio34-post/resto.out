@@ -1,0 +1,16 @@
+despertar visto: 2026-12-25 20:52:55 (espera 0 s)
+SNAP inicio 21:54:29 vram_MB=2244 ws=159 ws_rss_MB=212
+== video 21:54:29
+CHECK PASS vídeo codificar h264 1080p: H.264 2710600 B
+CHECK PASS vídeo decodificar h264 -> 720p: 2650971 B
+CHECK PASS vídeo codificar hevc 1080p: HEVC 4026175 B
+CHECK PASS vídeo decodificar hevc -> 720p: 2764943 B
+CHECK PASS vídeo: 0 Xid/hash_mismatch
+SNAP tras-video 21:54:57 vram_MB=2316 ws=159 ws_rss_MB=212
+== vulkan 21:54:58
+CHECK PASS Vulkan por el cargador Khronos: VKLOADER PASS 1 GPU, dispositivo creado y destruido; GPU 0: NVIDIA GeForce RTX 5050 10de:2d83 driver 0x9b154080 api 1.4.357
+CHECK PASS Vulkan: 0 Xid/hash_mismatch
+SNAP tras-vulkan 21:55:01 vram_MB=2285 ws=159 ws_rss_MB=212
+CHECK PASS batería entera: 0 Xid/hash_mismatch desde 2026-12-25 21:54:26; WindowServer 159
+BATERIA_FIN
+rc=0

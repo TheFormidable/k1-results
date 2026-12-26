@@ -1,0 +1,1 @@
+R2 {"webgl":"ANGLE (NVIDIA, ANGLE Metal Renderer: NVIDIA GeForce RTX 5050, Unspecified Version)","webglpx":"0,255,0,255","webgpu":"OK nvidia blackwell buf=1,2,3,4","h264":"t=4.0 frames=238 drop=0 1920x1080","hevc":"t=4.0 frames=223 drop=0 1920x1080"}

@@ -1,0 +1,7 @@
+despertar visto: 2026-12-25 20:52:55 (espera 0 s)
+SNAP inicio 21:41:55 vram_MB=1668 ws=159 ws_rss_MB=201
+SNAP tras-tanda 21:50:32 vram_MB=2055 ws=159 ws_rss_MB=207
+despertar visto: 2026-12-25 20:52:55 (espera 0 s)
+SNAP inicio 21:54:29 vram_MB=2244 ws=159 ws_rss_MB=212
+SNAP tras-video 21:54:57 vram_MB=2316 ws=159 ws_rss_MB=212
+SNAP tras-vulkan 21:55:01 vram_MB=2285 ws=159 ws_rss_MB=212
