@@ -1,0 +1,7 @@
+renderer NVIDIA GeForce RTX 5050/PCIe/SSE2, samples 4
+CGLTexImageIOSurface2D 0
+resolve fbo 0x8cd5
+msaa fbo 0x8cd5 err 0
+draw msaa...
+resolve blit...
+iosurface pixel BGRA 0 0 255 255 glError 0
