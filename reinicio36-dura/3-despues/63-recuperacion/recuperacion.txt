@@ -1,0 +1,1 @@
+2026-12-26 11:47:11.032 Df WindowServer[161:85b] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal: recovery after a GPU fault armed

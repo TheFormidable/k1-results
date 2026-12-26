@@ -1,0 +1,36 @@
+== comprobaciones antes 12:24:03
+RESULTADO: TODO BIEN
+== carga vram sola 12:27:59
+== carga metal-render sola 12:29:02
+== carga metal-compute sola 12:29:03
+== carga metal-texturas sola 12:29:04
+== carga metal-sincronizacion sola 12:29:06
+== carga metal-tile sola 12:29:07
+== carga metal-presentacion sola 12:29:09
+== carga vulkan sola 12:29:12
+== carga video-vulkan sola 12:29:14
+== carga videotoolbox sola 12:29:17
+CHECK FAIL DURA carga-videotoolbox — falla sola (rc 1): FAIL codificar avc1;FAIL codificar avc1;
+== carga opengl sola 12:29:22
+== carga cuda sola 12:29:25
+== carga recuperar sola 12:29:27
+== 12 cargas a la vez durante 7200 s 12:29:37
+CHECK PASS DURA carga-vram — 116 vueltas, 0 fallos
+CHECK FAIL DURA carga-metal-render — 0 vueltas bien, 3 fallos; rc 1: FAIL depth-lequal@256: 48 colour, 48 depth texels wrong;FAIL depth-order@256: 0 colour, 208 depth texels wrong;
+CHECK FAIL DURA carga-metal-compute — 40 vueltas bien, 3 fallos; rc 139: nvg: framebuffer fetch without copies (feedback loop + dynamic_rendering_local_read);
+CHECK FAIL DURA carga-metal-texturas — 1 vueltas bien, 3 fallos; rc 1: FAIL ws-size RGBA16F 6016x3384: 64 bytes wrong;FAIL ws-ios L008.0: 895 bytes wrong;
+CHECK FAIL DURA carga-metal-sincronizacion — 35 vueltas bien, 3 fallos; rc 1: NVGMETAL_SYNC FAIL NVGMTLDevice refused (see the NVGMetal lines of the log);NVGMETAL_SYNC FAIL NVGMTLDevice refused (see the NVGMetal lines of the log);
+CHECK FAIL DURA carga-metal-tile — 9 vueltas bien, 3 fallos; rc 1: NVGMETAL_TILE FAIL;NVGMETAL_TILE FAIL;
+CHECK FAIL DURA carga-metal-presentacion — 16 vueltas bien, 3 fallos; rc 1: FAIL xproc: the child committed its write (NVGMETAL_PRESENT FAIL NVGMTLDevice refused (see the NVGMetal lines of the log));FAIL xproc: the child ended with 1;
+CHECK FAIL DURA carga-vulkan — 35 vueltas bien, 3 fallos; rc 1: FAIL device with VK_KHR_swapchain (-3);VKAPPS_PROBE FAIL 5/6;
+CHECK FAIL DURA carga-video-vulkan — 13 vueltas bien, 3 fallos; rc 1: nvgvideo_gpu: 27 clips, 3 failed: FAIL;
+CHECK FAIL DURA carga-opengl — 21 vueltas bien, 3 fallos; rc 1: FAIL glff: ;FAIL glff: ;
+CHECK FAIL DURA carga-cuda — 0 vueltas bien, 3 fallos; rc 1: CUDA_DYLIB_GPU REFUSED cuDevicePrimaryCtxRetain(&ctx, dev) = 2 (CUDA_ERROR_OUT_OF_MEMORY);
+CHECK FAIL DURA carga-recuperar — 9 vueltas bien, 3 fallos; rc 139: nvg: framebuffer fetch without copies (feedback loop + dynamic_rendering_local_read);
+CHECK PASS DURA estabilidad — 120 min con todo a la vez: 0 Xid nuevos, WindowServer 161
+CHECK PASS DURA memoria — VRAM 1265 -> 1149 MB, WindowServer 364 -> 365 MB (tope: +1024 MB cada uno)
+== comprobaciones despues 14:31:23
+RESULTADO: TODO BIEN
+== resumen: 158 PASS, 12 FAIL, 22 SKIP
+Afirmaciones con prueba automática: 23 bien, 4 fallan, 0 sin resultado; 14 a mano, 2 sin prueba, 2 no verificadas.
+VEREDICTO: NO APTO (12 fallos)

@@ -1,0 +1,1 @@
+rc 139: nvg: framebuffer fetch without copies (feedback loop + dynamic_rendering_local_read);
