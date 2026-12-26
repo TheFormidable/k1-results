@@ -1,0 +1,23 @@
+2026-12-25 21:03:26.119 Df WindowServer[159:32e] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   ioctl fd=10 0xc0404657 ok
+2026-12-25 21:03:26.119 Df WindowServer[159:32e] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   NVG_SURFACE_GRANT rc=0 status=0x0 surface=300 plane=0x0 size=0x7e9000 granted=0x800000 block=0xf43
+2026-12-25 21:03:26.119 Df WindowServer[159:32e] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   NVG_SURFACE_DUP rc=0 status=0x0
+2026-12-25 21:03:26.119 Df WindowServer[159:32e] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   control object=0xc1d00014 cmd=0x3d06 size=20 status=0x0
+2026-12-25 21:03:26.119 Df WindowServer[159:32e] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   NVG_HEAP_EXTRA_NATIVE kind=2 rc=0 status=0x0 size=0x7f0000 offset=0x281c0000 memory=0xcaf01f2c address=0x0
+2026-12-25 21:03:26.119 Df WindowServer[159:32e] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   heap32 fn=2 status=0x0 type=0 flags=0xa0100 attr=0x17002000 size=0x7f0000 free=0x0
+2026-12-25 21:03:26.119 Df WindowServer[159:32e] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   NVG_WORKER_DMA_NATIVE rc=0 status=0x0 bytes=0x7f0000 flags=0x40000200 dma=0xcaf01f2c memory=0x4db at=0x281c0000
+--
+2026-12-25 21:03:26.119 Df WindowServer[159:32e] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   NVG_WORKER_SPARSE_MAP_NATIVE rc=0 status=0x0 bytes=0x7f0000 flags=0x8 offset=0xdf626f0000 phys_offset=0x0
+2026-12-25 21:03:26.119 Df WindowServer[159:32e] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   ioctl fd=10 0xc0404657 ok
+2026-12-25 21:03:26.119 Df WindowServer[159:32e] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade #6: NVG_SURFACE_GRANT rc=0 status=0x80000006 surface=300 plane=0x1 size=0x3f5000 granted=0x3f5000 block=0x0
+2026-12-25 21:03:26.119 Df WindowServer[159:32e] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade #7: NVG_CONTROL_REFUSED client=0xc1d00014 object=0xc1d00014 cmd=0x3d06 size=20 errno=22
+2026-12-25 21:03:26.119 Df WindowServer[159:32e] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade #8: NVG_IOCTL fd=10 request=0xc020462a rc=-1 guest_errno=22
+2026-12-25 21:03:26.119 Df WindowServer[159:32e] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade: the 7 calls before (a refusal):
+2026-12-25 21:03:26.119 Df WindowServer[159:32e] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   ioctl fd=10 0xc020462a rc=-1 errno=22
+--
+2026-12-25 21:03:26.119 Df WindowServer[159:32e] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   ioctl fd=10 0xc0104629 ok
+2026-12-25 21:03:26.119 Df WindowServer[159:32e] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   NVG_HEAP_FREE_NATIVE object=0x49 result=0x0
+2026-12-25 21:03:26.119 Df WindowServer[159:32e] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade   ioctl fd=10 0xc0104629 ok
+2026-12-25 21:03:26.119 Df WindowServer[159:32e] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade #9: NVG_CONTROL_REFUSED client=0xc1d00014 object=0xc1d00014 cmd=0x3d06 size=20 errno=16
+2026-12-25 21:03:26.119 Df WindowServer[159:32e] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade #10: NVG_IOCTL fd=10 request=0xc020462a rc=-1 guest_errno=16
+2026-12-25 21:03:26.119 Df WindowServer[159:32e] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal: sizes of type 1 after a refusal (MiB, p: no device address): 8:-2 8p:-2 16:-2 16p:-2 18:-2 18p:-2 32:-2 32p:-2 64:-2 64p:-2 96:-2 96p:-2
+2026-12-25 21:03:26.120 Df WindowServer[159:32e] [com.theformidable.xnu-nvg.metal:nvgmetal] NVGMetal facade: the 1 calls before (vkAllocateMemory refused):
