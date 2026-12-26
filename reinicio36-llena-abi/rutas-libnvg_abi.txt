@@ -1,0 +1,14 @@
+/Users/ike/xnu-nvg-work/wt-abi/build/abi-out/metal/install/NVGMetal.bundle/Contents/MacOS/libnvg_abi.dylib
+/Users/ike/xnu-nvg-work/wt-abi/build/abi-out/metal/install/NVGMetal.bundle/Contents/MacOS/libnvg_abi.dylib
+/Users/ike/xnu-nvg-work/wt-abi/build/abi-out/metal/install/NVGMetal.bundle/Contents/MacOS/libnvg_abi.dylib
+/Users/ike/xnu-nvg-work/wt-abi/build/abi-out/metal/install/NVGMetal.bundle/Contents/MacOS/libnvg_abi.dylib
+/Users/ike/xnu-nvg-work/wt-abi/build/abi-out/metal/install/NVGMetal.bundle/Contents/MacOS/libnvg_abi.dylib
+/Users/ike/xnu-nvg-work/wt-abi/build/abi-out/metal/install/NVGMetal.bundle/Contents/MacOS/libnvg_abi.dylib
+/Users/ike/xnu-nvg-work/wt-abi/build/abi-out/metal/install/NVGMetal.bundle/Contents/MacOS/libnvg_abi.dylib
+/Users/ike/xnu-nvg-work/wt-abi/build/abi-out/metal/install/NVGMetal.bundle/Contents/MacOS/libnvg_abi.dylib
+/Users/ike/xnu-nvg-work/wt-abi/build/abi-out/metal/install/NVGMetal.bundle/Contents/MacOS/libnvg_abi.dylib
+/Users/ike/xnu-nvg-work/wt-abi/build/abi-out/metal/install/NVGMetal.bundle/Contents/MacOS/libnvg_abi.dylib
+/Users/ike/xnu-nvg-work/wt-abi/build/abi-out/metal/install/NVGMetal.bundle/Contents/MacOS/libnvg_abi.dylib
+/Users/ike/xnu-nvg-work/wt-abi/build/abi-out/metal/install/NVGMetal.bundle/Contents/MacOS/libnvg_abi.dylib
+/Users/ike/xnu-nvg-work/wt-abi/build/abi-out/metal/install/NVGMetal.bundle/Contents/MacOS/libnvg_abi.dylib
+/Users/ike/xnu-nvg-work/wt-abi/build/abi-out/metal/install/NVGMetal.bundle/Contents/MacOS/libnvg_abi.dylib
