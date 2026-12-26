@@ -1,0 +1,2 @@
+  95 /Users/ike/xnu-nvg-work/wt-diario/build/reinicio37-usb/nvgmetal/NVGMetal.bundle/Contents/MacOS/NVGMetal
+  95 /Users/ike/xnu-nvg-work/wt-diario/build/reinicio37-usb/nvgmetal/NVGMetal.bundle/Contents/MacOS/libnvg_abi.dylib
