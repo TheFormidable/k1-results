@@ -1,0 +1,40 @@
+CHECK SKIP DURA comprobaciones-antes — NVG_DURA_SIN_COMPROBAR: repetición corta de cargas
+== carga vram sola 19:23:33
+== carga metal-render sola 19:24:34
+== carga metal-compute sola 19:24:35
+== carga metal-texturas sola 19:24:37
+== carga metal-sincronizacion sola 19:24:39
+== carga metal-tile sola 19:24:40
+== carga metal-presentacion sola 19:24:42
+== carga vulkan sola 19:24:45
+== carga video-vulkan sola 19:24:48
+== carga videotoolbox sola 19:24:51
+== carga opengl sola 19:25:12
+== carga cuda sola 19:25:15
+== carga recuperar sola 19:25:18
+reparto de VRAM: en uso 1225 MB, las otras cargas pidieron 410 MB; carga-vram deja libres 4297 MB de la tarjeta
+== 13 cargas a la vez durante 180 s 19:25:28
+CHECK PASS DURA carga-vram — 3 vueltas, 0 fallos
+CHECK PASS DURA carga-metal-render — 27 vueltas, 0 fallos
+CHECK PASS DURA carga-metal-compute — 36 vueltas, 0 fallos
+CHECK PASS DURA carga-metal-texturas — 26 vueltas, 0 fallos
+CHECK PASS DURA carga-metal-sincronizacion — 32 vueltas, 0 fallos
+CHECK PASS DURA carga-metal-tile — 36 vueltas, 0 fallos
+CHECK FAIL DURA carga-metal-presentacion — 13 vueltas bien, 1 fallos; rc 1 (VRAM en uso 5365 MB): FAIL xproc: the parent's commit waited for the child's write hold (139.5 ms);NVGMETAL_PRESENT FAIL 1/51 failed;
+CHECK PASS DURA carga-vulkan — 29 vueltas, 0 fallos
+CHECK PASS DURA carga-video-vulkan — 9 vueltas, 0 fallos
+CHECK PASS DURA carga-videotoolbox — 4 vueltas, 0 fallos
+CHECK PASS DURA carga-opengl — 17 vueltas, 0 fallos
+CHECK PASS DURA carga-cuda — 23 vueltas, 0 fallos
+CHECK PASS DURA carga-recuperar — 10 vueltas, 0 fallos
+CHECK PASS DURA estabilidad — 3 min con todo a la vez: 0 Xid nuevos, WindowServer 161
+== memoria llena con las sondas 19:28:47
+CHECK PASS DURA vram-llena — 157 vueltas sin datos erróneos (114 sin memoria o rechazadas), VRAM máx 7758 MB
+CHECK PASS DURA memoria — VRAM 1225 -> 1132 MB, WindowServer 552 -> 557 MB (tope: +1024 MB cada uno)
+CHECK SKIP DURA comprobaciones-despues — NVG_DURA_SIN_COMPROBAR: repetición corta de cargas
+== resumen: 15 PASS, 1 FAIL, 2 SKIP
+CHECK FAIL DURA carga-metal-presentacion — 13 vueltas bien, 1 fallos; rc 1 (VRAM en uso 5365 MB): FAIL xproc: the parent's commit waited for the child's write hold (139.5 ms);NVGMETAL_PRESENT FAIL 1/51 failed;
+Afirmaciones con prueba automática: 7 bien, 0 fallan, 20 sin resultado; 15 a mano, 2 sin prueba, 2 no verificadas.
+Resultados: /Users/ike/xnvg-prueba/dura-20261226-192332 (tabla.txt: cada cosa que decimos y su resultado). Para avisar de un fallo: xnvg informe
+VEREDICTO: NO APTO (1 fallos)
+rc=1

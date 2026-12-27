@@ -1,0 +1,22 @@
+== sola-metal-texturas: metal-texturas 19:28:49
+== sola-metal-render: metal-render 19:29:27
+== sola-metal-tile: metal-tile 19:30:04
+== sola-sin-freno-metal-texturas: metal-texturas 19:30:41
+== sola-sin-freno-metal-render: metal-render 19:31:19
+== sola-sin-freno-metal-tile: metal-tile 19:31:56
+== juntas: metal-texturas metal-render metal-tile 19:32:17
+== juntas-sin-freno: metal-texturas metal-render metal-tile 19:33:11
+sola-metal-render metal-render: 9 bien, 0 con datos erróneos, 0 caídas, 0 colgadas, 0 sin memoria o rechazadas, 0 otros fallos
+sola-metal-texturas metal-texturas: 7 bien, 0 con datos erróneos, 0 caídas, 0 colgadas, 0 sin memoria o rechazadas, 0 otros fallos
+sola-metal-tile metal-tile: 11 bien, 0 con datos erróneos, 0 caídas, 0 colgadas, 0 sin memoria o rechazadas, 0 otros fallos
+sola-sin-freno-metal-render metal-render: 9 bien, 0 con datos erróneos, 0 caídas, 0 colgadas, 0 sin memoria o rechazadas, 0 otros fallos
+sola-sin-freno-metal-texturas metal-texturas: 7 bien, 0 con datos erróneos, 0 caídas, 0 colgadas, 0 sin memoria o rechazadas, 0 otros fallos
+sola-sin-freno-metal-tile metal-tile: 0 bien, 0 con datos erróneos, 0 caídas, 0 colgadas, 0 sin memoria o rechazadas, 0 otros fallos
+juntas metal-render: 0 bien, 0 con datos erróneos, 0 caídas, 0 colgadas, 38 sin memoria o rechazadas, 0 otros fallos
+juntas metal-texturas: 0 bien, 0 con datos erróneos, 0 caídas, 0 colgadas, 38 sin memoria o rechazadas, 0 otros fallos
+juntas metal-tile: 0 bien, 0 con datos erróneos, 0 caídas, 0 colgadas, 0 sin memoria o rechazadas, 0 otros fallos
+juntas-sin-freno metal-render: 0 bien, 0 con datos erróneos, 0 caídas, 0 colgadas, 19 sin memoria o rechazadas, 0 otros fallos
+juntas-sin-freno metal-texturas: 0 bien, 0 con datos erróneos, 0 caídas, 0 colgadas, 19 sin memoria o rechazadas, 0 otros fallos
+juntas-sin-freno metal-tile: 0 bien, 0 con datos erróneos, 0 caídas, 0 colgadas, 0 sin memoria o rechazadas, 0 otros fallos
+CHECK PASS DURA vram-llena — 157 vueltas sin datos erróneos (114 sin memoria o rechazadas), VRAM máx 7758 MB
+Resultados: /Users/ike/xnvg-prueba/dura-20261226-192332/llena (resumen.txt, y fallo-N.txt de cada vuelta mala)

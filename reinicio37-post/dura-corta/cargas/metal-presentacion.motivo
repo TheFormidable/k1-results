@@ -1,0 +1,1 @@
+rc 1 (VRAM en uso 5365 MB): FAIL xproc: the parent's commit waited for the child's write hold (139.5 ms);NVGMETAL_PRESENT FAIL 1/51 failed;
