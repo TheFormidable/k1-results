@@ -1,0 +1,71 @@
+$ sh -c ioreg -l -w0 -p IOService | awk "/\\+-o /{if (keep) print blk; blk=\$0; keep=0; next} {blk=blk \"\\n\" \$0; if (\$0 ~ /<de100000>|<de10/) keep=1} END{if (keep) print blk}"
+    | |   |   +-o display@0  <class IOPCIDevice, id 0x100000200, registered, matched, active, busy 0 (477 ms), retain 12>
+    | |   |   | | {
+    | |   |   | |   "assigned-addresses" = <1000018200000000000000f80000000000000004140001c200000000000000c000000000000000101c0001c200000000000000d0000000000000000224000181000000000010000000000000800000003000018200000000000000fc0000000000000800>
+    | |   |   | |   "vendor-id" = <de100000>
+    | |   |   | |   "class-code" = <00000300>
+    | |   |   | |   "subsystem-vendor-id" = <43100000>
+    | |   |   | |   "IOPCIExpressLinkCapabilities" = 4716805
+    | |   |   | |   "IOName" = "display"
+    | |   |   | |   "pcidebug" = "1:0:0"
+    | |   |   | |   "IOChildIndex" = 1
+    | |   |   | |   "display-connect-flags" = <00000000>
+    | |   |   | |   "IOPCIExpressLinkStatus" = 4227
+    | |   |   | |   "IOPCIExpressCapabilities" = 18
+    | |   |   | |   "AAPL,gray-value" = <00000000>
+    | |   |   | |   "Capability Offsets" = ({"capability"="PowerManagementCapability","offset"=64},{"capability"="MSICapability","offset"=72},{"capability"="PCIExpressCapability","offset"=96},{"capability"="VendorSpecificCapability","offset"=156},{"capability"="MSIXCapability","offset"=176},{"capability"="SPCIe","offset"=256},{"capability"="LatencyToleranceReportingCapability","offset"=300},{"capability"="ResizableBAR","offset"=308},{"capability"="VFResizableBAR","offset"=320},{"capability"="DataLinkFeature","offset"=332},{"capability"="PL16GTs","offset"=344},{"capability"="PL32GTs","offset"=392},{"capability"="ErrorReportingCapability","offset"=440},{"capability"="LaneMarginingRx","offset"=512},{"capability"="AlternativeRoutingID","offset"=584},{"capability"="SRIOV","offset"=592},{"capability"="VSEC","offset"=676},{"capability"="PowerBudgetCapability","offset"=700},{"capability"="DeviceSerialNumberCapability","offset"=756})
+    | |   |   | |   "IOServiceDEXTEntitlements" = (("com.apple.developer.driverkit.transport.pci"))
+    | |   |   | |   "IOPCIResourced" = Yes
+    | |   |   | |   "IOBusyInterest" = "IOCommand is not serializable"
+    | |   |   | |   "IOPowerManagement" = {"ChildrenPowerState"=2,"CurrentPowerState"=2,"CapabilityFlags"=258,"ChildProxyPowerState"=2,"MaxPowerState"=3}
+    | |   |   | |   "IODeviceMemory" = (({"address"=4160749568,"length"=67108864}),({"address"=3221225472,"length"=268435456}),({"address"=3489660928,"length"=33554432}),"IOSubMemoryDescriptor is not serializable",({"address"=4227858432,"length"=524288}))
+    | |   |   | |   "AAPL,RegEntryID" = <58bab7cc04000000a7454833fbffffff656d6953000000007a6c755200000000>
+    | |   |   | |   "IOPCIMSIMessageControl" = 904
+    | |   |   | |   "name" = <"display">
+    | |   |   | |   "subsystem-id" = <3f8a0000>
+    | |   |   | |   "AAPL,ndrv-dev" = Yes
+    | |   |   | |   "AAPL,gray-page" = <01000000>
+    | |   |   | |   "IOPMIsPowerManaged" = Yes
+    | |   |   | |   "compatible" = <"pci1043,8a3f","pci10de,2d83","pciclass,030000">
+    | |   |   | |   "IOPCIExpressDeviceCapabilities2" = 461203
+    | |   |   | |   "IOHibernateState" = <00000000>
+    | |   |   | |   "IOPCIExpressDeviceCapabilities" = 288132641
+    | |   |   | |   "reg" = <0000010000000000000000000000000000000000100001020000000000000000000000000000000414000142000000000000000000000000000000101c0001420000000000000000000000000000000224000101000000000000000000000000800000003000010200000000000000000000000000000800>
+    | |   |   | |   "IOPCIPowerManagementCapabilities" = 1209223169
+    | |   |   | |   "device-id" = <832d0000>
+    | |   |   | |   "revision-id" = <a1000000>
+    | |   |   | |   "IOPCIAERCapabilities" = 160
+    | |   |   | |   "IOPCIExpressLinkCapabilities2" = 25165886
+    | |   |   | | }
+    | |   |   | | 
+    | |   |   +-o pci10de,22ec@0,1  <class IOPCIDevice, id 0x100000201, registered, matched, active, busy 0 (6 ms), retain 9>
+    | |   |       {
+    | |   |         "assigned-addresses" = <1001018200000000000008fc0000000000400000>
+    | |   |         "IOPCIExpressDeviceCapabilities2" = 329747
+    | |   |         "class-code" = <00030400>
+    | |   |         "IODeviceMemory" = (({"address"=4228382720,"length"=16384}))
+    | |   |         "IOPowerManagement" = {"CurrentPowerState"=2,"CapabilityFlags"=258,"ChildProxyPowerState"=2,"MaxPowerState"=3}
+    | |   |         "subsystem-vendor-id" = <de100000>
+    | |   |         "IOPCIPowerManagementCapabilities" = 1263617
+    | |   |         "Capability Offsets" = ({"capability"="PowerManagementCapability","offset"=64},{"capability"="MSICapability","offset"=72},{"capability"="PCIExpressCapability","offset"=96},{"capability"="VendorSpecificCapability","offset"=156},{"capability"="DataLinkFeature","offset"=256},{"capability"="ErrorReportingCapability","offset"=268},{"capability"="AlternativeRoutingID","offset"=340})
+    | |   |         "vendor-id" = <de100000>
+    | |   |         "name" = <"pci10de,22ec">
+    | |   |         "device-id" = <ec220000>
+    | |   |         "IOPCIMSIMessageControl" = 896
+    | |   |         "IOChildIndex" = 2
+    | |   |         "IOPCIAERCapabilities" = 160
+    | |   |         "compatible" = <"pci10de,0","pci10de,22ec","pciclass,040300">
+    | |   |         "IOPCIResourced" = Yes
+    | |   |         "IOPCIExpressLinkCapabilities" = 4716805
+    | |   |         "IOServiceDEXTEntitlements" = (("com.apple.developer.driverkit.transport.pci"))
+    | |   |         "IOPCIExpressLinkCapabilities2" = 25165886
+    | |   |         "subsystem-id" = <00000000>
+    | |   |         "revision-id" = <a1000000>
+    | |   |         "IOPCIExpressLinkStatus" = 4227
+    | |   |         "IOPCIExpressCapabilities" = 2
+    | |   |         "pcidebug" = "1:0:1"
+    | |   |         "IOName" = "pci10de,22ec"
+    | |   |         "reg" = <00010100000000000000000000000000000000001001010200000000000000000000000000400000>
+    | |   |         "IOPCIExpressDeviceCapabilities" = 19697185
+    | |   |       }
+    | |   |       

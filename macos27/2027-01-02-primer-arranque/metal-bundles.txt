@@ -1,0 +1,126 @@
+$ sh -c ls -la /System/Library/Extensions/*.bundle /Library/GPUBundles 2>&1 | head -300; ioreg -l -w0 | grep -E "MetalPluginName|MetalPluginClassName|IOGLBundleName|IOGVACodec|MetalStatisticsName" | sort | uniq -c
+/Library/GPUBundles:
+total 0
+drwxr-xr-x   2 root  wheel    64  6 dic 17:00 .
+drwxr-xr-x  64 root  wheel  2048  2 ene 01:52 ..
+
+/System/Library/Extensions/AGXGPURawCounterBundle.bundle:
+total 0
+drwxr-xr-x    3 root  wheel     96  6 dic 17:00 .
+drwxr-xr-x  725 root  wheel  23200  6 dic 17:00 ..
+drwxr-xr-x    6 root  wheel    192  6 dic 17:00 Contents
+
+/System/Library/Extensions/AGXMetal13_3.bundle:
+total 0
+drwxr-xr-x    3 root  wheel     96  6 dic 17:00 .
+drwxr-xr-x  725 root  wheel  23200  6 dic 17:00 ..
+drwxr-xr-x    7 root  wheel    224  6 dic 17:00 Contents
+
+/System/Library/Extensions/AGXMetalG13X.bundle:
+total 0
+drwxr-xr-x    3 root  wheel     96  6 dic 17:00 .
+drwxr-xr-x  725 root  wheel  23200  6 dic 17:00 ..
+drwxr-xr-x    7 root  wheel    224  6 dic 17:00 Contents
+
+/System/Library/Extensions/AGXMetalG14G.bundle:
+total 0
+drwxr-xr-x    3 root  wheel     96  6 dic 17:00 .
+drwxr-xr-x  725 root  wheel  23200  6 dic 17:00 ..
+drwxr-xr-x    7 root  wheel    224  6 dic 17:00 Contents
+
+/System/Library/Extensions/AGXMetalG14X.bundle:
+total 0
+drwxr-xr-x    3 root  wheel     96  6 dic 17:00 .
+drwxr-xr-x  725 root  wheel  23200  6 dic 17:00 ..
+drwxr-xr-x    7 root  wheel    224  6 dic 17:00 Contents
+
+/System/Library/Extensions/AGXMetalG15G_B0.bundle:
+total 0
+drwxr-xr-x    3 root  wheel     96  6 dic 17:00 .
+drwxr-xr-x  725 root  wheel  23200  6 dic 17:00 ..
+drwxr-xr-x    7 root  wheel    224  6 dic 17:00 Contents
+
+/System/Library/Extensions/AGXMetalG15G_C0.bundle:
+total 0
+drwxr-xr-x    3 root  wheel     96  6 dic 17:00 .
+drwxr-xr-x  725 root  wheel  23200  6 dic 17:00 ..
+drwxr-xr-x    7 root  wheel    224  6 dic 17:00 Contents
+
+/System/Library/Extensions/AGXMetalG15X_M1.bundle:
+total 0
+drwxr-xr-x    3 root  wheel     96  6 dic 17:00 .
+drwxr-xr-x  725 root  wheel  23200  6 dic 17:00 ..
+drwxr-xr-x    7 root  wheel    224  6 dic 17:00 Contents
+
+/System/Library/Extensions/AGXMetalG15X_M2.bundle:
+total 0
+drwxr-xr-x    3 root  wheel     96  6 dic 17:00 .
+drwxr-xr-x  725 root  wheel  23200  6 dic 17:00 ..
+drwxr-xr-x    7 root  wheel    224  6 dic 17:00 Contents
+
+/System/Library/Extensions/AGXMetalG16G_A0.bundle:
+total 0
+drwxr-xr-x    3 root  wheel     96  6 dic 17:00 .
+drwxr-xr-x  725 root  wheel  23200  6 dic 17:00 ..
+drwxr-xr-x    7 root  wheel    224  6 dic 17:00 Contents
+
+/System/Library/Extensions/AGXMetalG16G_B0.bundle:
+total 0
+drwxr-xr-x    3 root  wheel     96  6 dic 17:00 .
+drwxr-xr-x  725 root  wheel  23200  6 dic 17:00 ..
+drwxr-xr-x    7 root  wheel    224  6 dic 17:00 Contents
+
+/System/Library/Extensions/AGXMetalG16X.bundle:
+total 0
+drwxr-xr-x    3 root  wheel     96  6 dic 17:00 .
+drwxr-xr-x  725 root  wheel  23200  6 dic 17:00 ..
+drwxr-xr-x    7 root  wheel    224  6 dic 17:00 Contents
+
+/System/Library/Extensions/AGXMetalG17G.bundle:
+total 0
+drwxr-xr-x    3 root  wheel     96  6 dic 17:00 .
+drwxr-xr-x  725 root  wheel  23200  6 dic 17:00 ..
+drwxr-xr-x    7 root  wheel    224  6 dic 17:00 Contents
+
+/System/Library/Extensions/AGXMetalG17P.bundle:
+total 0
+drwxr-xr-x    3 root  wheel     96  6 dic 17:00 .
+drwxr-xr-x  725 root  wheel  23200  6 dic 17:00 ..
+drwxr-xr-x    7 root  wheel    224  6 dic 17:00 Contents
+
+/System/Library/Extensions/AGXMetalG17X.bundle:
+total 0
+drwxr-xr-x    3 root  wheel     96  6 dic 17:00 .
+drwxr-xr-x  725 root  wheel  23200  6 dic 17:00 ..
+drwxr-xr-x    7 root  wheel    224  6 dic 17:00 Contents
+
+/System/Library/Extensions/AGXMetalG18G.bundle:
+total 0
+drwxr-xr-x    3 root  wheel     96  6 dic 17:00 .
+drwxr-xr-x  725 root  wheel  23200  6 dic 17:00 ..
+drwxr-xr-x    7 root  wheel    224  6 dic 17:00 Contents
+
+/System/Library/Extensions/AGXMetalG19P.bundle:
+total 0
+drwxr-xr-x    3 root  wheel     96  6 dic 17:00 .
+drwxr-xr-x  725 root  wheel  23200  6 dic 17:00 ..
+drwxr-xr-x    7 root  wheel    224  6 dic 17:00 Contents
+
+/System/Library/Extensions/AppleMetalOpenGLRenderer.bundle:
+total 0
+drwxr-xr-x    3 root  wheel     96  6 dic 17:00 .
+drwxr-xr-x  725 root  wheel  23200  6 dic 17:00 ..
+drwxr-xr-x    8 root  wheel    256  6 dic 17:00 Contents
+
+/System/Library/Extensions/AppleParavirtGPUMetalIOGPUFamily.bundle:
+total 0
+drwxr-xr-x    3 root  wheel     96  6 dic 17:00 .
+drwxr-xr-x  725 root  wheel  23200  6 dic 17:00 ..
+drwxr-xr-x    7 root  wheel    224  6 dic 17:00 Contents
+
+/System/Library/Extensions/AppleVADriver.bundle:
+total 0
+drwxr-xr-x    3 root  wheel     96  6 dic 17:00 .
+drwxr-xr-x  725 root  wheel  23200  6 dic 17:00 ..
+drwxr-xr-x    6 root  wheel    192  6 dic 17:00 Contents
+   1       |     "Stats" = {"02:LocationServicesEnabled"={"Present"=No,"Read"=1},"02:IOPlatformSleepAction"={"Present"=No,"Read"=2},"02:ota-retry-uptime"={"Present"=No,"Read"=1},"02:restore-retry-warnings"={"Present"=No,"Read"=1},"02:fmm-wipe-system-status"={"Present"=No,"Read"=1},"02:preferred-count"={"Present"=No,"Read"=1},"02:ota-step-battery-level"={"Present"=No,"Read"=1},"02:restore-retry-ids"={"Present"=No,"Read"=1},"02:restore-child-failures"={"Present"=No,"Read"=1},"01:ota-outcome"={"Present"=No,"Read"=1},"02:aapl,panic-info"={"Present"=No,"Read"=4},"02:IODeviceMemory"={"Present"=No,"Read"=4},"02:IONameMatch"={"Present"=No,"Read"=5},"02:EffectiveProductionStatus"={"Present"=No,"Read"=12},"01:ota-reboot-retry-enabled"={"Present"=No,"Read"=1},"02:AppleSecureBootPolicy"={"Present"=No,"Read"=2},"02:restore-retry-codes"={"Present"=No,"Read"=1},"02:IOPlatformQuiesceAction"={"Present"=No,"Read"=2},"02:platform-uuid"={"Present"=Yes,"Write"=1,"Size"=33},"02:ota-step-warnings"={"Present"=No,"Read"=1},"02:ramrod-nvram-shadow-path"={"Present"=No,"Read"=1},"02:zhuge_debug"={"Present"=No,"Read"=9},"02:ane-type"={"Present"=No,"Read"=25},"02:restore-perform-shutdown"={"Present"=No,"Read"=1},"02:IORematchPersonality"={"Present"=No,"Read"=2},"01:IOPlatformHaltRestartAction"={"Present"=No,"Read"=1},"02:restore-reboot-retry-enabled"={"Present"=No,"Read"=1},"01:IOPlatformWakeAction"={"Present"=No,"Read"=1},"02:IOPlatformPanicAction"={"Present"=No,"Read"=2},"02:ramrod-nvram-sequence"={"Present"=No,"Read"=1},"02:ota-step-external-power"={"Present"=No,"Read"=1},"02:IOPlatformRootUnmountAction"={"Present"=No,"Read"=2},"01:IOPlatformQuiesceAction"={"Present"=No,"Read"=1},"01:ota-brain-version"={"Present"=No,"Read"=1},"02:ota-step-results"={"Present"=No,"Read"=1},"02:restore-step-warnings"={"Present"=No,"Read"=1},"02:display-carveout-restricted"={"Present"=No,"Read"=1},"01:boot-args"={"Read"=7,"Write"=2,"Present"=Yes,"Size"=216},"02:ota-submission-url"={"Present"=No,"Read"=1},"02:nerd-erase-allowed"={"Present"=No,"Read"=1},"02:ota-retry-results"={"Present"=No,"Read"=1},"01:IOPlatformActiveAction"={"Present"=No,"Read"=1},"01:panicmedic"={"Present"=No,"Read"=1},"02:SleepWakeFailureString"={"Present"=No,"Read"=1},"02:ApChipID"={"Present"=No,"Read"=16},"02:restore-anomalies"={"Present"=No,"Read"=1},"02:fmm-computer-name"={"Present"=Yes,"Write"=1,"Size"=22},"01:IOPlatformSleepAction"={"Present"=No,"Read"=1},"01:ota-result"={"Present"=No,"Read"=1},"01:board-id"={"Present"=No,"Read"=30},"02:MetalPluginName"={"Present"=No,"Read"=14},"01:ota-initial-failure-reason"={"Present"=No,"Read"=1},"02:ota-step-monitor"={"Present"=No,"Read"=1},"02:IOUserClasses"={"Present"=No,"Read"=36},"01:ota-initial-forced-reset-uptime"={"Present"=No,"Read"=1},"02:ota-step-uptime"={"Present"=No,"Read"=1},"02:ota-retry-error"={"Present"=No,"Read"=1},"01:boot-command"={"Present"=No,"Read"=1},"02:fmm-mobileme-token-FMM"={"Present"=No,"Read"=1},"02:restore-reboot-retry-zone"={"Present"=No,"Read"=1},"01:IORematchPersonality"={"Present"=No,"Read"=1},"02:ota-retry-names"={"Present"=No,"Read"=1},"01:ota-child-failures"={"Present"=No,"Read"=1},"02:disable_screensavers"={"Present"=No,"Read"=2},"02:ota-os-version"={"Present"=No,"Read"=1},"01:IOPlatformPanicAction"={"Present"=No,"Read"=1},"02:ramrod-nvram-session"={"Present"=No,"Read"=1},"02:ota-original-base-os-version"={"Present"=No,"Read"=1},"02:fmm-mobileme-token-FMM-WipePending"={"Present"=No,"Read"=1},"02:ApSecurityMode"={"Present"=No,"Read"=20},"02:restore-step-codes"={"Present"=No,"Read"=1},"02:IASCurrentInstallPhase"={"Present"=No,"Delete"=1},"02:restore-step-names"={"Present"=No,"Read"=1},"02:pre-recovery-ota-failure-uuid"={"Present"=No,"Read"=1},"02:ota-step-user-progress"={"Present"=No,"Read"=1},"02:ota-retry-warnings"={"Present"=No,"Read"=1},"01:ota-forced-reset-uptime"={"Present"=No,"Read"=1},"02:fmm-mobileme-token-FMM-BridgeHasAccount"={"Present"=No,"Read"=1},"01:ota-uuid"={"Present"=No,"Read"=2},"02:IOPlatformActiveAction"={"Present"=No,"Read"=2},"02:ota-retry-codes"={"Present"=No,"Read"=1},"02:ApBoardID"={"Present"=No,"Read"=8},"02:restore-step-domains"={"Present"=No,"Read"=1},"02:OTA-migrator-metrics"={"Present"=No,"Read"=1},"02:restore-retry-results"={"Present"=No,"Read"=1},"02:preferred-networks"={"Present"=No,"Read"=1},"01:IOPlatformRootUnmountAction"={"Present"=No,"Read"=1},"02:enable-remap-mode"={"Present"=No,"Read"=9},"02:recoveryos-initiated-update"={"Present"=No,"Read"=1},"02:restore-step-results"={"Present"=No,"Read"=1},"01:ota-reboot-retry-zone"={"Present"=No,"Read"=1},"02:restore-retry-domains"={"Present"=No,"Read"=1},"02:OTA-converter-metrics"={"Present"=No,"Read"=1},"02:nerd-erase-in-progress"={"Present"=No,"Read"=1},"01:ldm"={"Present"=No,"Read"=1},"02:CertificateEpoch"={"Present"=No,"Read"=8},"01:target-uuid"={"Present"=No,"Read"=1},"01:ota-install-tonight"={"Present"=No,"Read"=1},"02:restore-retry-error"={"Present"=No,"Read"=1},"01:IOUserClasses"={"Present"=No,"Read"=18},"02:ota-retry-monitor"={"Present"=No,"Read"=1},"02:auto-boot-x86-once"={"Present"=No,"Read"=1},"02:restore-retry-names"={"Present"=No,"Read"=1},"01:upgrade-fallback-boot-command"={"Present"=No,"Read"=1},"01:ota-snapshot-update"={"Present"=No,"Read"=1},"02:non-coherent"={"Present"=No,"Read"=1},"02:OTA-sealvolume-metrics"={"Present"=No,"Read"=1},"01:MetalPluginName"={"Present"=No,"Read"=7},"02:board-id"={"Present"=No,"Read"=60},"01:recovery-boot-mode"={"Present"=No,"Read"=2},"01:ota-retry-result"={"Present"=No,"Read"=1},"01:ota-anomalies"={"Present"=No,"Read"=1},"01:ota-context"={"Present"=No,"Read"=1},"02:ota-initial-breadcrumbs"={"Present"=No,"Read"=1},"02:stress-rack"={"Present"=No,"Read"=1},"02:aud-early-boot-critical"={"Present"=No,"Read"=2},"02:ota-retry-battery-level"={"Present"=No,"Read"=1},"02:ota-retry-breadcrumbs"={"Present"=No,"Read"=1},"02:IOPlatformHaltRestartAction"={"Present"=No,"Read"=2},"02:current-network"={"Present"=No,"Read"=1},"02:OTA-pre-conversion"={"Present"=No,"Read"=1},"02:restore-step-ids"={"Present"=No,"Read"=1},"02:restore-retry-monitor"={"Present"=No,"Read"=1},"01:IODeviceMemory"={"Present"=No,"Read"=2},"02:EffectiveSecurityMode"={"Present"=No,"Read"=8},"01:ota-failure-reason"={"Present"=No,"Read"=1},"01:ota-breadcrumbs"={"Present"=No,"Read"=1},"02:ota-retry-ids"={"Present"=No,"Read"=1},"02:ota-step-domains"={"Present"=No,"Read"=1},"02:ota-conv-panic-indicator"={"Present"=No,"Read"=1},"02:ota-step-codes"={"Present"=No,"Read"=1},"02:ota-step-ids"={"Present"=No,"Read"=1},"02:SleepWakeFailurePanic"={"Present"=No,"Read"=1},"02:DebugPlatformFeatureOverrideKey"={"Present"=No,"Read"=2},"02:ota-retry-external-power"={"Present"=No,"Read"=1},"01:ota-initial-result"={"Present"=No,"Read"=1},"02:ota-retry-user-progress"={"Present"=No,"Read"=1},"01:ota-retry-failure-reason"={"Present"=No,"Read"=1},"02:restore-step-monitor"={"Present"=No,"Read"=1},"02:restore-outcome"={"Present"=No,"Read"=1},"02:ApLongOSVersion"={"Present"=No,"Read"=8},"02:ApProductionStatus"={"Present"=No,"Read"=24},"02:InternalUseOnlyUnit"={"Present"=No,"Read"=16},"02:ota-original-os-version"={"Present"=No,"Read"=1},"01:ota-retry-enabled"={"Present"=No,"Read"=1},"02:display-carveout-inhibitcache"={"Present"=No,"Read"=1},"02:ma-analytics-force-submit"={"Present"=No,"Read"=1},"02:OTA-post-conversion"={"Present"=No,"Read"=1},"02:IASInstallPhaseList"={"Read"=2,"Delete"=1,"Write"=2,"Present"=Yes,"Size"=718},"02:ota-perform-shutdown"={"Present"=No,"Read"=1},"02:IOPlatformWakeAction"={"Present"=No,"Read"=2},"02:restore-step-error"={"Present"=No,"Read"=1},"02:OTA-fsck-metrics"={"Present"=No,"Read"=1},"02:ApECID"={"Present"=No,"Read"=8},"02:ota-step-names"={"Present"=No,"Read"=1},"02:mca-info0"={"Present"=No,"Read"=3},"02:csr-data"={"Present"=No,"Read"=2},"01:IONameMatch"={"Present"=No,"Read"=3},"02:SystemVolumeUUID"={"Present"=No,"Read"=1},"02:ota-step-error"={"Present"=No,"Read"=1},"02:boot-fail-count"={"Present"=No,"Read"=1},"02:ApSecurityDomain"={"Present"=No,"Read"=8},"02:ota-retry-domains"={"Present"=No,"Read"=1},"02:BaseSystemAccessibilityFeatures"={"Present"=No,"Read"=1},"01:ota-controllerVersion"={"Present"=No,"Read"=1}}

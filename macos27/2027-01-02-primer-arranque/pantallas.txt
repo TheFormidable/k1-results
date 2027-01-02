@@ -1,0 +1,24 @@
+$ sh -c system_profiler SPDisplaysDataType -detailLevel full 2>&1 | grep -v -i serial; ioreg -l -w0 -r -c IODisplayConnect | grep -E "IODisplayEDID|DisplayProductName|IODisplayPrefsKey" | head -40
+Graphics/Displays:
+
+    Display:
+
+      Type: GPU
+      Bus: PCIe
+      PCIe Lane Width: x8
+      VRAM (Total): 8 MB
+      Vendor: NVIDIA (0x10de)
+      Device ID: 0x2d83
+      Revision ID: 0x00a1
+      Kernel Extension Info: No Kext Loaded
+      Displays:
+        Display:
+          Resolution: 1920 x 1080 (1080p FHD - Full High Definition)
+          UI Looks lUSUARIO: 1920 x 1080
+          Framebuffer Depth: 24-Bit Color (ARGB8888)
+          Main Display: Yes
+          Mirror: Off
+          Online: Yes
+
+        "IODisplayPrefsKeyOld" = "IOService:/AnathemaPlatform/PCI0@0/AnathemaPCIRoot/pci-bridge@1,1/IOPP/display@0/.Display_boot/display0/AppleDisplay-756e6b6e-717"
+        "IODisplayPrefsKey" = "IOService:/AnathemaPlatform/PCI0@0/AnathemaPCIRoot/pci-bridge@1,1/IOPP/display@0-756e6b6e-717-0"

@@ -1,0 +1,81 @@
+$ sh -c kmutil showloaded --list-only 2>&1 || kextstat
+No variant specified, falling back to release
+    1   56 0                  0          0          com.apple.kpi.bsd (27.3.0) <uuid> <>
+    2   13 0                  0          0          com.apple.kpi.dsep (27.3.0) <uuid> <>
+    3   65 0                  0          0          com.apple.kpi.iokit (27.3.0) <uuid> <>
+    4    0 0                  0          0          com.apple.kpi.kasan (27.3.0) <uuid> <>
+    5    0 0                  0          0          com.apple.kpi.kcov (27.3.0) <uuid> <>
+    6   70 0                  0          0          com.apple.kpi.libkern (27.3.0) <uuid> <>
+    7   60 0                  0          0          com.apple.kpi.mach (27.3.0) <uuid> <>
+    8   53 0                  0          0          com.apple.kpi.private (27.3.0) <uuid> <>
+    9   40 0                  0          0          com.apple.kpi.unsupported (27.3.0) <uuid> <>
+   10   12 0xffffff8002098000 0xa0000    0x9fb48    com.apple.kec.corecrypto (27.0) <uuid> <9 8 7 6 3 1>
+   11    0 0xffffff8002138000 0x4000     0x3cd8     com.apple.kec.AppleEncryptedArchive (1) <uuid> <10 8 7 6>
+   12    0 0xffffff800213c000 0x4000     0x3cd8     com.apple.kec.XrtHostedXnu (1) <uuid> <8 6>
+   13    0 0xffffff8002140000 0x10000    0xfd78     com.apple.kec.Libm (1) <uuid> <6>
+   14    0 0xffffff8002150000 0x8000     0x7cd8     com.apple.kec.Compression (1.0) <uuid> <10 8 7 6>
+   15    0 0xffffff8002158000 0xc000     0xbba0     com.apple.kec.pthread (1) <uuid> <9 8 7 6 3 1>
+   16    4 0xffffff8002008000 0x8000     0x7a18     com.apple.iokit.IOACPIFamily (1.4) <uuid> <9 8 6 3>
+   17   14 0xffffff8002030000 0x68000    0x679c8    com.apple.iokit.IOPCIFamily (2.9) <uuid> <9 8 7 6 3>
+   18    0 0xffffff8002968000 0x58000    0x57b58    net.summyt.anathema.acpi (1.0.0) <uuid> <17 16 9 8 7 6 3 1>
+   19    4 0xffffff80027b8000 0x44000    0x43a10    com.apple.iokit.IOGraphicsFamily (600) <uuid> <17 9 7 6 3 1>
+   20    1 0xffffff8002934000 0xc000     0xbb00     com.apple.AppleGraphicsDeviceControl (8.1.12) <uuid> <19 17 9 8 7 6 3 1>
+   21    0 0xffffff8002940000 0xc000     0xbb00     com.apple.AppleGPUWrangler (8.1.12) <uuid> <20 19 17 9 8 7 6 3 1>
+   22    8 0xffffff8002278000 0x10000    0xfb00     com.apple.iokit.CoreAnalyticsFamily (1) <uuid> <9 8 7 6 3 1>
+   23    6 0xffffff8002164000 0x1c000    0x1bc88    com.apple.kext.CoreTrust (1) <uuid> <10 8 6>
+   24    5 0xffffff8002180000 0x3c000    0x3ba10    com.apple.security.AppleImage4 (7.0.0) <uuid> <23 10 9 8 7 6 3 2 1>
+   25    5 0xffffff8002294000 0x20000    0x1fb00    com.apple.security.Image4 (1.0.0) <uuid> <24 23 10 9 8 7 6 3 2 1>
+   26    1 0xffffff8002000000 0x8000     0x7b50     com.apple.driver.watchdog (1) <uuid> <9 8 7 6 3 1>
+   27    1 0xffffff8002010000 0x20000    0x1fa60    com.apple.driver.AppleSMC (3.1.9) <uuid> <26 16 9 8 7 6 3 1>
+   28    5 0xffffff8002288000 0x8000     0x7a60     com.apple.driver.usb.AppleUSBCommon (1.0) <uuid> <8 7 6 3 1>
+   29    1 0xffffff8002290000 0x4000     0x3b00     com.apple.driver.AppleUSBHostMergeProperties (1.2) <uuid> <8 6 3 1>
+   30    8 0xffffff80022b4000 0x8c000    0x8ba10    com.apple.iokit.IOUSBHostFamily (1.2) <uuid> <29 28 27 25 24 23 22 10 9 8 7 6 3 2 1>
+   31    3 0xffffff800224c000 0x2c000    0x2ba18    com.apple.iokit.IOSCSIArchitectureModelFamily (565.60.2) <uuid> <8 7 6 3 1>
+   32   10 0xffffff80021fc000 0x30000    0x2f9c8    com.apple.iokit.IOStorageFamily (2.1) <uuid> <9 8 7 6 3 1>
+   33    1 0xffffff80023e8000 0x2c000    0x2bab0    com.apple.iokit.IOUSBMassStorageDriver (283) <uuid> <32 31 30 17 8 7 6 3 1>
+   34    2 0xffffff8002414000 0x8000     0x7ab0     com.apple.iokit.IOReportFamily (47) <uuid> <8 7 6 3>
+   35    0 0xffffff8002834000 0x1c000    0x1ba60    com.apple.driver.AppleDiskImages2 (598.60.3) <uuid> <32 9 8 7 6 3 1>
+   36    0 0xffffff8002850000 0x14000    0x13ab0    com.apple.driver.DiskImages (493.0.0) <uuid> <32 9 8 7 6 3 1>
+   37    0 0xffffff80029c0000 0x74000    0x73b58    net.summyt.anathema.amfi (1.0.0) <uuid> <8 7 6 3 2 1>
+   38    3 0xffffff8002bf0000 0x8000     0x7b50     com.apple.driver.IOSlaveProcessor (1) <uuid> <8 7 6 3>
+   39    2 0xffffff8002bf8000 0x18000    0x17ab0    com.apple.driver.AppleSEPManager (1.0.1) <uuid> <38 17 10 9 8 7 6 3 1>
+   40    1 0xffffff8002c10000 0xa8000    0xa7a60    com.apple.driver.AppleCredentialManager (1.0) <uuid> <39 38 22 10 9 8 7 6 3 1>
+   41    1 0xffffff800275c000 0x24000    0x23a68    com.apple.iokit.IOSCSIBlockCommandsDevice (565.60.2) <uuid> <32 31 8 7 6 3 1>
+   42    1 0xffffff8002cb8000 0x10000    0xfb00     com.apple.driver.AppleUSBTDM (564) <uuid> <41 33 32 31 30 25 24 23 22 10 9 8 7 6 3 2 1>
+   43    0 0xffffff8002cc8000 0xc0000    0xbfa10    com.apple.driver.AppleKeyStore (2) <uuid> <42 40 39 38 25 24 23 22 10 9 8 7 6 3 2 1>
+   44    5 0xffffff8002d90000 0x30000    0x2f978    com.apple.iokit.IONetworkingFamily (3.4) <uuid> <9 8 7 6 3 1>
+   45    1 0xffffff8002e84000 0x8000     0x7a60     com.apple.driver.mDNSOffloadUserClient (1.0.1b8) <uuid> <44 8 6 3 1>
+   46    1 0xffffff8002e8c000 0x50000    0x4fa60    com.apple.iokit.IOSkywalkFamily (1.0) <uuid> <45 44 9 8 7 6 3 1>
+   47    0 0xffffff8002edc000 0x50000    0x4fa10    com.apple.iokit.IOTimeSyncFamily (1510.9) <uuid> <46 44 8 7 6 3 1>
+   48    1 0xffffff8002a34000 0x1a4000   0x1a3c08   com.apple.security.sandbox (300.0) <uuid> <9 8 7 6 3 2 1>
+   49    1 0xffffff8002bd8000 0x8000     0x7c40     com.apple.kext.AppleMatch (1.0.0d1) <uuid> <8 6 3 1>
+   50    0 0xffffff8002be0000 0x10000    0xfb00     com.apple.security.quarantine (4) <uuid> <49 48 22 9 8 7 6 3 2 1>
+   51    0 0xffffff8002e80000 0x4000     0x3bf8     net.summyt.anathema.amdgpio (1.0.0) <uuid> <16 9 7 6 3>
+   52    2 0xffffff80026a8000 0xa8000    0xa79c0    com.apple.iokit.IOHIDFamily (2.0.0) <uuid> <34 22 9 8 7 6 3 2 1>
+   53    0 0xffffff8002e70000 0x8000     0x7b58     net.summyt.anathema.ps2 (1.0.1) <uuid> <52 16 9 7 6 3 1>
+   54    1 0xffffff8002454000 0x68000    0x67a60    com.apple.filesystems.hfs.kext (753.60.5) <uuid> <9 8 7 6 3 1>
+   55    1 0xffffff80024bc000 0xc000     0xbb00     com.apple.driver.AppleEffaceableStorage (1.0) <uuid> <9 7 6 3 1>
+   56    2 0xffffff80024c8000 0x1cc000   0x1cba60   com.apple.filesystems.apfs (3288.60.11) <uuid> <55 32 25 22 10 9 8 7 6 3 2 1>
+   57    0 0xffffff80027a0000 0x14000    0x13ab0    com.apple.AppleFSCompression.AppleFSCompressionTypeZlib (1.0.0) <uuid> <8 6 3 2 1>
+   58    0 0xffffff80027b4000 0x4000     0x3b50     com.apple.AppleFSCompression.AppleFSCompressionTypeDataless (1.0.0d1) <uuid> <9 8 6 3 2 1>
+   59    0 0xffffff8002808000 0x2c000    0x2ba10    com.apple.filesystems.lifs (1) <uuid> <9 8 7 6 3 1>
+   60    0 0xffffff8002870000 0x3c000    0x3ba10    com.apple.iokit.IOSurface (403.1.3) <uuid> <9 8 7 6 3 1>
+   61    0 0xffffff80026a4000 0x4000     0x3b00     com.apple.driver.AppleFileSystemDriver (3.0.1) <uuid> <32 6 3>
+   62    0 0xffffff8002e54000 0x1c000    0x1bb58    net.summyt.anathema.fb (1.0.0) <uuid> <19 17 9 7 6 3 1>
+   63    0 0xffffff80027fc000 0xc000     0xba60     com.apple.iokit.IONDRVSupport (600) <uuid> <19 17 9 7 6 3>
+   64    0 0xffffff8002d8c000 0x4000     0x3bf8     net.summyt.anathema.usbmap (1.0.0) <uuid> <17 7 6 3>
+   65    1 0xffffff8002e18000 0x28000    0x27a10    com.apple.iokit.IOAudioFamily (800.1) <uuid> <7 6 3 1>
+   66    0 0xffffff8002e40000 0x14000    0x13ba8    net.summyt.anathema.hda (1.0.0) <uuid> <65 17 7 6 3>
+   67    1 0xffffff8002340000 0x48000    0x47a60    com.apple.driver.usb.AppleUSBXHCI (1.2) <uuid> <30 28 9 8 7 6 3 1>
+   68    0 0xffffff8002388000 0x44000    0x43b00    com.apple.driver.usb.AppleUSBXHCIPCI (1.2) <uuid> <67 30 28 17 9 8 7 6 3 1>
+   69    2 0xffffff80021bc000 0x18000    0x17a60    com.apple.iokit.IOAHCIFamily (310) <uuid> <7 6 3 1>
+   70    0 0xffffff80021d4000 0x28000    0x27ab0    com.apple.driver.AppleAHCIPort (392) <uuid> <69 17 7 6 3 1>
+   71    0 0xffffff800241c000 0x38000    0x37ab0    com.apple.iokit.IONVMeFamily (2.1.0) <uuid> <34 32 25 24 23 22 17 10 9 8 7 6 3 2 1>
+   72    0 0xffffff8002de4000 0xc000     0xbba8     net.summyt.anathema.re (1.0.1) <uuid> <44 17 7 6 3 1>
+   73    0 0xffffff8002d88000 0x4000     0x3ba8     net.summyt.anathema.driveguard (1.0.0) <uuid> <32 7 6 3 1>
+   74    1 0xffffff8002794000 0x8000     0x7b00     com.apple.driver.usb.AppleUSBHostCompositeDevice (1.2) <uuid> <30 28 8 7 6 3 1>
+   75    1 0xffffff8002fcc000 0x8000     0x7b00     com.apple.driver.usb.networking (5.0.0) <uuid> <44 30 8 7 6 3 1>
+   76    0 0xffffff8002fd4000 0x8000     0x7b50     com.apple.driver.usb.cdc (5.0.0) <uuid> <75 74 30 7 6 3 1>
+   77    0 0xffffff8002864000 0xc000     0xbb00     com.apple.driver.usb.IOUSBHostHIDDevice (1.2) <uuid> <52 30 28 7 6 3 1>
+   78    0 0xffffff800222c000 0x20000    0x1fa60    com.apple.iokit.IOAHCIBlockStorage (371) <uuid> <69 32 8 7 6 3 1>
+   79    0 0xffffff8002750000 0xc000     0xbb00     com.apple.filesystems.tmpfs (1) <uuid> <9 8 7 6 3 1>

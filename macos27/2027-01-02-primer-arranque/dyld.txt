@@ -1,0 +1,30 @@
+$ sh -c for d in /System/Volumes/Preboot/Cryptexes/OS/System/Library/dyld /System/Cryptexes/OS/System/Library/dyld /System/Library/dyld /System/Volumes/Preboot/Cryptexes/Rosetta/System/Library/dyld /usr/libexec/rosetta; do echo "== $d"; ls -la "$d" 2>&1 | head -40; done; file /System/Library/Frameworks/Metal.framework/Versions/A/Metal /System/Library/CoreServices/WindowServer.app/Contents/MACOS/WindowServer /System/Library/PrivateFrameworks/SkyLight.framework/Versions/A/Resources/WindowServer 2>&1
+== /System/Volumes/Preboot/Cryptexes/OS/System/Library/dyld
+ls: /System/Volumes/Preboot/Cryptexes/OS/System/Library/dyld: No such file or directory
+== /System/Cryptexes/OS/System/Library/dyld
+ls: /System/Cryptexes/OS/System/Library/dyld: No such file or directory
+== /System/Library/dyld
+total 13238688
+drwxr-xr-x    9 root  wheel         288  6 dic 17:00 .
+drwxr-xr-x  166 root  wheel        5312  6 dic 17:00 ..
+-rwxr-xr-x    1 root  wheel   920829952  6 dic 17:00 dyld_shared_cache_x86_64
+-rwxr-xr-x    1 root  wheel  1021345792  6 dic 17:00 dyld_shared_cache_x86_64.01
+-rwxr-xr-x    1 root  wheel   993656832  6 dic 17:00 dyld_shared_cache_x86_64.02
+-rwxr-xr-x    1 root  wheel   947404800  6 dic 17:00 dyld_shared_cache_x86_64.03
+-rwxr-xr-x    1 root  wheel   899497984  6 dic 17:00 dyld_shared_cache_x86_64.04
+-rwxr-xr-x    1 root  wheel  1043546112  6 dic 17:00 dyld_shared_cache_x86_64.05
+-rwxr-xr-x    1 root  wheel  1148469248  6 dic 17:00 dyld_shared_cache_x86_64.06
+== /System/Volumes/Preboot/Cryptexes/Rosetta/System/Library/dyld
+ls: /System/Volumes/Preboot/Cryptexes/Rosetta/System/Library/dyld: No such file or directory
+== /usr/libexec/rosetta
+total 6088
+drwxr-xr-x    7 root  wheel      224  6 dic 17:00 .
+drwxr-xr-x  438 root  wheel    14016  6 dic 17:00 ..
+-rwxr-xr-x    1 root  wheel  6354112  6 dic 17:00 debugserver
+-rwxr-xr-x    1 root  wheel    89744  6 dic 17:00 oahd
+-rwxr-xr-x    1 root  wheel   787520  6 dic 17:00 oahd-helper
+-rwxr-xr-x    1 root  wheel    40976  6 dic 17:00 oahd-root-helper
+-rwxr-xr-x    1 root  wheel    33056  6 dic 17:00 translate_tool
+/System/Library/Frameworks/Metal.framework/Versions/A/Metal:                            cannot open `/System/Library/Frameworks/Metal.framework/Versions/A/Metal' (No such file or directory)
+/System/Library/CoreServices/WindowServer.app/Contents/MACOS/WindowServer:              cannot open `/System/Library/CoreServices/WindowServer.app/Contents/MACOS/WindowServer' (No such file or directory)
+/System/Library/PrivateFrameworks/SkyLight.framework/Versions/A/Resources/WindowServer: MACh-O 64-bit executable x86_64

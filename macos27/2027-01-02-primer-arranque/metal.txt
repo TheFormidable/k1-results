@@ -1,0 +1,71 @@
+$ sh -c system_profiler SPDisplaysDataType SPHardwareDataType SPPCIDataType 2>&1 | grep -v -i -E "serial|uuid|provisioning"; system_profiler -json SPDisplaysDataType 2>&1
+Graphics/Displays:
+
+    Display:
+
+      Type: GPU
+      Bus: PCIe
+      PCIe Lane Width: x8
+      VRAM (Total): 8 MB
+      Vendor: NVIDIA (0x10de)
+      Device ID: 0x2d83
+      Revision ID: 0x00a1
+      Kernel Extension Info: No Kext Loaded
+      Displays:
+        Display:
+          Resolution: 1920 x 1080 (1080p FHD - Full High Definition)
+          UI Looks lUSUARIO: 1920 x 1080
+          Framebuffer Depth: 24-Bit Color (ARGB8888)
+          Main Display: Yes
+          Mirror: Off
+          Online: Yes
+
+Hardware:
+
+    Hardware Overview:
+
+      Model Name: MAC
+      Model Identifier: Anathema1,1
+      Processor Name: AMD Ryzen 5 5500
+      Processor Speed: 3,59 GHz
+      Number of Processors: 1
+      Total Number of Cores: 6
+      L2 Cache (per Core): 512 KB
+      L3 Cache: 16 MB
+      Hyper-Threading Technology: Enabled
+      Memory: 31,89 GB
+
+{
+  "SPDisplaysDataType" : [
+    {
+      "_name" : "spdisplays_display",
+      "spdisplays_device-id" : "0x2d83",
+      "spdisplays_ndrvs" : [
+        {
+          "_name" : "Unknown Display",
+          "_spdisplays_display-product-id" : "717",
+          "_spdisplays_display-serial-number2" : "0",
+          "_spdisplays_display-vendor-id" : "756e6b6e",
+          "_spdisplays_displayID" : "5b81c5c0",
+          "_spdisplays_displayPath" : "IOService:/AnathemaPlatform/PCI0@0/AnathemaPCIRoot/pci-bridge@1,1/IOPP/display@0/.Display_boot",
+          "_spdisplays_displayRegID" : "580f",
+          "_spdisplays_pixels" : "1920 x 1080",
+          "_spdisplays_resolution" : "1920 x 1080",
+          "spdisplays_depth" : "CGSThirtytwoBitColor",
+          "spdisplays_main" : "spdisplays_yes",
+          "spdisplays_mirror" : "spdisplays_off",
+          "spdisplays_online" : "spdisplays_yes",
+          "spdisplays_pixelresolution" : "spdisplays_1080p",
+          "spdisplays_resolution" : "1920 x 1080"
+        }
+      ],
+      "spdisplays_pcie_width" : "x8",
+      "spdisplays_revision-id" : "0x00a1",
+      "spdisplays_vendor" : "sppci_vendor_Nvidia",
+      "spdisplays_vram" : "8 MB",
+      "sppci_bus" : "spdisplays_pcie_device",
+      "sppci_device_type" : "spdisplays_gpu",
+      "sppci_kextinfo" : "sppci_kextnotloaded"
+    }
+  ]
+}

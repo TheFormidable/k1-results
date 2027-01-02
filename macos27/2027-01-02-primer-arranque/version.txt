@@ -1,0 +1,12 @@
+$ sh -c sw_vers; uname -a; sysctl kern.version kern.osversion kern.bootargs hw.model machdep.cpu.brand_string hw.memsize 2>&1; csrutil status; nvram -p 2>&1 | grep -v -i -E "serial|uuid|mlb|rom|wifi|bluetooth|bt" | head -60
+ProductName:		macOS
+ProductVersion:		27.3
+BuildVersion:		26C62
+Darwin MAC.local 27.3.0 Darwin Kernel Version 27.3.0: Sat Nov 14 16:55:04 PST 2026; root:xnu-13432.61.2~6/RELEASE_X86_64 x86_64
+kern.version: Darwin Kernel Version 27.3.0: Sat Nov 14 16:55:04 PST 2026; root:xnu-13432.61.2~6/RELEASE_X86_64
+kern.osversion: 26C62
+kern.bootargs: -v keepsyms=1 debug=0x14e npci=0x3000 dart=0 kt_fixed_zones=200 kt_var_heaps=6 rd=uuid boot-uuid=<uuid> ipc_control_port_options=0 anxlog=1 dk=0x8001 anfb=5 anxloader=anathema
+hw.model: Anathema1,1
+machdep.cpu.brand_string: AMD Ryzen 5 5500                               
+hw.memsize: 34239430656
+System Integrity Protection status: enabled.

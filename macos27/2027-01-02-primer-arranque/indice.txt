@@ -1,0 +1,26 @@
+total 14864
+drwxr-xr-x   25 USUARIO  staff      800  2 ene 02:27 .
+drwx------  124 USUARIO  staff     3968  2 ene 02:27 ..
+-rw-r--r--    1 USUARIO  staff    17810  2 ene 02:27 accel.txt
+-rw-r--r--    1 USUARIO  staff    33584  2 ene 02:27 anathema-ioreg.txt
+-rw-r--r--    1 USUARIO  staff     2805  2 ene 02:27 anathema.txt
+-rw-r--r--    1 USUARIO  staff     3218  2 ene 02:27 bootlog.txt
+-rw-r--r--    1 USUARIO  staff     2604  2 ene 02:27 dyld.txt
+-rw-r--r--    1 USUARIO  staff     1929  2 ene 02:27 fallos.txt
+-rw-r--r--    1 USUARIO  staff        0  2 ene 02:27 indice.txt
+-rw-r--r--    1 USUARIO  staff  2399006  2 ene 02:27 ioreg-completo.txt
+-rw-r--r--    1 USUARIO  staff    51550  2 ene 02:27 kexts-sistema.txt
+-rw-r--r--    1 USUARIO  staff     8980  2 ene 02:27 kexts.txt
+-rw-r--r--    1 USUARIO  staff    12847  2 ene 02:27 metal-bundles.txt
+-rw-r--r--    1 USUARIO  staff   890563  2 ene 02:27 metal-log.txt
+-rw-r--r--    1 USUARIO  staff     2362  2 ene 02:27 metal.txt
+-rw-r--r--    1 USUARIO  staff     1505  2 ene 02:27 metallibs.txt
+-rw-r--r--    1 USUARIO  staff   524037  2 ene 02:27 nucleo-dmesg.txt
+-rw-r--r--    1 USUARIO  staff     4270  2 ene 02:27 nucleo-gpu.txt
+-rw-r--r--    1 USUARIO  staff  1417556  2 ene 02:27 nucleo.txt
+-rw-r--r--    1 USUARIO  staff     6100  2 ene 02:27 nvidia-ioreg.txt
+-rw-r--r--    1 USUARIO  staff     1000  2 ene 02:27 pantallas.txt
+-rw-r--r--    1 USUARIO  staff    55053  2 ene 02:27 pci.txt
+-rw-r--r--    1 USUARIO  staff    63709  2 ene 02:27 procesos.txt
+-rw-r--r--    1 USUARIO  staff      904  2 ene 02:27 version.txt
+-rw-r--r--    1 USUARIO  staff  2060258  2 ene 02:27 windowserver.txt

@@ -1,0 +1,22 @@
+$ sh -c ls -lat /Library/Logs/DiagnosticReports ~/Library/Logs/DiagnosticReports 2>&1 | head -60; for f in $(ls -t /Library/Logs/DiagnosticReports/*.panic /Library/Logs/DiagnosticReports/WindowServer* /Library/Logs/DiagnosticReports/*GPU* ~/Library/Logs/DiagnosticReports/*.ips 2>/dev/null | head -12); do echo "===== $f"; head -c 60000 "$f"; echo; done
+/Library/Logs/DiagnosticReports:
+total 320
+drwxrwx---  14 root  _analyticsusers    448  2 ene 02:18 .
+-rw-rw----@  1 root  _analyticsusers  24270  2 ene 02:18 WeatherIntents-2027-01-02-021843.000.ips
+-rw-rw----@  1 root  _analyticsusers  27116  2 ene 02:18 WeatherIntents-2027-01-02-021843.ips
+-rw-rw----@  1 root  _analyticsusers  10778  2 ene 02:00 com.apple.AppleUserHIDDrivers-2027-01-02-020050.000.ips
+-rw-rw----@  1 root  _analyticsusers  10778  2 ene 02:00 com.apple.AppleUserHIDDrivers-2027-01-02-020050.ips
+-rw-rw----@  1 root  _analyticsusers  10778  2 ene 02:00 com.apple.AppleUserHIDDrivers-2027-01-02-020033.ips
+-rw-rw----@  1 root  _analyticsusers  10782  2 ene 01:53 com.apple.AppleUserHIDDrivers-2027-01-02-015337.ips
+-rw-rw----@  1 root  _analyticsusers  10782  2 ene 01:53 com.apple.AppleUserHIDDrivers-2027-01-02-015334.ips
+-rw-rw----@  1 root  _analyticsusers  10782  2 ene 01:53 com.apple.AppleUserHIDDrivers-2027-01-02-015319.0002.ips
+-rw-rw----@  1 root  _analyticsusers  10782  2 ene 01:53 com.apple.AppleUserHIDDrivers-2027-01-02-015319.000.ips
+-rw-rw----@  1 root  _analyticsusers  10782  2 ene 01:53 com.apple.AppleUserHIDDrivers-2027-01-02-015319.ips
+-rw-rw----@  1 root  _analyticsusers  10781  2 ene 01:53 com.apple.AppleUserHIDDrivers-2027-01-02-015302.ips
+drwxrwx---   2 root  _analyticsusers     64  2 ene 01:53 DiagnosticLogs
+drwxr-xr-x   9 root  wheel              288  2 ene 01:42 ..
+
+/Users/USUARIO/Library/Logs/DiagnosticReports:
+total 0
+drwxr-xr-x  8 USUARIO  staff  256  2 ene 02:14 ..
+drwxrwx---  2 USUARIO  staff   64  2 ene 01:48 .

@@ -1,0 +1,34 @@
+$ sh -c log show --last boot --predicate "process == \"kernel\"" --style compact 2>&1 | grep -i -E "nv|gpu|accel|framebuffer|IOFB|display|metal|pci|bar|anathema|agdc|presentment|iosurface|panic|assert" | tail -n 30000
+2027-01-02 01:57:04.341 Df kernel[0:65] Security policy loaded: AnathemaSandbox (containers; profiles evaluated, report-only by default) (Sandbox)
+2027-01-02 01:57:04.358 Df kernel[0:7a] PMRD: IODisplayWrangler tag flags 100
+2027-01-02 01:57:04.362 Df kernel[0:7a] PMRD: Added IODisplayWrangler to idle sleep preventers list (Total 1)
+2027-01-02 01:57:04.362 Df kernel[0:7a] PMRD: Idle Sleep Preventers: IODisplayWrangler
+2027-01-02 01:57:04.366 Df kernel[0:b2] Security policy loaded: Anathema dyld policy and trust cache (AMFI stand-in) (AMFI)
+2027-01-02 01:57:04.786 Df kernel[0:71] [System Event] [786482637] [INFO] [Subsystem: nvram] [Event: write] boot-args as string to
+2027-01-02 01:57:04.786 Df kernel[0:71] [System Event] [786570923] [INFO] [Subsystem: nvram] [Event: write] platform-uuid as data with size 16
+2027-01-02 01:57:04.786 Df kernel[0:71] [System Event] [786580961] [INFO] [Subsystem: nvram] [Event: write] boot-args as string to -v keepsyms=1 debug=0x14e npci=0x3000 dart=0 kt_fixed_zones=200 kt_var_h
+2027-01-02 01:57:04.787 Df kernel[0:78] lockdown_mode: lockdown mode in nvram is off
+2027-01-02 01:57:04.979 Df kernel[0:7a] PMRD: PMTrace found PCI host bridge PCI0->AnathemaPCIRoot
+2027-01-02 01:57:10.525 Df kernel[0:392] Got boot device = IOService:/AnathemaPlatform/PCI0@0/AnathemaPCIRoot/pci-bridge@2,1/IOPP/pci1022,43eb@0,1/AppleAHCI/PRT4@4/IOAHCIDevice@0/AppleAHCIDiskDriver/IOAHCIBlockStorageDevice/IOBlockStorageDriver/WDC WD10JPVX-22JC3T0 Media/IOGUIDPartitionScheme/Anathema macOS@2/AppleAPFSContainerScheme/AppleAPFSMedia/AppleAPFSContainer/M27@1
+2027-01-02 01:58:13.960 Df kernel[0:6da] PMRD: aggressiveness changed: system 0->0, display 0
+2027-01-02 01:58:23.470 Df kernel[0:6da] PMRD: assertionsUser 0x0->0x10
+2027-01-02 01:59:56.265 Df kernel[0:7fb] PMRD: assertionsUser 0x10->0x50
+2027-01-02 01:59:56.896 Df kernel[0:7a] PMRD: .Display_boot tag flags 200
+2027-01-02 01:59:56.896 Df kernel[0:7a] PMRD: Added .Display_boot to system sleep preventers list (Total 1)
+2027-01-02 01:59:56.896 Df kernel[0:7a] PMRD: System Sleep Preventers: .Display_boot
+2027-01-02 02:00:25.500 E  kernel[0:390] [com.apple.xnu:memorystatus] memorystatus: systemstats [394] is neither clean (0x0) nor assertion-less (0x80) and cannot therefore be idle - overriding to pri 30
+2027-01-02 02:00:35.608 Df kernel[0:3f5] [System Event] [212024143521] [INFO] [Subsystem: nvram] [Event: write] IASInstallPhaseList as data with size 0
+2027-01-02 02:00:35.608 Df kernel[0:3f5] [System Event] [212024211228] [INFO] [Subsystem: nvram] [Event: delete] IASInstallPhaseList
+2027-01-02 02:00:35.608 Df kernel[0:3f5] [System Event] [212024301788] [INFO] [Subsystem: nvram] [Event: write] IASCurrentInstallPhase as data with size 0
+2027-01-02 02:00:35.608 Df kernel[0:3f5] [System Event] [212024386837] [INFO] [Subsystem: nvram] [Event: delete] IASCurrentInstallPhase
+2027-01-02 02:00:35.608 Df kernel[0:3f5] [System Event] [212024925948] [INFO] [Subsystem: nvram] [Event: write] IASInstallPhaseList as data with size 439
+2027-01-02 02:00:35.609 Df kernel[0:3f5] [System Event] [212025532544] [INFO] [Subsystem: nvram] [Event: write] IASInstallPhaseList as data with size 697
+2027-01-02 02:02:30.451 Df kernel[0:f72] PMRD: assertionsUser 0x50->0x51
+2027-01-02 02:03:04.463 Df kernel[0:8be] [System Event] [360879816321] [INFO] [Subsystem: nvram] [Event: write] fmm-computer-name as data with size 3
+2027-01-02 02:03:27.904 E  kernel[0:1174] netagent_get_agent_domain_and_type: Type requested for invalid netagent
+2027-01-02 02:03:30.451 Df kernel[0:16dd] PMRD: assertionsUser 0x51->0x50
+2027-01-02 02:03:32.972 Df kernel[0:16dd] PMRD: assertionsUser 0x50->0x51
+2027-01-02 02:04:32.975 Df kernel[0:1b43] PMRD: assertionsUser 0x51->0x50
+2027-01-02 02:07:11.516 E  kernel[0:2b6e] [com.apple.xnu:memorystatus] memorystatus: process com.apple.WebKit.GPU [833] opted in to both Management and ActivityTracking
+2027-01-02 02:09:10.297 Df kernel[0:2faf] PMRD: assertionsUser 0x50->0x51
+2027-01-02 02:09:10.302 Df kernel[0:365e] PMRD: assertionsUser 0x51->0x50

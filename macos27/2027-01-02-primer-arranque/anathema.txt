@@ -1,0 +1,50 @@
+$ sh -c ls -la /Library/Anathema /Library/Anathema/Drivers /Library/Anathema/Vulkan /Library/Logs/Anathema 2>&1; for f in /Library/Anathema/features /Library/Anathema/drivers-version /Library/Anathema/app-version /Library/Anathema/boot-partition /Library/Anathema/drivers-highwater; do echo "== $f"; cat "$f" 2>&1; done; for f in /Library/Logs/Anathema/*; do echo "== $f"; tail -n 400 "$f" 2>&1; done; for v in /Volumes/*; do ls "$v/anathema" >/dev/null 2>&1 && { echo "== $v/anathema"; ls -la "$v/anathema"; cat "$v/anathema/xargs.txt" "$v/anathema/xargs-try.txt" 2>&1; }; done
+ls: /Library/Anathema/Vulkan: No such file or directory
+/Library/Anathema:
+total 36088
+drwxr-xr-x  11 root  wheel       352  2 ene 01:43 .
+drwxr-xr-x  64 root  wheel      2048  2 ene 01:52 ..
+-rwxr-xr-x   1 root  wheel   8444080  6 dic 17:00 anathema-driver
+-rwxr-xr-x   1 root  wheel  10012144  6 dic 17:00 anathema-update-helper
+-rw-------   1 root  wheel         6  2 ene 01:43 app-version
+-rw-------   1 root  wheel         0  2 ene 01:43 boot-partition.lock
+drwxr-xr-x   7 root  wheel       224  2 ene 02:01 Drivers
+-rw-r--r--   1 root  wheel         2  2 ene 01:43 home-repaired-501
+-rw-r--r--   1 root  wheel         2  2 ene 01:43 install-log-cleared
+-rw-r--r--   1 root  wheel       223  6 dic 17:00 install.json
+drwxr-xr-x   3 root  wheel        96  6 dic 17:00 Updates
+
+/Library/Anathema/Drivers:
+total 24
+drwxr-xr-x   7 root  wheel   224  2 ene 02:01 .
+drwxr-xr-x  11 root  wheel   352  2 ene 01:43 ..
+-rw-r--r--   1 root  wheel  1053  2 ene 02:01 builtin.json
+drwxr-xr-x   4 root  wheel   128  6 dic 17:00 parts
+-rw-r--r--   1 root  wheel  2489  2 ene 02:01 state.json
+-rw-------   1 root  wheel   195  2 ene 02:01 store.json
+drwx------   2 root  wheel    64  2 ene 02:01 work
+
+/Library/Logs/Anathema:
+total 24
+drwxr-xr-x  5 root  wheel  160  2 ene 01:43 .
+drwxr-xr-x  9 root  wheel  288  2 ene 01:42 ..
+-rw-r--r--  1 root  wheel   34  2 ene 01:43 driver.err
+-rw-r--r--  1 root  wheel   34  2 ene 01:43 updater.err
+-rw-r--r--  1 root  wheel   59  2 ene 01:43 updater.log
+== /Library/Anathema/features
+cat: /Library/Anathema/features: No such file or directory
+== /Library/Anathema/drivers-version
+cat: /Library/Anathema/drivers-version: No such file or directory
+== /Library/Anathema/app-version
+cat: /Library/Anathema/app-version: Permission denied
+== /Library/Anathema/boot-partition
+cat: /Library/Anathema/boot-partition: No such file or directory
+== /Library/Anathema/drivers-highwater
+cat: /Library/Anathema/drivers-highwater: No such file or directory
+== /Library/Logs/Anathema/driver.err
+dyld[360]: open() failed due to 2
+== /Library/Logs/Anathema/updater.err
+dyld[358]: open() failed due to 2
+== /Library/Logs/Anathema/updater.log
+2027-01-02T06:43:43Z home rights of USUARIO: nothing to change
+(salida 1)

@@ -1,0 +1,628 @@
+$ sh -c ioreg -l -w0 -r -c IOPCIDevice | grep -E "\"(name|IOName|vendor-id|device-id|subsystem-id|subsystem-vendor-id|class-code|reg|assigned-addresses|IOPCIResourced|IOPCIExpressLinkStatus|IOPCIExpressLinkCapabilities|pcidebug|acpi-path|IOReportLegend)\"|\+-o"
++-o pci1022,1630@0  <class IOPCIDevice, id 0x1000001ed, registered, matched, active, busy 0 (0 ms), retain 9>
+      "subsystem-vendor-id" = <22100000>
+      "IOName" = "pci1022,1630"
+      "reg" = <0000000000000000000000000000000000000000>
+      "device-id" = <30160000>
+      "IOPCIResourced" = Yes
+      "vendor-id" = <22100000>
+      "pcidebug" = "0:0:0"
+      "class-code" = <00000600>
+      "IOPCIExpressLinkCapabilities" = 0
+      "subsystem-id" = <30160000>
+      "name" = <"pci1022,1630">
++-o pci1022,1631@0,2  <class IOPCIDevice, id 0x1000001ee, registered, matched, active, busy 0 (0 ms), retain 9>
+      "subsystem-vendor-id" = <22100000>
+      "IOName" = "pci1022,1631"
+      "reg" = <0002000000000000000000000000000000000000>
+      "device-id" = <31160000>
+      "IOPCIResourced" = Yes
+      "vendor-id" = <22100000>
+      "pcidebug" = "0:0:2"
+      "class-code" = <00060800>
+      "IOPCIExpressLinkCapabilities" = 0
+      "subsystem-id" = <31160000>
+      "name" = <"pci1022,1631">
++-o pci1022,1632@1  <class IOPCIDevice, id 0x1000001ef, registered, matched, active, busy 0 (0 ms), retain 9>
+      "IOName" = "pci1022,1632"
+      "reg" = <0008000000000000000000000000000000000000>
+      "device-id" = <32160000>
+      "IOPCIResourced" = Yes
+      "vendor-id" = <22100000>
+      "pcidebug" = "0:1:0"
+      "class-code" = <00000600>
+      "IOPCIExpressLinkCapabilities" = 0
+      "name" = <"pci1022,1632">
++-o pci-bridge@1,1  <class IOPCIDevice, id 0x1000001f0, registered, matched, active, busy 0 (478 ms), retain 12>
+  |   "class-code" = <00040600>
+  |   "vendor-id" = <22100000>
+  |   "name" = <"pci-bridge">
+  |   "device-id" = <33160000>
+  |   "IOPCIResourced" = Yes
+  |   "IOPCIExpressLinkCapabilities" = 7565571
+  |   "IOPCIExpressLinkStatus" = 28803
+  |   "pcidebug" = "0:1:1(1:1)"
+  |   "IOName" = "pci-bridge"
+  |   "reg" = <0009000000000000000000000000000000000000>
+  +-o IOPP  <class IOPCI2PCIBridge, id 0x100000218, registered, matched, active, busy 0 (477 ms), retain 13>
+    +-o display@0  <class IOPCIDevice, id 0x100000200, registered, matched, active, busy 0 (477 ms), retain 12>
+    | |   "assigned-addresses" = <1000018200000000000000f80000000000000004140001c200000000000000c000000000000000101c0001c200000000000000d0000000000000000224000181000000000010000000000000800000003000018200000000000000fc0000000000000800>
+    | |   "vendor-id" = <de100000>
+    | |   "class-code" = <00000300>
+    | |   "subsystem-vendor-id" = <43100000>
+    | |   "IOPCIExpressLinkCapabilities" = 4716805
+    | |   "IOName" = "display"
+    | |   "pcidebug" = "1:0:0"
+    | |   "IOPCIExpressLinkStatus" = 4227
+    | |   "IOPCIResourced" = Yes
+    | |   "name" = <"display">
+    | |   "subsystem-id" = <3f8a0000>
+    | |   "reg" = <0000010000000000000000000000000000000000100001020000000000000000000000000000000414000142000000000000000000000000000000101c0001420000000000000000000000000000000224000101000000000000000000000000800000003000010200000000000000000000000000000800>
+    | |   "device-id" = <832d0000>
+    | +-o .Display_boot  <class IONDRVFramebuffer, id 0x1000002e7, registered, matched, active, busy 0 (0 ms), retain 17>
+    |   +-o display0  <class IODisplayConnect, id 0x1000003c2, registered, matched, active, busy 0 (0 ms), retain 6>
+    |   | +-o AppleDisplay  <class AppleDisplay, id 0x1000003c4, registered, matched, active, busy 0 (0 ms), retain 7>
+    |   +-o IOFramebufferUserClient  <class IOFramebufferUserClient, id 0x1000003c6, !registered, !matched, active, busy 0, retain 5>
+    |   +-o IOFramebufferSharedUserClient  <class IOFramebufferSharedUserClient, id 0x1000004a9, !registered, !matched, active, busy 0, retain 5>
+    +-o pci10de,22ec@0,1  <class IOPCIDevice, id 0x100000201, registered, matched, active, busy 0 (6 ms), retain 9>
+          "assigned-addresses" = <1001018200000000000008fc0000000000400000>
+          "class-code" = <00030400>
+          "subsystem-vendor-id" = <de100000>
+          "vendor-id" = <de100000>
+          "name" = <"pci10de,22ec">
+          "device-id" = <ec220000>
+          "IOPCIResourced" = Yes
+          "IOPCIExpressLinkCapabilities" = 4716805
+          "subsystem-id" = <00000000>
+          "IOPCIExpressLinkStatus" = 4227
+          "pcidebug" = "1:0:1"
+          "IOName" = "pci10de,22ec"
+          "reg" = <00010100000000000000000000000000000000001001010200000000000000000000000000400000>
++-o pci1022,1632@2  <class IOPCIDevice, id 0x1000001f1, registered, matched, active, busy 0 (0 ms), retain 9>
+      "IOName" = "pci1022,1632"
+      "reg" = <0010000000000000000000000000000000000000>
+      "device-id" = <32160000>
+      "IOPCIResourced" = Yes
+      "vendor-id" = <22100000>
+      "pcidebug" = "0:2:0"
+      "class-code" = <00000600>
+      "IOPCIExpressLinkCapabilities" = 0
+      "name" = <"pci1022,1632">
++-o pci-bridge@2,1  <class IOPCIDevice, id 0x1000001f2, registered, matched, active, busy 0 (6301 ms), retain 13>
+  |   "class-code" = <00040600>
+  |   "vendor-id" = <22100000>
+  |   "name" = <"pci-bridge">
+  |   "device-id" = <34160000>
+  |   "IOPCIResourced" = Yes
+  |   "IOPCIExpressLinkCapabilities" = 41087043
+  |   "IOPCIExpressLinkStatus" = 28739
+  |   "pcidebug" = "0:2:1(2:5)"
+  |   "IOName" = "pci-bridge"
+  |   "reg" = <0011000000000000000000000000000000000000>
+  +-o IOPP  <class IOPCI2PCIBridge, id 0x10000021c, registered, matched, active, busy 0 (6293 ms), retain 16>
+    +-o pci1022,43ee@0  <class IOPCIDevice, id 0x100000202, registered, matched, active, busy 0 (2 ms), retain 13>
+    | |   "assigned-addresses" = <100002820000000000008afc0000000000800000>
+    | |   "vendor-id" = <22100000>
+    | |   "class-code" = <30030c00>
+    | |   "subsystem-vendor-id" = <211b0000>
+    | |   "IOPCIExpressLinkCapabilities" = 4381763
+    | |   "IOName" = "pci1022,43ee"
+    | |   "pcidebug" = "2:0:0"
+    | |   "IOPCIExpressLinkStatus" = 4163
+    | |   "IOPCIResourced" = Yes
+    | |   "name" = <"pci1022,43ee">
+    | |   "subsystem-id" = <42110000>
+    | |   "reg" = <00000200000000000000000000000000000000001000020200000000000000000000000000800000>
+    | |   "IOReportLegend" = ({"IOReportGroupName"="Interrupt Statistics (by index)","IOReportChannels"=((5291294645182070784,4295098369,"               First Level Interrupt Handler Count"),(5291294645182070785,4295098369,"              Second Level Interrupt Handler Count"),(5291294645182070786,4295098369,"        First Level Interrupt Handler Time (MATUs)"),(5291294645182070787,4295098369,"   Second Level Interrupt Handler CPU Time (MATUs)"),(5291294645182070788,4295098369,"Second Level Interrupt Handler System Time (MATUs)")),"IOReportChannelInfo"={"IOReportChannelUnit"=0},"IOReportSubGroupName"="pci1022,43ee 1"})
+    | |   "device-id" = <ee430000>
+    | +-o AppleUSBXHCIPCI@00000000  <class AppleUSBXHCIPCI, id 0x100000244, registered, matched, active, busy 0 (0 ms), retain 76>
+    |   +-o AppleUSB30XHCIPort@00100000  <class AppleUSB30XHCIPort, id 0x1000002cb, registered, matched, active, busy 0 (0 ms), retain 9>
+    |   +-o AppleUSB30XHCIPort@00200000  <class AppleUSB30XHCIPort, id 0x1000002cd, registered, matched, active, busy 0 (0 ms), retain 9>
+    |   +-o AppleUSB30XHCIPort@00300000  <class AppleUSB30XHCIPort, id 0x1000002cf, registered, matched, active, busy 0 (0 ms), retain 10>
+    |   +-o AppleUSB30XHCIPort@00400000  <class AppleUSB30XHCIPort, id 0x1000002d1, registered, matched, active, busy 0 (0 ms), retain 10>
+    |   +-o AppleUSB20XHCIPort@00500000  <class AppleUSB20XHCIPort, id 0x1000002d3, registered, matched, active, busy 0 (0 ms), retain 11>
+    |   +-o AppleUSB20XHCIPort@00600000  <class AppleUSB20XHCIPort, id 0x1000002d5, registered, matched, active, busy 0 (0 ms), retain 11>
+    |   +-o AppleUSB20XHCIPort@00700000  <class AppleUSB20XHCIPort, id 0x1000002d7, registered, matched, active, busy 0 (0 ms), retain 9>
+    |   +-o AppleUSB20XHCIPort@00800000  <class AppleUSB20XHCIPort, id 0x1000002d9, registered, matched, active, busy 0 (0 ms), retain 9>
+    |   +-o AppleUSB20XHCIPort@00900000  <class AppleUSB20XHCIPort, id 0x1000002db, registered, matched, active, busy 0 (0 ms), retain 9>
+    |   +-o AppleUSB20XHCIPort@00a00000  <class AppleUSB20XHCIPort, id 0x1000002dd, registered, matched, active, busy 0 (0 ms), retain 9>
+    |   +-o AppleUSB20XHCIPort@00b00000  <class AppleUSB20XHCIPort, id 0x1000002df, registered, matched, active, busy 0 (0 ms), retain 11>
+    |   +-o AppleUSB20XHCIPort@00c00000  <class AppleUSB20XHCIPort, id 0x1000002e1, registered, matched, active, busy 0 (0 ms), retain 11>
+    |   +-o AppleUSB20XHCIPort@00d00000  <class AppleUSB20XHCIPort, id 0x1000002e3, registered, matched, active, busy 0 (0 ms), retain 11>
+    |   +-o AppleUSB20XHCIPort@00e00000  <class AppleUSB20XHCIPort, id 0x1000002e5, registered, matched, active, busy 0 (0 ms), retain 11>
+    +-o pci1022,43eb@0,1  <class IOPCIDevice, id 0x100000203, registered, matched, active, busy 0 (6293 ms), retain 18>
+    | |   "assigned-addresses" = <2401028200000000000088fc0000000000000200>
+    | |   "vendor-id" = <22100000>
+    | |   "class-code" = <01060100>
+    | |   "subsystem-vendor-id" = <211b0000>
+    | |   "IOPCIExpressLinkCapabilities" = 4381763
+    | |   "IOName" = "pci1022,43eb"
+    | |   "pcidebug" = "2:0:1"
+    | |   "IOPCIExpressLinkStatus" = 4163
+    | |   "IOPCIResourced" = Yes
+    | |   "name" = <"pci1022,43eb">
+    | |   "subsystem-id" = <62100000>
+    | |   "reg" = <00010200000000000000000000000000000000002401020200000000000000000000000000000200>
+    | |   "device-id" = <eb430000>
+    | +-o AppleAHCI  <class AppleAHCI, id 0x100000242, registered, matched, active, busy 0 (441 ms), retain 24>
+    |   +-o PRT0@0  <class AppleAHCIPort, id 0x100000286, registered, matched, active, busy 0 (0 ms), retain 10>
+    |   +-o PRT1@1  <class AppleAHCIPort, id 0x10000031e, registered, matched, active, busy 0 (0 ms), retain 10>
+    |   +-o PRT2@2  <class AppleAHCIPort, id 0x100000320, registered, matched, active, busy 0 (0 ms), retain 10>
+    |   +-o PRT3@3  <class AppleAHCIPort, id 0x100000322, registered, matched, active, busy 0 (0 ms), retain 10>
+    |   +-o PRT4@4  <class AppleAHCIPort, id 0x100000324, registered, matched, active, busy 0 (441 ms), retain 14>
+    |   | +-o IOAHCIDevice@0  <class IOAHCIDevice, id 0x100000326, registered, matched, active, busy 0 (441 ms), retain 12>
+    |   |   +-o AppleAHCIDiskDriver  <class AppleAHCIDiskDriver, id 0x100000328, registered, matched, active, busy 0 (439 ms), retain 7>
+    |   |     +-o IOAHCIBlockStorageDevice  <class IOAHCIBlockStorageDevice, id 0x100000329, registered, matched, active, busy 0 (439 ms), retain 6>
+    |   |       +-o IOBlockStorageDriver  <class IOBlockStorageDriver, id 0x10000032c, registered, matched, active, busy 0 (439 ms), retain 8>
+    |   |         +-o WDC WD10JPVX-22JC3T0 Media  <class IOMedia, id 0x10000032d, registered, matched, active, busy 0 (439 ms), retain 11>
+    |   |           +-o IOMediaBSDClient  <class IOMediaBSDClient, id 0x10000032f, registered, matched, active, busy 0 (0 ms), retain 6>
+    |   |           +-o IOGUIDPartitionScheme  <class IOGUIDPartitionScheme, id 0x100000330, !registered, !matched, active, busy 0 (209 ms), retain 7>
+    |   |             +-o Anathema EFI@1  <class IOMedia, id 0x100000336, registered, matched, active, busy 0 (1 ms), retain 9>
+    |   |             | +-o IOMediaBSDClient  <class IOMediaBSDClient, id 0x100000338, registered, matched, active, busy 0 (0 ms), retain 6>
+    |   |             +-o Anathema macOS@2  <class IOMedia, id 0x100000337, registered, matched, active, busy 0 (208 ms), retain 11>
+    |   |               +-o IOMediaBSDClient  <class IOMediaBSDClient, id 0x100000339, registered, matched, active, busy 0 (0 ms), retain 6>
+    |   |               +-o AppleAPFSContainerScheme  <class AppleAPFSContainerScheme, id 0x10000033a, !registered, !matched, active, busy 0 (171 ms), retain 7>
+    |   |                 +-o AppleAPFSMedia  <class AppleAPFSMedia, id 0x10000033b, registered, matched, active, busy 0 (171 ms), retain 10>
+    |   |                   +-o AppleAPFSMediaBSDClient  <class AppleAPFSMediaBSDClient, id 0x10000033c, registered, matched, active, busy 0 (0 ms), retain 7>
+    |   |                   +-o AppleAPFSContainer  <class AppleAPFSContainer, id 0x100000342, registered, matched, active, busy 0 (3 ms), retain 140>
+    |   |                     +-o M27@1  <class AppleAPFSVolume, id 0x100000344, registered, matched, active, busy 0 (3 ms), retain 11>
+    |   |                     | +-o AppleAPFSVolumeBSDClient  <class AppleAPFSVolumeBSDClient, id 0x10000034b, registered, matched, active, busy 0 (0 ms), retain 7>
+    |   |                     +-o Preboot@2  <class AppleAPFSVolume, id 0x100000345, registered, matched, active, busy 0 (0 ms), retain 10>
+    |   |                     | +-o AppleAPFSVolumeBSDClient  <class AppleAPFSVolumeBSDClient, id 0x100000349, registered, matched, active, busy 0 (0 ms), retain 7>
+    |   |                     +-o VM@3  <class AppleAPFSVolume, id 0x100000346, registered, matched, active, busy 0 (0 ms), retain 10>
+    |   |                     | +-o AppleAPFSVolumeBSDClient  <class AppleAPFSVolumeBSDClient, id 0x10000034d, registered, matched, active, busy 0 (0 ms), retain 7>
+    |   |                     +-o AnxData@4  <class AppleAPFSVolume, id 0x100000347, registered, matched, active, busy 0 (0 ms), retain 10>
+    |   |                     | +-o AppleAPFSVolumeBSDClient  <class AppleAPFSVolumeBSDClient, id 0x10000034f, registered, matched, active, busy 0 (0 ms), retain 7>
+    |   |                     +-o Update@5  <class AppleAPFSVolume, id 0x100000348, registered, matched, active, busy 0 (0 ms), retain 10>
+    |   |                       +-o AppleAPFSVolumeBSDClient  <class AppleAPFSVolumeBSDClient, id 0x100000351, registered, matched, active, busy 0 (0 ms), retain 7>
+    |   +-o PRT5@5  <class AppleAHCIPort, id 0x100000327, registered, matched, active, busy 0 (0 ms), retain 10>
+    +-o pci-bridge@0,2  <class IOPCIDevice, id 0x100000204, registered, matched, active, busy 0 (45 ms), retain 12>
+      |   "class-code" = <00040600>
+      |   "vendor-id" = <22100000>
+      |   "name" = <"pci-bridge">
+      |   "device-id" = <e9430000>
+      |   "IOPCIExpressLinkCapabilities" = 4381763
+      |   "IOPCIResourced" = Yes
+      |   "IOPCIExpressLinkStatus" = 4163
+      |   "pcidebug" = "2:0:2(3:5)"
+      |   "IOName" = "pci-bridge"
+      |   "reg" = <0002020000000000000000000000000000000000>
+      +-o IOPP  <class IOPCI2PCIBridge, id 0x100000245, registered, matched, active, busy 0 (43 ms), retain 13>
+        +-o pci-bridge@3  <class IOPCIDevice, id 0x100000205, registered, matched, active, busy 0 (4 ms), retain 11>
+        | |   "class-code" = <00040600>
+        | |   "vendor-id" = <22100000>
+        | |   "name" = <"pci-bridge">
+        | |   "device-id" = <ea430000>
+        | |   "IOPCIExpressLinkCapabilities" = 57899027
+        | |   "IOPCIResourced" = Yes
+        | |   "IOPCIExpressLinkStatus" = 28689
+        | |   "pcidebug" = "3:3:0(4:4)"
+        | |   "IOName" = "pci-bridge"
+        | |   "reg" = <0018030000000000000000000000000000000000>
+        | +-o IOPP  <class IOPCI2PCIBridge, id 0x10000024f, registered, matched, active, busy 0 (4 ms), retain 10>
+        |   +-o ethernet@0  <class IOPCIDevice, id 0x100000207, registered, matched, active, busy 0 (4 ms), retain 12>
+        |     |   "assigned-addresses" = <100004810000000000e0000000000000000100001800048200000000004070fc00000000001000002000048200000000000070fc0000000000400000>
+        |     |   "vendor-id" = <ec100000>
+        |     |   "class-code" = <00000200>
+        |     |   "subsystem-vendor-id" = <58140000>
+        |     |   "IOPCIExpressLinkCapabilities" = 4684817
+        |     |   "IOName" = "ethernet"
+        |     |   "pcidebug" = "4:0:0"
+        |     |   "IOPCIExpressLinkStatus" = 4113
+        |     |   "IOPCIResourced" = Yes
+        |     |   "name" = <"ethernet">
+        |     |   "subsystem-id" = <00e00000>
+        |     |   "reg" = <0000040000000000000000000000000000000000100004010000000000000000000000000001000018000402000000000000000000000000001000002000040200000000000000000000000000400000>
+        |     |   "IOReportLegend" = ({"IOReportGroupName"="Interrupt Statistics (by index)","IOReportChannels"=((5291294645182070784,4295098369,"               First Level Interrupt Handler Count"),(5291294645182070785,4295098369,"              Second Level Interrupt Handler Count"),(5291294645182070786,4295098369,"        First Level Interrupt Handler Time (MATUs)"),(5291294645182070787,4295098369,"   Second Level Interrupt Handler CPU Time (MATUs)"),(5291294645182070788,4295098369,"Second Level Interrupt Handler System Time (MATUs)")),"IOReportChannelInfo"={"IOReportChannelUnit"=0},"IOReportSubGroupName"="ethernet 1"})
+        |     |   "device-id" = <68810000>
+        |     +-o AnathemaRE  <class AnathemaRE, id 0x100000257, registered, matched, active, busy 0 (0 ms), retain 8>
+        |       +-o en0  <class IOEthernetInterface, id 0x100000275, registered, matched, active, busy 0 (0 ms), retain 10>
+        |         +-o IONetworkStack  <class IONetworkStack, id 0x1000001ea, registered, matched, active, busy 0 (0 ms), retain 8>
+        |           +-o IONetworkStackUserClient  <class IONetworkStackUserClient, id 0x10000035f, !registered, !matched, active, busy 0, retain 5>
+        +-o pci-bridge@6  <class IOPCIDevice, id 0x100000206, registered, matched, active, busy 0 (43 ms), retain 11>
+          |   "class-code" = <00040600>
+          |   "vendor-id" = <22100000>
+          |   "name" = <"pci-bridge">
+          |   "device-id" = <ea430000>
+          |   "IOPCIExpressLinkCapabilities" = 108230691
+          |   "IOPCIResourced" = Yes
+          |   "IOPCIExpressLinkStatus" = 28707
+          |   "pcidebug" = "3:6:0(5:5)"
+          |   "IOName" = "pci-bridge"
+          |   "reg" = <0030030000000000000000000000000000000000>
+          +-o IOPP  <class IOPCI2PCIBridge, id 0x100000251, registered, matched, active, busy 0 (42 ms), retain 10>
+            +-o pci1cc1,5370@0  <class IOPCIDevice, id 0x100000208, registered, matched, active, busy 0 (42 ms), retain 13>
+              |   "assigned-addresses" = <1000058200000000000060fc0000000000400000>
+              |   "vendor-id" = <c11c0000>
+              |   "class-code" = <02080100>
+              |   "subsystem-vendor-id" = <c11c0000>
+              |   "IOPCIExpressLinkCapabilities" = 4405316
+              |   "IOName" = "pci1cc1,5370"
+              |   "pcidebug" = "5:0:0"
+              |   "IOPCIExpressLinkStatus" = 4131
+              |   "IOPCIResourced" = Yes
+              |   "name" = <"pci1cc1,5370">
+              |   "subsystem-id" = <70530000>
+              |   "reg" = <00000500000000000000000000000000000000001000050200000000000000000000000000400000>
+              |   "IOReportLegend" = ({"IOReportGroupName"="Interrupt Statistics (by index)","IOReportChannels"=((5291294645182005248,4295098369,"               First Level Interrupt Handler Count"),(5291294645182005249,4295098369,"              Second Level Interrupt Handler Count"),(5291294645182005250,4295098369,"        First Level Interrupt Handler Time (MATUs)"),(5291294645182005251,4295098369,"   Second Level Interrupt Handler CPU Time (MATUs)"),(5291294645182005252,4295098369,"Second Level Interrupt Handler System Time (MATUs)")),"IOReportChannelInfo"={"IOReportChannelUnit"=0},"IOReportSubGroupName"="pci1cc1,5370 0"})
+              |   "device-id" = <70530000>
+              +-o IONVMeController  <class IONVMeController, id 0x100000258, registered, matched, active, busy 0 (38 ms), retain 11>
+                |   "IOReportLegend" = ({"IOReportChannels"=((5644784279684675442,12885032962,"NVMe Power States")),"IOReportGroupName"="NVMe","IOReportChannelInfo"={"IOReportChannelUnit"=72058100844068865}})
+                +-o IONVMeBlockStorageDevice@1  <class IONVMeBlockStorageDevice, id 0x10000027f, registered, matched, active, busy 0 (38 ms), retain 11>
+                  |   "IOReportLegend" = ({"IOReportGroupName"="NVMe","IOReportChannels"=((6082504312848663127,6442450945,"Tier0 BW Scale Factor"),(6082504312865440343,6442450945,"Tier1 BW Scale Factor"),(6082504312882217559,6442450945,"Tier2 BW Scale Factor"),(6082504312898994775,6442450945,"Tier3 BW Scale Factor")),"IOReportChannelInfo"={"IOReportChannelUnit"=0},"IOReportSubGroupName"="BW Limits"},{"IOReportGroupName"="NVMe","IOReportChannels"=((6084209303804800357,6442450945,"Total time elapsed"),(6082504312848654368,6442450945,"Tier0 Throttle Time"),(6082504312865431584,6442450945,"Tier1 Throttle Time"),(6082504312882208800,6442450945,"Tier2 Throttle Time"),(6082504312898986016,6442450945,"Tier3 Throttle Time")),"IOReportChannelInfo"={"IOReportChannelUnit"=0},"IOReportSubGroupName"="Time weighted throttle statistics"})
+                  +-o IOBlockStorageDriver  <class IOBlockStorageDriver, id 0x100000280, registered, matched, active, busy 0 (37 ms), retain 8>
+                    +-o XPG GAMMIX S70 BLADE Media  <class IOMedia, id 0x100000281, registered, matched, active, busy 0 (37 ms), retain 11>
+                      +-o IOMediaBSDClient  <class IOMediaBSDClient, id 0x100000283, registered, matched, active, busy 0 (0 ms), retain 6>
+                      +-o IOGUIDPartitionScheme  <class IOGUIDPartitionScheme, id 0x100000285, !registered, !matched, active, busy 0 (36 ms), retain 7>
+                        +-o EFI System Partition@1  <class IOMedia, id 0x100000296, registered, matched, active, busy 0 (0 ms), retain 9>
+                        | +-o IOMediaBSDClient  <class IOMediaBSDClient, id 0x100000298, registered, matched, active, busy 0 (0 ms), retain 6>
+                        +-o Untitled 2@2  <class IOMedia, id 0x100000297, registered, matched, active, busy 0 (36 ms), retain 11>
+                          +-o IOMediaBSDClient  <class IOMediaBSDClient, id 0x100000299, registered, matched, active, busy 0 (0 ms), retain 6>
+                          +-o AppleAPFSContainerScheme  <class AppleAPFSContainerScheme, id 0x10000029a, !registered, !matched, active, busy 0 (31 ms), retain 7>
+                            +-o AppleAPFSMedia  <class AppleAPFSMedia, id 0x10000029b, registered, matched, active, busy 0 (31 ms), retain 10>
+                              +-o AppleAPFSMediaBSDClient  <class AppleAPFSMediaBSDClient, id 0x10000029c, registered, matched, active, busy 0 (0 ms), retain 7>
+                              +-o AppleAPFSContainer  <class AppleAPFSContainer, id 0x1000002a2, registered, matched, active, busy 0 (0 ms), retain 47>
+                                +-o os - Datos@1  <class AppleAPFSVolume, id 0x1000002a4, registered, matched, active, busy 0 (0 ms), retain 10>
+                                | +-o AppleAPFSVolumeBSDClient  <class AppleAPFSVolumeBSDClient, id 0x1000002aa, registered, matched, active, busy 0 (0 ms), retain 7>
+                                +-o Preboot@2  <class AppleAPFSVolume, id 0x1000002a5, registered, matched, active, busy 0 (0 ms), retain 8>
+                                | +-o AppleAPFSVolumeBSDClient  <class AppleAPFSVolumeBSDClient, id 0x1000002ab, registered, matched, active, busy 0 (0 ms), retain 6>
+                                +-o Recovery@3  <class AppleAPFSVolume, id 0x1000002a6, registered, matched, active, busy 0 (0 ms), retain 8>
+                                | +-o AppleAPFSVolumeBSDClient  <class AppleAPFSVolumeBSDClient, id 0x1000002af, registered, matched, active, busy 0 (0 ms), retain 6>
+                                +-o os@4  <class AppleAPFSVolume, id 0x1000002a7, registered, matched, active, busy 0 (0 ms), retain 10>
+                                | +-o AppleAPFSVolumeBSDClient  <class AppleAPFSVolumeBSDClient, id 0x1000002ae, registered, matched, active, busy 0 (0 ms), retain 7>
+                                +-o Update@5  <class AppleAPFSVolume, id 0x1000002a8, registered, matched, active, busy 0 (0 ms), retain 8>
+                                | +-o AppleAPFSVolumeBSDClient  <class AppleAPFSVolumeBSDClient, id 0x1000002b4, registered, matched, active, busy 0 (0 ms), retain 6>
+                                +-o VM@6  <class AppleAPFSVolume, id 0x1000002a9, registered, matched, active, busy 0 (0 ms), retain 8>
+                                  +-o AppleAPFSVolumeBSDClient  <class AppleAPFSVolumeBSDClient, id 0x1000002b2, registered, matched, active, busy 0 (0 ms), retain 6>
++-o pci-bridge@2,2  <class IOPCIDevice, id 0x1000001f3, registered, matched, active, busy 0 (15 ms), retain 11>
+  |   "class-code" = <00040600>
+  |   "vendor-id" = <22100000>
+  |   "name" = <"pci-bridge">
+  |   "device-id" = <34160000>
+  |   "IOPCIResourced" = Yes
+  |   "IOPCIExpressLinkCapabilities" = 24342595
+  |   "IOPCIExpressLinkStatus" = 28739
+  |   "pcidebug" = "0:2:2(6:6)"
+  |   "IOName" = "pci-bridge"
+  |   "reg" = <0012000000000000000000000000000000000000>
+  +-o IOPP  <class IOPCI2PCIBridge, id 0x10000021e, registered, matched, active, busy 0 (9 ms), retain 10>
+    +-o pci1f40,1f40@0  <class IOPCIDevice, id 0x100000209, registered, matched, active, busy 0 (9 ms), retain 13>
+      |   "assigned-addresses" = <1000068200000000000090fc0000000000400000>
+      |   "vendor-id" = <401f0000>
+      |   "class-code" = <02080100>
+      |   "subsystem-vendor-id" = <401f0000>
+      |   "IOPCIExpressLinkCapabilities" = 4405316
+      |   "IOName" = "pci1f40,1f40"
+      |   "pcidebug" = "6:0:0"
+      |   "IOPCIExpressLinkStatus" = 4163
+      |   "IOPCIResourced" = Yes
+      |   "name" = <"pci1f40,1f40">
+      |   "subsystem-id" = <401f0000>
+      |   "reg" = <00000600000000000000000000000000000000001000060200000000000000000000000000400000>
+      |   "IOReportLegend" = ({"IOReportGroupName"="Interrupt Statistics (by index)","IOReportChannels"=((5291294645182005248,4295098369,"               First Level Interrupt Handler Count"),(5291294645182005249,4295098369,"              Second Level Interrupt Handler Count"),(5291294645182005250,4295098369,"        First Level Interrupt Handler Time (MATUs)"),(5291294645182005251,4295098369,"   Second Level Interrupt Handler CPU Time (MATUs)"),(5291294645182005252,4295098369,"Second Level Interrupt Handler System Time (MATUs)")),"IOReportChannelInfo"={"IOReportChannelUnit"=0},"IOReportSubGroupName"="pci1f40,1f40 0"})
+      |   "device-id" = <401f0000>
+      +-o IONVMeController  <class IONVMeController, id 0x100000247, registered, matched, active, busy 0 (2 ms), retain 11>
+        |   "IOReportLegend" = ({"IOReportChannels"=((5644784279684675442,12885032962,"NVMe Power States")),"IOReportGroupName"="NVMe","IOReportChannelInfo"={"IOReportChannelUnit"=72058100844068865}})
+        +-o IONVMeBlockStorageDevice@1  <class IONVMeBlockStorageDevice, id 0x100000273, registered, matched, active, busy 0 (2 ms), retain 14>
+          |   "IOReportLegend" = ({"IOReportGroupName"="NVMe","IOReportChannels"=((6082504312848663127,6442450945,"Tier0 BW Scale Factor"),(6082504312865440343,6442450945,"Tier1 BW Scale Factor"),(6082504312882217559,6442450945,"Tier2 BW Scale Factor"),(6082504312898994775,6442450945,"Tier3 BW Scale Factor")),"IOReportChannelInfo"={"IOReportChannelUnit"=0},"IOReportSubGroupName"="BW Limits"},{"IOReportGroupName"="NVMe","IOReportChannels"=((6084209303804800357,6442450945,"Total time elapsed"),(6082504312848654368,6442450945,"Tier0 Throttle Time"),(6082504312865431584,6442450945,"Tier1 Throttle Time"),(6082504312882208800,6442450945,"Tier2 Throttle Time"),(6082504312898986016,6442450945,"Tier3 Throttle Time")),"IOReportChannelInfo"={"IOReportChannelUnit"=0},"IOReportSubGroupName"="Time weighted throttle statistics"})
+          +-o IOBlockStorageDriver  <class IOBlockStorageDriver, id 0x100000274, registered, matched, active, busy 0 (1 ms), retain 8>
+            +-o Netac NVMe SSD 2TB Media  <class IOMedia, id 0x100000276, registered, matched, active, busy 0 (1 ms), retain 11>
+              +-o IOMediaBSDClient  <class IOMediaBSDClient, id 0x100000278, registered, matched, active, busy 0 (0 ms), retain 6>
+              +-o IOGUIDPartitionScheme  <class IOGUIDPartitionScheme, id 0x100000279, !registered, !matched, active, busy 0 (0 ms), retain 10>
+                +-o EFI system partition@1  <class IOMedia, id 0x100000288, registered, matched, active, busy 0 (0 ms), retain 9>
+                | +-o IOMediaBSDClient  <class IOMediaBSDClient, id 0x10000028e, registered, matched, active, busy 0 (0 ms), retain 6>
+                +-o Microsoft reserved partition@2  <class IOMedia, id 0x100000289, registered, matched, active, busy 0 (0 ms), retain 9>
+                | +-o IOMediaBSDClient  <class IOMediaBSDClient, id 0x10000028f, registered, matched, active, busy 0 (0 ms), retain 6>
+                +-o Basic data partition@3  <class IOMedia, id 0x10000028a, registered, matched, active, busy 0 (0 ms), retain 10>
+                | +-o IOMediaBSDClient  <class IOMediaBSDClient, id 0x100000290, registered, matched, active, busy 0 (0 ms), retain 7>
+                +-o Untitled 4@4  <class IOMedia, id 0x10000028b, registered, matched, active, busy 0 (0 ms), retain 9>
+                | +-o IOMediaBSDClient  <class IOMediaBSDClient, id 0x100000293, registered, matched, active, busy 0 (0 ms), retain 6>
+                +-o Untitled 5@5  <class IOMedia, id 0x10000028c, registered, matched, active, busy 0 (0 ms), retain 9>
+                  +-o IOMediaBSDClient  <class IOMediaBSDClient, id 0x100000291, registered, matched, active, busy 0 (0 ms), retain 6>
++-o pci1022,1632@8  <class IOPCIDevice, id 0x1000001f4, registered, matched, active, busy 0 (0 ms), retain 9>
+      "IOName" = "pci1022,1632"
+      "reg" = <0040000000000000000000000000000000000000>
+      "device-id" = <32160000>
+      "IOPCIResourced" = Yes
+      "vendor-id" = <22100000>
+      "pcidebug" = "0:8:0"
+      "class-code" = <00000600>
+      "IOPCIExpressLinkCapabilities" = 0
+      "name" = <"pci1022,1632">
++-o pci-bridge@8,1  <class IOPCIDevice, id 0x1000001f5, registered, matched, active, busy 0 (45489 ms), retain 16>
+  |   "class-code" = <00040600>
+  |   "vendor-id" = <22100000>
+  |   "name" = <"pci-bridge">
+  |   "device-id" = <35160000>
+  |   "IOPCIResourced" = Yes
+  |   "IOPCIExpressLinkCapabilities" = 7343363
+  |   "IOPCIExpressLinkStatus" = 28931
+  |   "pcidebug" = "0:8:1(7:7)"
+  |   "IOName" = "pci-bridge"
+  |   "reg" = <0041000000000000000000000000000000000000>
+  +-o IOPP  <class IOPCI2PCIBridge, id 0x100000222, registered, matched, active, busy 0 (45484 ms), retain 25>
+    +-o pci1022,145a@0  <class IOPCIDevice, id 0x10000020a, registered, matched, active, busy 0 (2 ms), retain 9>
+    |     "class-code" = <00001300>
+    |     "subsystem-vendor-id" = <58140000>
+    |     "vendor-id" = <22100000>
+    |     "name" = <"pci1022,145a">
+    |     "device-id" = <5a140000>
+    |     "IOPCIResourced" = Yes
+    |     "IOPCIExpressLinkCapabilities" = 4197635
+    |     "subsystem-id" = <00d00000>
+    |     "IOPCIExpressLinkStatus" = 4355
+    |     "pcidebug" = "7:0:0"
+    |     "IOName" = "pci1022,145a"
+    |     "reg" = <0000070000000000000000000000000000000000>
+    +-o pci1002,1637@0,1  <class IOPCIDevice, id 0x10000020b, registered, matched, active, busy 0 (3 ms), retain 9>
+    |     "assigned-addresses" = <1001078200000000008050fc0000000000400000>
+    |     "class-code" = <00030400>
+    |     "subsystem-vendor-id" = <02100000>
+    |     "vendor-id" = <02100000>
+    |     "name" = <"pci1002,1637">
+    |     "device-id" = <37160000>
+    |     "IOPCIResourced" = Yes
+    |     "IOPCIExpressLinkCapabilities" = 4197635
+    |     "subsystem-id" = <37160000>
+    |     "IOPCIExpressLinkStatus" = 4355
+    |     "pcidebug" = "7:0:1"
+    |     "IOName" = "pci1002,1637"
+    |     "reg" = <00010700000000000000000000000000000000001001070200000000000000000000000000400000>
+    +-o pci1022,15df@0,2  <class IOPCIDevice, id 0x10000020c, registered, matched, active, busy 0 (1 ms), retain 9>
+    |     "assigned-addresses" = <1802078200000000000040fc0000000000001000240207820000000000c050fc0000000000200000>
+    |     "class-code" = <00801000>
+    |     "subsystem-vendor-id" = <22100000>
+    |     "vendor-id" = <22100000>
+    |     "name" = <"pci1022,15df">
+    |     "device-id" = <df150000>
+    |     "IOPCIResourced" = Yes
+    |     "IOPCIExpressLinkCapabilities" = 4197635
+    |     "subsystem-id" = <df150000>
+    |     "IOPCIExpressLinkStatus" = 4355
+    |     "pcidebug" = "7:0:2"
+    |     "IOName" = "pci1022,15df"
+    |     "reg" = <000207000000000000000000000000000000000018020702000000000000000000000000000010002402070200000000000000000000000000200000>
+    +-o pci1022,1639@0,3  <class IOPCIDevice, id 0x10000020d, registered, matched, active, busy 0 (3 ms), retain 13>
+    | |   "assigned-addresses" = <1003078200000000000030fc0000000000001000>
+    | |   "vendor-id" = <22100000>
+    | |   "class-code" = <30030c00>
+    | |   "subsystem-vendor-id" = <58140000>
+    | |   "IOPCIExpressLinkCapabilities" = 4197635
+    | |   "IOName" = "pci1022,1639"
+    | |   "pcidebug" = "7:0:3"
+    | |   "IOPCIExpressLinkStatus" = 4355
+    | |   "IOPCIResourced" = Yes
+    | |   "name" = <"pci1022,1639">
+    | |   "subsystem-id" = <07500000>
+    | |   "reg" = <00030700000000000000000000000000000000001003070200000000000000000000000000001000>
+    | |   "IOReportLegend" = ({"IOReportGroupName"="Interrupt Statistics (by index)","IOReportChannels"=((5291294645182070784,4295098369,"               First Level Interrupt Handler Count"),(5291294645182070785,4295098369,"              Second Level Interrupt Handler Count"),(5291294645182070786,4295098369,"        First Level Interrupt Handler Time (MATUs)"),(5291294645182070787,4295098369,"   Second Level Interrupt Handler CPU Time (MATUs)"),(5291294645182070788,4295098369,"Second Level Interrupt Handler System Time (MATUs)")),"IOReportChannelInfo"={"IOReportChannelUnit"=0},"IOReportSubGroupName"="pci1022,1639 1"})
+    | |   "device-id" = <39160000>
+    | +-o AppleUSBXHCIPCI@60000000  <class AppleUSBXHCIPCI, id 0x10000023d, registered, matched, active, busy 0 (0 ms), retain 44>
+    |   +-o AppleUSB20XHCIPort@60100000  <class AppleUSB20XHCIPort, id 0x10000025a, registered, matched, active, busy 0 (0 ms), retain 11>
+    |   +-o AppleUSB20XHCIPort@60200000  <class AppleUSB20XHCIPort, id 0x10000025c, registered, matched, active, busy 0 (0 ms), retain 11>
+    |   +-o AppleUSB20XHCIPort@60300000  <class AppleUSB20XHCIPort, id 0x10000025e, registered, matched, active, busy 0 (0 ms), retain 9>
+    |   +-o AppleUSB20XHCIPort@60400000  <class AppleUSB20XHCIPort, id 0x100000260, registered, matched, active, busy 0 (0 ms), retain 9>
+    |   +-o AppleUSB30XHCIPort@60500000  <class AppleUSB30XHCIPort, id 0x100000262, registered, matched, active, busy 0 (0 ms), retain 10>
+    |   +-o AppleUSB30XHCIPort@60600000  <class AppleUSB30XHCIPort, id 0x100000264, registered, matched, active, busy 0 (0 ms), retain 10>
+    +-o pci1022,1639@0,4  <class IOPCIDevice, id 0x10000020e, registered, matched, active, busy 0 (45437 ms), retain 13>
+    | |   "assigned-addresses" = <1004078200000000000020fc0000000000001000>
+    | |   "vendor-id" = <22100000>
+    | |   "class-code" = <30030c00>
+    | |   "subsystem-vendor-id" = <58140000>
+    | |   "IOPCIExpressLinkCapabilities" = 4197635
+    | |   "IOName" = "pci1022,1639"
+    | |   "pcidebug" = "7:0:4"
+    | |   "IOPCIExpressLinkStatus" = 4355
+    | |   "IOPCIResourced" = Yes
+    | |   "name" = <"pci1022,1639">
+    | |   "subsystem-id" = <07500000>
+    | |   "reg" = <00040700000000000000000000000000000000001004070200000000000000000000000000001000>
+    | |   "IOReportLegend" = ({"IOReportGroupName"="Interrupt Statistics (by index)","IOReportChannels"=((5291294645182070784,4295098369,"               First Level Interrupt Handler Count"),(5291294645182070785,4295098369,"              Second Level Interrupt Handler Count"),(5291294645182070786,4295098369,"        First Level Interrupt Handler Time (MATUs)"),(5291294645182070787,4295098369,"   Second Level Interrupt Handler CPU Time (MATUs)"),(5291294645182070788,4295098369,"Second Level Interrupt Handler System Time (MATUs)")),"IOReportChannelInfo"={"IOReportChannelUnit"=0},"IOReportSubGroupName"="pci1022,1639 1"})
+    | |   "device-id" = <39160000>
+    | +-o AppleUSBXHCIPCI@80000000  <class AppleUSBXHCIPCI, id 0x100000241, registered, matched, active, busy 0 (45434 ms), retain 117>
+    |   +-o AppleUSB20XHCIPort@80100000  <class AppleUSB20XHCIPort, id 0x100000266, registered, matched, active, busy 0 (38 ms), retain 15>
+    |   | +-o BlackWidow X: Tenkeyless@80100000  <class IOUSBHostDevice, id 0x1000002ea, registered, matched, active, busy 0 (38 ms), retain 32>
+    |   |   +-o AppleUSBHostCompositeDevice  <class AppleUSBHostCompositeDevice, id 0x1000002ed, !registered, !matched, active, busy 0, retain 4>
+    |   |   +-o IOUSBHostInterface@0  <class IOUSBHostInterface, id 0x1000002ee, registered, matched, active, busy 0 (30 ms), retain 10>
+    |   |   | +-o IOUSBHostHIDDevice@80100000,0  <class IOUSBHostHIDDevice, id 0x1000002f1, registered, matched, active, busy 0 (9 ms), retain 7>
+    |   |   |   |   "IOReportLegend" = ({"IOReportGroupName"="IOHIDDevice Input Report Errors","IOReportChannels"=((0,4295098369,"Report 0")),"IOReportChannelInfo"={"IOReportChannelUnit"=0},"IOReportSubGroupName"="Input Report IDs"})
+    |   |   |   +-o IOHIDInterface  <class IOHIDInterface, id 0x1000002fe, registered, matched, active, busy 0 (9 ms), retain 8>
+    |   |   |     +-o IOHIDEventDriver  <class IOHIDEventDriver, id 0x1000002ff, registered, matched, active, busy 0 (0 ms), retain 8>
+    |   |   |       +-o IOHIDEventServiceUserClient  <class IOHIDEventServiceUserClient, id 0x10000039c, !registered, !matched, active, busy 0, retain 6>
+    |   |   +-o IOUSBHostInterface@1  <class IOUSBHostInterface, id 0x1000002ef, registered, matched, active, busy 0 (28 ms), retain 10>
+    |   |   | +-o IOUSBHostHIDDevice@80100000,1  <class IOUSBHostHIDDevice, id 0x1000002f4, registered, matched, active, busy 0 (8 ms), retain 7>
+    |   |   |   |   "IOReportLegend" = ({"IOReportGroupName"="IOHIDDevice Input Report Errors","IOReportChannels"=((1,4295098369,"Report 1"),(2,4295098369,"Report 2"),(3,4295098369,"Report 3"),(4,4295098369,"Report 4"),(5,4295098369,"Report 5")),"IOReportChannelInfo"={"IOReportChannelUnit"=0},"IOReportSubGroupName"="Input Report IDs"})
+    |   |   |   +-o IOHIDInterface  <class IOHIDInterface, id 0x1000002f9, registered, matched, active, busy 0 (8 ms), retain 8>
+    |   |   |     +-o IOHIDEventDriver  <class IOHIDEventDriver, id 0x1000002fa, registered, matched, active, busy 0 (0 ms), retain 8>
+    |   |   |       +-o IOHIDEventServiceUserClient  <class IOHIDEventServiceUserClient, id 0x10000039d, !registered, !matched, active, busy 0, retain 6>
+    |   |   +-o IOUSBHostInterface@2  <class IOUSBHostInterface, id 0x1000002f0, registered, matched, active, busy 0 (20 ms), retain 10>
+    |   |     +-o IOUSBHostHIDDevice@80100000,2  <class IOUSBHostHIDDevice, id 0x1000002f3, registered, matched, active, busy 0 (4 ms), retain 7>
+    |   |       |   "IOReportLegend" = ({"IOReportGroupName"="IOHIDDevice Input Report Errors","IOReportChannels"=((0,4295098369,"Report 0")),"IOReportChannelInfo"={"IOReportChannelUnit"=0},"IOReportSubGroupName"="Input Report IDs"})
+    |   |       +-o IOHIDInterface  <class IOHIDInterface, id 0x1000002f6, registered, matched, active, busy 0 (4 ms), retain 8>
+    |   |         +-o IOHIDEventDriver  <class IOHIDEventDriver, id 0x1000002f7, registered, matched, active, busy 0 (0 ms), retain 8>
+    |   |           +-o IOHIDEventServiceUserClient  <class IOHIDEventServiceUserClient, id 0x10000039e, !registered, !matched, active, busy 0, retain 6>
+    |   +-o AppleUSB20XHCIPort@80200000  <class AppleUSB20XHCIPort, id 0x100000268, registered, matched, active, busy 0 (45404 ms), retain 15>
+    |   | +-o Razer Basilisk V3@80200000  <class IOUSBHostDevice, id 0x100000302, registered, matched, active, busy 0 (45404 ms), retain 40>
+    |   |   +-o AppleUSBHostCompositeDevice  <class AppleUSBHostCompositeDevice, id 0x100000305, !registered, !matched, active, busy 0, retain 4>
+    |   |   +-o IOUSBHostInterface@0  <class IOUSBHostInterface, id 0x100000306, registered, matched, active, busy 0 (20 ms), retain 10>
+    |   |   | +-o IOUSBHostHIDDevice@80200000,0  <class IOUSBHostHIDDevice, id 0x10000030a, registered, matched, active, busy 0 (2 ms), retain 7>
+    |   |   |   |   "IOReportLegend" = ({"IOReportGroupName"="IOHIDDevice Input Report Errors","IOReportChannels"=((0,4295098369,"Report 0")),"IOReportChannelInfo"={"IOReportChannelUnit"=0},"IOReportSubGroupName"="Input Report IDs"})
+    |   |   |   +-o IOHIDInterface  <class IOHIDInterface, id 0x100000315, registered, matched, active, busy 0 (2 ms), retain 8>
+    |   |   |     +-o IOHIDEventDriver  <class IOHIDEventDriver, id 0x100000317, registered, matched, active, busy 0 (0 ms), retain 8>
+    |   |   |       +-o IOHIDEventServiceUserClient  <class IOHIDEventServiceUserClient, id 0x10000039a, !registered, !matched, active, busy 0, retain 6>
+    |   |   +-o IOUSBHostInterface@1  <class IOUSBHostInterface, id 0x100000307, registered, matched, active, busy 0 (35 ms), retain 10>
+    |   |   | +-o IOUSBHostHIDDevice@80200000,1  <class IOUSBHostHIDDevice, id 0x10000030b, registered, matched, active, busy 0 (18 ms), retain 7>
+    |   |   |   |   "IOReportLegend" = ({"IOReportGroupName"="IOHIDDevice Input Report Errors","IOReportChannels"=((1,4295098369,"Report 1"),(2,4295098369,"Report 2"),(3,4295098369,"Report 3"),(4,4295098369,"Report 4"),(5,4295098369,"Report 5")),"IOReportChannelInfo"={"IOReportChannelUnit"=0},"IOReportSubGroupName"="Input Report IDs"})
+    |   |   |   +-o IOHIDInterface  <class IOHIDInterface, id 0x10000030f, registered, matched, active, busy 0 (18 ms), retain 8>
+    |   |   |     +-o IOHIDEventDriver  <class IOHIDEventDriver, id 0x100000310, registered, matched, active, busy 0 (0 ms), retain 8>
+    |   |   |       +-o IOHIDEventServiceUserClient  <class IOHIDEventServiceUserClient, id 0x100000397, !registered, !matched, active, busy 0, retain 6>
+    |   |   +-o IOUSBHostInterface@2  <class IOUSBHostInterface, id 0x100000308, registered, matched, active, busy 0 (28 ms), retain 10>
+    |   |   | +-o IOUSBHostHIDDevice@80200000,2  <class IOUSBHostHIDDevice, id 0x10000030c, registered, matched, active, busy 0 (8 ms), retain 7>
+    |   |   |   |   "IOReportLegend" = ({"IOReportGroupName"="IOHIDDevice Input Report Errors","IOReportChannels"=((0,4295098369,"Report 0")),"IOReportChannelInfo"={"IOReportChannelUnit"=0},"IOReportSubGroupName"="Input Report IDs"})
+    |   |   |   +-o IOHIDInterface  <class IOHIDInterface, id 0x100000319, registered, matched, active, busy 0 (8 ms), retain 8>
+    |   |   |     +-o IOHIDEventDriver  <class IOHIDEventDriver, id 0x10000031a, registered, matched, active, busy 0 (0 ms), retain 8>
+    |   |   |       +-o IOHIDEventServiceUserClient  <class IOHIDEventServiceUserClient, id 0x100000399, !registered, !matched, active, busy 0, retain 6>
+    |   |   +-o IOUSBHostInterface@3  <class IOUSBHostInterface, id 0x100000309, registered, matched, active, busy 0 (45383 ms), retain 10>
+    |   |   | +-o IOUSBHostHIDDevice@80200000,3  <class IOUSBHostHIDDevice, id 0x10000030d, registered, matched, active, busy 0 (45373 ms), retain 7>
+    |   |   |   +-o IOHIDInterface  <class IOHIDInterface, id 0x100000313, registered, matched, active, busy 0 (45373 ms), retain 6>
+    |   |   +-o airportd  <class AppleUSBHostDeviceUserClient, id 0x1000003a7, !registered, !matched, active, busy 0, retain 6>
+    |   +-o AppleUSB20XHCIPort@80300000  <class AppleUSB20XHCIPort, id 0x10000026a, registered, matched, active, busy 0 (0 ms), retain 9>
+    |   +-o AppleUSB20XHCIPort@80400000  <class AppleUSB20XHCIPort, id 0x10000026c, registered, matched, active, busy 0 (0 ms), retain 9>
+    |   +-o AppleUSB30XHCIPort@80500000  <class AppleUSB30XHCIPort, id 0x10000026e, registered, matched, active, busy 0 (0 ms), retain 10>
+    |   +-o AppleUSB30XHCIPort@80600000  <class AppleUSB30XHCIPort, id 0x100000270, registered, matched, active, busy 0 (0 ms), retain 10>
+    +-o pci1022,15e3@0,6  <class IOPCIDevice, id 0x10000020f, registered, matched, active, busy 0 (49 ms), retain 12>
+      |   "assigned-addresses" = <1006078200000000000050fc0000000000800000>
+      |   "class-code" = <00030400>
+      |   "subsystem-vendor-id" = <58140000>
+      |   "vendor-id" = <22100000>
+      |   "name" = <"pci1022,15e3">
+      |   "device-id" = <e3150000>
+      |   "IOPCIResourced" = Yes
+      |   "IOPCIExpressLinkCapabilities" = 4197635
+      |   "subsystem-id" = <94a10000>
+      |   "IOPCIExpressLinkStatus" = 4355
+      |   "pcidebug" = "7:0:6"
+      |   "IOName" = "pci1022,15e3"
+      |   "IOReportLegend" = ({"IOReportGroupName"="Interrupt Statistics (by index)","IOReportChannels"=((5291294645182070784,4295098369,"               First Level Interrupt Handler Count"),(5291294645182070785,4295098369,"              Second Level Interrupt Handler Count"),(5291294645182070786,4295098369,"        First Level Interrupt Handler Time (MATUs)"),(5291294645182070787,4295098369,"   Second Level Interrupt Handler CPU Time (MATUs)"),(5291294645182070788,4295098369,"Second Level Interrupt Handler System Time (MATUs)")),"IOReportChannelInfo"={"IOReportChannelUnit"=0},"IOReportSubGroupName"="pci1022,15e3 1"})
+      |   "reg" = <00060700000000000000000000000000000000001006070200000000000000000000000000800000>
+      +-o AnathemaHDADevice  <class AnathemaHDADevice, id 0x10000023f, registered, matched, active, busy 0 (0 ms), retain 10>
+        +-o AnathemaHDAEngine  <class AnathemaHDAEngine, id 0x1000002b6, registered, matched, active, busy 0 (0 ms), retain 14>
+        | +-o IOAudioStream  <class IOAudioStream, id 0x1000002b7, registered, matched, active, busy 0 (0 ms), retain 7>
+        | +-o IOAudioLevelControl  <class IOAudioLevelControl, id 0x1000002b8, !registered, !matched, active, busy 0, retain 8>
+        | | +-o IOAudioControlUserClient  <class IOAudioControlUserClient, id 0x1000003fb, !registered, !matched, active, busy 0, retain 6>
+        | +-o IOAudioToggleControl  <class IOAudioToggleControl, id 0x1000002b9, !registered, !matched, active, busy 0, retain 7>
+        | | +-o IOAudioControlUserClient  <class IOAudioControlUserClient, id 0x1000003fc, !registered, !matched, active, busy 0, retain 6>
+        | +-o IOAudioSelectorControl  <class IOAudioSelectorControl, id 0x1000002ba, !registered, !matched, active, busy 0, retain 8>
+        | | +-o IOAudioControlUserClient  <class IOAudioControlUserClient, id 0x1000003fd, !registered, !matched, active, busy 0, retain 6>
+        | +-o IOAudioEngineUserClient  <class IOAudioEngineUserClient, id 0x1000003fe, !registered, !matched, active, busy 0, retain 6>
+        +-o AnathemaHDAEngine  <class AnathemaHDAEngine, id 0x1000002bb, registered, matched, active, busy 0 (0 ms), retain 14>
+        | +-o IOAudioStream  <class IOAudioStream, id 0x1000002bc, registered, matched, active, busy 0 (0 ms), retain 7>
+        | +-o IOAudioLevelControl  <class IOAudioLevelControl, id 0x1000002bd, !registered, !matched, active, busy 0, retain 8>
+        | | +-o IOAudioControlUserClient  <class IOAudioControlUserClient, id 0x1000003f7, !registered, !matched, active, busy 0, retain 6>
+        | +-o IOAudioToggleControl  <class IOAudioToggleControl, id 0x1000002be, !registered, !matched, active, busy 0, retain 7>
+        | | +-o IOAudioControlUserClient  <class IOAudioControlUserClient, id 0x1000003f8, !registered, !matched, active, busy 0, retain 6>
+        | +-o IOAudioSelectorControl  <class IOAudioSelectorControl, id 0x1000002bf, !registered, !matched, active, busy 0, retain 8>
+        | | +-o IOAudioControlUserClient  <class IOAudioControlUserClient, id 0x1000003f9, !registered, !matched, active, busy 0, retain 6>
+        | +-o IOAudioEngineUserClient  <class IOAudioEngineUserClient, id 0x1000003fa, !registered, !matched, active, busy 0, retain 6>
+        +-o AnathemaHDAEngine  <class AnathemaHDAEngine, id 0x1000002c0, registered, matched, active, busy 0 (0 ms), retain 14>
+        | +-o IOAudioStream  <class IOAudioStream, id 0x1000002c1, registered, matched, active, busy 0 (0 ms), retain 7>
+        | +-o IOAudioLevelControl  <class IOAudioLevelControl, id 0x1000002c2, !registered, !matched, active, busy 0, retain 8>
+        | | +-o IOAudioControlUserClient  <class IOAudioControlUserClient, id 0x1000003f3, !registered, !matched, active, busy 0, retain 6>
+        | +-o IOAudioToggleControl  <class IOAudioToggleControl, id 0x1000002c3, !registered, !matched, active, busy 0, retain 7>
+        | | +-o IOAudioControlUserClient  <class IOAudioControlUserClient, id 0x1000003f4, !registered, !matched, active, busy 0, retain 6>
+        | +-o IOAudioSelectorControl  <class IOAudioSelectorControl, id 0x1000002c4, !registered, !matched, active, busy 0, retain 8>
+        | | +-o IOAudioControlUserClient  <class IOAudioControlUserClient, id 0x1000003f5, !registered, !matched, active, busy 0, retain 6>
+        | +-o IOAudioEngineUserClient  <class IOAudioEngineUserClient, id 0x1000003f6, !registered, !matched, active, busy 0, retain 6>
+        +-o AnathemaHDAEngine  <class AnathemaHDAEngine, id 0x1000002c5, registered, matched, active, busy 0 (0 ms), retain 14>
+          +-o IOAudioStream  <class IOAudioStream, id 0x1000002c6, registered, matched, active, busy 0 (0 ms), retain 7>
+          +-o IOAudioLevelControl  <class IOAudioLevelControl, id 0x1000002c7, !registered, !matched, active, busy 0, retain 8>
+          | +-o IOAudioControlUserClient  <class IOAudioControlUserClient, id 0x1000003eb, !registered, !matched, active, busy 0, retain 6>
+          +-o IOAudioToggleControl  <class IOAudioToggleControl, id 0x1000002c8, !registered, !matched, active, busy 0, retain 7>
+          | +-o IOAudioControlUserClient  <class IOAudioControlUserClient, id 0x1000003ec, !registered, !matched, active, busy 0, retain 6>
+          +-o IOAudioSelectorControl  <class IOAudioSelectorControl, id 0x1000002c9, !registered, !matched, active, busy 0, retain 8>
+          | +-o IOAudioControlUserClient  <class IOAudioControlUserClient, id 0x1000003ed, !registered, !matched, active, busy 0, retain 6>
+          +-o IOAudioEngineUserClient  <class IOAudioEngineUserClient, id 0x1000003f2, !registered, !matched, active, busy 0, retain 6>
++-o pci1022,790b@14  <class IOPCIDevice, id 0x1000001f6, registered, matched, active, busy 0 (0 ms), retain 9>
+      "subsystem-vendor-id" = <58140000>
+      "IOName" = "pci1022,790b"
+      "reg" = <00a0000000000000000000000000000000000000>
+      "device-id" = <0b790000>
+      "IOPCIResourced" = Yes
+      "vendor-id" = <22100000>
+      "pcidebug" = "0:20:0"
+      "class-code" = <00050c00>
+      "IOPCIExpressLinkCapabilities" = 0
+      "subsystem-id" = <01500000>
+      "name" = <"pci1022,790b">
++-o pci1022,790e@14,3  <class IOPCIDevice, id 0x1000001f7, registered, matched, active, busy 0 (0 ms), retain 9>
+      "subsystem-vendor-id" = <58140000>
+      "IOName" = "pci1022,790e"
+      "reg" = <00a3000000000000000000000000000000000000>
+      "device-id" = <0e790000>
+      "IOPCIResourced" = Yes
+      "vendor-id" = <22100000>
+      "pcidebug" = "0:20:3"
+      "class-code" = <00010600>
+      "IOPCIExpressLinkCapabilities" = 0
+      "subsystem-id" = <01500000>
+      "name" = <"pci1022,790e">
++-o pci1022,166a@18  <class IOPCIDevice, id 0x1000001f8, registered, matched, active, busy 0 (0 ms), retain 9>
+      "IOName" = "pci1022,166a"
+      "reg" = <00c0000000000000000000000000000000000000>
+      "device-id" = <6a160000>
+      "IOPCIResourced" = Yes
+      "vendor-id" = <22100000>
+      "pcidebug" = "0:24:0"
+      "class-code" = <00000600>
+      "IOPCIExpressLinkCapabilities" = 0
+      "name" = <"pci1022,166a">
++-o pci1022,166b@18,1  <class IOPCIDevice, id 0x1000001f9, registered, matched, active, busy 0 (0 ms), retain 9>
+      "IOName" = "pci1022,166b"
+      "reg" = <00c1000000000000000000000000000000000000>
+      "device-id" = <6b160000>
+      "IOPCIResourced" = Yes
+      "vendor-id" = <22100000>
+      "pcidebug" = "0:24:1"
+      "class-code" = <00000600>
+      "IOPCIExpressLinkCapabilities" = 0
+      "name" = <"pci1022,166b">
++-o pci1022,166c@18,2  <class IOPCIDevice, id 0x1000001fa, registered, matched, active, busy 0 (0 ms), retain 9>
+      "IOName" = "pci1022,166c"
+      "reg" = <00c2000000000000000000000000000000000000>
+      "device-id" = <6c160000>
+      "IOPCIResourced" = Yes
+      "vendor-id" = <22100000>
+      "pcidebug" = "0:24:2"
+      "class-code" = <00000600>
+      "IOPCIExpressLinkCapabilities" = 0
+      "name" = <"pci1022,166c">
++-o pci1022,166d@18,3  <class IOPCIDevice, id 0x1000001fb, registered, matched, active, busy 0 (0 ms), retain 9>
+      "IOName" = "pci1022,166d"
+      "reg" = <00c3000000000000000000000000000000000000>
+      "device-id" = <6d160000>
+      "IOPCIResourced" = Yes
+      "vendor-id" = <22100000>
+      "pcidebug" = "0:24:3"
+      "class-code" = <00000600>
+      "IOPCIExpressLinkCapabilities" = 0
+      "name" = <"pci1022,166d">
++-o pci1022,166e@18,4  <class IOPCIDevice, id 0x1000001fc, registered, matched, active, busy 0 (0 ms), retain 9>
+      "IOName" = "pci1022,166e"
+      "reg" = <00c4000000000000000000000000000000000000>
+      "device-id" = <6e160000>
+      "IOPCIResourced" = Yes
+      "vendor-id" = <22100000>
+      "pcidebug" = "0:24:4"
+      "class-code" = <00000600>
+      "IOPCIExpressLinkCapabilities" = 0
+      "name" = <"pci1022,166e">
++-o pci1022,166f@18,5  <class IOPCIDevice, id 0x1000001fd, registered, matched, active, busy 0 (0 ms), retain 9>
+      "IOName" = "pci1022,166f"
+      "reg" = <00c5000000000000000000000000000000000000>
+      "device-id" = <6f160000>
+      "IOPCIResourced" = Yes
+      "vendor-id" = <22100000>
+      "pcidebug" = "0:24:5"
+      "class-code" = <00000600>
+      "IOPCIExpressLinkCapabilities" = 0
+      "name" = <"pci1022,166f">
++-o pci1022,1670@18,6  <class IOPCIDevice, id 0x1000001fe, registered, matched, active, busy 0 (0 ms), retain 9>
+      "IOName" = "pci1022,1670"
+      "reg" = <00c6000000000000000000000000000000000000>
+      "device-id" = <70160000>
+      "IOPCIResourced" = Yes
+      "vendor-id" = <22100000>
+      "pcidebug" = "0:24:6"
+      "class-code" = <00000600>
+      "IOPCIExpressLinkCapabilities" = 0
+      "name" = <"pci1022,1670">
++-o pci1022,1671@18,7  <class IOPCIDevice, id 0x1000001ff, registered, matched, active, busy 0 (5 ms), retain 9>
+      "IOName" = "pci1022,1671"
+      "reg" = <00c7000000000000000000000000000000000000>
+      "device-id" = <71160000>
+      "IOPCIResourced" = Yes
+      "vendor-id" = <22100000>
+      "pcidebug" = "0:24:7"
+      "class-code" = <00000600>
+      "IOPCIExpressLinkCapabilities" = 0
+      "name" = <"pci1022,1671">

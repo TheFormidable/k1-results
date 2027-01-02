@@ -1,0 +1,49 @@
+$ sh -c b=$(command -v anathema-bootlog || ls /usr/local/sbin/anathema-bootlog /usr/local/bin/anathema-bootlog /Library/Anathema/anathema-bootlog 2>/dev/null | head -1); echo "bootlog: ${b:-no está}"; diskutil list; p=$(diskutil list | awk "/anathema|Anathema|bootlog/ {print \$NF}" | head -1); echo "partición: ${p:-ninguna con ese nombre}"; if [ -n "$b" ] && [ -n "$p" ]; then sudo -n "$b" recover-disk "/dev/r$p" | tail -c 400000; fi
+bootlog: no está
+/dev/disk0 (external, physical):
+   #:                       TYPE NAME                    SIZE       IDENTIFIER
+   0:      GUID_partition_scheme                        *2.0 TB     disk0
+   1:                        EFI NO NAME                 104.9 MB   disk0s1
+   2:         Microsoft Reserved                         16.8 MB    disk0s2
+   3:       Microsoft Basic Data WinterOS                1.9 TB     disk0s3
+   4:           Linux Filesystem                         65.0 GB    disk0s5
+   5:           Windows Recovery                         863.0 MB   disk0s4
+
+/dev/disk1 (external, physical):
+   #:                       TYPE NAME                    SIZE       IDENTIFIER
+   0:      GUID_partition_scheme                        *2.0 TB     disk1
+   1:                        EFI EFI                     209.7 MB   disk1s1
+   2:                 Apple_APFS Container disk2         2.0 TB     disk1s2
+
+/dev/disk2 (synthesized):
+   #:                       TYPE NAME                    SIZE       IDENTIFIER
+   0:      APFS Container Scheme -                      +2.0 TB     disk2
+                                 Physical Store disk1s2
+   1:                APFS Volume os - Datos              601.0 GB   disk2s1
+   2:                APFS Volume Preboot                 3.2 GB     disk2s2
+   3:                APFS Volume Recovery                1.5 GB     disk2s3
+   4:                APFS Volume os                      12.6 GB    disk2s4
+   5:                APFS Volume VM                      1.1 MB     disk2s6
+
+/dev/disk3 (external, physical):
+   #:                       TYPE NAME                    SIZE       IDENTIFIER
+   0:      GUID_partition_scheme                        *1.0 TB     disk3
+   1:                        EFI EFI                     536.9 MB   disk3s1
+   2:                 Apple_APFS Container disk4         274.9 GB   disk3s2
+                    (free space)                         724.8 GB   -
+
+/dev/disk4 (synthesized):
+   #:                       TYPE NAME                    SIZE       IDENTIFIER
+   0:      APFS Container Scheme -                      +274.9 GB   disk4
+                                 Physical Store disk3s2
+   1:                APFS Volume M27                     31.1 GB    disk4s1
+   2:                APFS Volume Preboot                 20.5 KB    disk4s2
+   3:                APFS Volume VM                      20.5 KB    disk4s3
+   4:                APFS Volume AnxData                 917.5 KB   disk4s4
+
+/dev/disk5 (disk image):
+   #:                       TYPE NAME                    SIZE       IDENTIFIER
+   0:      GUID_partition_scheme                        +1.8 GB     disk5
+   1:                  Apple_HFS Claude                  1.7 GB     disk5s1
+
+partición: ninguna con ese nombre

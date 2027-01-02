@@ -1,0 +1,371 @@
+$ sh -c for c in IOAccelerator IOAcceleratorES IOAccelDevice2 IOGraphicsAccelerator2 IOFramebuffer IODisplay IODisplayConnect AppleGraphicsDeviceControl IOMobileFramebuffer IOPresentment IOSurfaceRoot IOGPU; do echo "===== $c"; ioreg -l -w0 -r -c $c 2>&1 | head -1500; done
+===== IOAccelerator
+===== IOAcceleratorES
+===== IOAccelDevice2
+===== IOGraphicsAccelerator2
+===== IOFramebuffer
++-o .Display_boot  <class IONDRVFramebuffer, id 0x1000002e7, registered, matched, active, busy 0 (0 ms), retain 17>
+  | {
+  |   "IOClass" = "IONDRVFramebuffer"
+  |   "IOFBConfig" = {"IOFB0Hz"=Yes,"IOFBModes"=({"ID"=100,"DM"=<800700003804000000000000000000000b00000000000000000000000000000000000000>,"DF"=3}),"dims"=<ffffffffffffffff0000000000000000>}
+  |   "IOPMStrictTreeOrder" = Yes
+  |   "IOMatchedAtBoot" = Yes
+  |   "IOFBGammaWidth" = 8
+  |   "IOPowerManagement" = {"ChildrenPowerState"=2,"MaxPowerState"=2,"CurrentPowerState"=2,"CapabilityFlags"=32784,"ChildProxyPowerState"=2,"DriverPowerState"=1}
+  |   "IOProviderClass" = "IOPCIDevice"
+  |   "IOFramebufferOpenGLIndex" = 0
+  |   "IOFBWaitCursorFrames" = 29
+  |   "IOProbeScore" = 20000
+  |   "IOFBUIScale" = <00000000>
+  |   "IOFBTransform" = 0
+  |   "IONameMatch" = "display"
+  |   "graphic-options" = 0
+  |   "IOFBMemorySize" = 8847360
+  |   "CFBundleIdentifierKernel" = "com.apple.iokit.IONDRVSupport"
+  |   "IOFBGammaHeaderSize" = 12
+  |   "IOMatchCategory" = "IOFramebuffer"
+  |   "CFBundleIdentifier" = "com.apple.iokit.IONDRVSupport"
+  |   "IONameMatched" = "display"
+  |   "IODisplayParameters" = "IOFramebufferParameterHandler is not serializable"
+  |   "IONDRVFramebufferGeneration" = <0100000001000000>
+  |   "IOGeneralInterest" = "IOCommand is not serializable"
+  |   "IOFBWaitCursorPeriod" = 33333333
+  |   "IOFBProbeOptions" = 1
+  |   "IOFBGammaCount" = 256
+  | }
+  | 
+  +-o display0  <class IODisplayConnect, id 0x1000003c2, registered, matched, active, busy 0 (0 ms), retain 6>
+  | | {
+  | | }
+  | | 
+  | +-o AppleDisplay  <class AppleDisplay, id 0x1000003c4, registered, matched, active, busy 0 (0 ms), retain 7>
+  |     {
+  |       "IOClass" = "AppleDisplay"
+  |       "CFBundleIdentifier" = "com.apple.iokit.IOGraphicsFamily"
+  |       "IOProviderClass" = "IODisplayConnect"
+  |       "DisplayProductID" = 1815
+  |       "IODisplayPrefsKeyOld" = "IOService:/AnathemaPlatform/PCI0@0/AnathemaPCIRoot/pci-bridge@1,1/IOPP/display@0/.Display_boot/display0/AppleDisplay-756e6b6e-717"
+  |       "IODisplayPrefsKey" = "IOService:/AnathemaPlatform/PCI0@0/AnathemaPCIRoot/pci-bridge@1,1/IOPP/display@0-756e6b6e-717-0"
+  |       "IOPowerManagement" = {"CapabilityFlags"=49152,"MaxPowerState"=3,"CurrentPowerState"=3}
+  |       "IOProbeScore" = 2000
+  |       "IOMatchedAtBoot" = Yes
+  |       "IODisplayParameters" = {"bgsc"={"min"=0,"max"=65536,"value"=65536},"rgsc"={"min"=0,"max"=65536,"value"=65536},"vblm"={"min"=0,"max"=196608,"value"=65536},"ownr"=4294968039,"ggsc"={"min"=0,"max"=65536,"value"=65536}}
+  |       "IOMatchCategory" = "IODefaultMatchCategory"
+  |       "IODisplayConnectFlags" = <00000000>
+  |       "CFBundleIdentifierKernel" = "com.apple.iokit.IOGraphicsFamily"
+  |       "DisplayVendorID" = 1970170734
+  |       "DisplaySerialNumber" = 0
+  |     }
+  |     
+  +-o IOFramebufferUserClient  <class IOFramebufferUserClient, id 0x1000003c6, !registered, !matched, active, busy 0, retain 5>
+  |   {
+  |     "IOUserClientCreator" = "pid 190, WindowServer"
+  |     "IOUserClientDefaultLocking" = Yes
+  |   }
+  |   
+  +-o IOFramebufferSharedUserClient  <class IOFramebufferSharedUserClient, id 0x1000004a9, !registered, !matched, active, busy 0, retain 5>
+      {
+        "IOUserClientDefaultLocking" = Yes
+        "IOUserClientSharedInstance" = Yes
+        "IOUserClientCreator" = "pid 1730, Claude Helper"
+      }
+      
+
+===== IODisplay
++-o AppleDisplay  <class AppleDisplay, id 0x1000003c4, registered, matched, active, busy 0 (0 ms), retain 7>
+    {
+      "IOClass" = "AppleDisplay"
+      "CFBundleIdentifier" = "com.apple.iokit.IOGraphicsFamily"
+      "IOProviderClass" = "IODisplayConnect"
+      "DisplayProductID" = 1815
+      "IODisplayPrefsKeyOld" = "IOService:/AnathemaPlatform/PCI0@0/AnathemaPCIRoot/pci-bridge@1,1/IOPP/display@0/.Display_boot/display0/AppleDisplay-756e6b6e-717"
+      "IODisplayPrefsKey" = "IOService:/AnathemaPlatform/PCI0@0/AnathemaPCIRoot/pci-bridge@1,1/IOPP/display@0-756e6b6e-717-0"
+      "IOPowerManagement" = {"CapabilityFlags"=49152,"MaxPowerState"=3,"CurrentPowerState"=3}
+      "IOProbeScore" = 2000
+      "IOMatchedAtBoot" = Yes
+      "IODisplayParameters" = {"bgsc"={"min"=0,"max"=65536,"value"=65536},"rgsc"={"min"=0,"max"=65536,"value"=65536},"vblm"={"min"=0,"max"=196608,"value"=65536},"ownr"=4294968039,"ggsc"={"min"=0,"max"=65536,"value"=65536}}
+      "IOMatchCategory" = "IODefaultMatchCategory"
+      "IODisplayConnectFlags" = <00000000>
+      "CFBundleIdentifierKernel" = "com.apple.iokit.IOGraphicsFamily"
+      "DisplayVendorID" = 1970170734
+      "DisplaySerialNumber" = 0
+    }
+    
+
+===== IODisplayConnect
++-o display0  <class IODisplayConnect, id 0x1000003c2, registered, matched, active, busy 0 (0 ms), retain 6>
+  | {
+  | }
+  | 
+  +-o AppleDisplay  <class AppleDisplay, id 0x1000003c4, registered, matched, active, busy 0 (0 ms), retain 7>
+      {
+        "IOClass" = "AppleDisplay"
+        "CFBundleIdentifier" = "com.apple.iokit.IOGraphicsFamily"
+        "IOProviderClass" = "IODisplayConnect"
+        "DisplayProductID" = 1815
+        "IODisplayPrefsKeyOld" = "IOService:/AnathemaPlatform/PCI0@0/AnathemaPCIRoot/pci-bridge@1,1/IOPP/display@0/.Display_boot/display0/AppleDisplay-756e6b6e-717"
+        "IODisplayPrefsKey" = "IOService:/AnathemaPlatform/PCI0@0/AnathemaPCIRoot/pci-bridge@1,1/IOPP/display@0-756e6b6e-717-0"
+        "IOPowerManagement" = {"CapabilityFlags"=49152,"MaxPowerState"=3,"CurrentPowerState"=3}
+        "IOProbeScore" = 2000
+        "IOMatchedAtBoot" = Yes
+        "IODisplayParameters" = {"bgsc"={"min"=0,"max"=65536,"value"=65536},"rgsc"={"min"=0,"max"=65536,"value"=65536},"vblm"={"min"=0,"max"=196608,"value"=65536},"ownr"=4294968039,"ggsc"={"min"=0,"max"=65536,"value"=65536}}
+        "IOMatchCategory" = "IODefaultMatchCategory"
+        "IODisplayConnectFlags" = <00000000>
+        "CFBundleIdentifierKernel" = "com.apple.iokit.IOGraphicsFamily"
+        "DisplayVendorID" = 1970170734
+        "DisplaySerialNumber" = 0
+      }
+      
+
+===== AppleGraphicsDeviceControl
++-o AppleGPUWrangler  <class AppleGPUWrangler, id 0x100000121, registered, matched, active, busy 0 (0 ms), retain 9>
+  | {
+  |   "IOClass" = "AppleGPUWrangler"
+  |   "CFBundleIdentifier" = "com.apple.AppleGPUWrangler"
+  |   "IOProviderClass" = "IOResources"
+  |   "stats" = <0100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000>
+  |   "IOUserClientClass" = "AppleGPUWranglerClient"
+  |   "IOProbeScore" = 100
+  |   "IOResourceMatch" = "IOKit"
+  |   "Config" = {"default"=({"InitFlags"=7,"default"=Yes})}
+  |   "IOMatchCategory" = "AppleGPUWrangler"
+  |   "IOMatchedAtBoot" = Yes
+  |   "diagnose" = <0000000000000000>
+  |   "IOGeneralInterest" = "IOCommand is not serializable"
+  |   "NeedsPolicyDriver" = No
+  |   "PlatformSupportsExternalGPUs" = <00>
+  |   "CFBundleIdentifierKernel" = "com.apple.AppleGPUWrangler"
+  |   "debug-gpus" = ({"id"=24142,"acc"=0,"fbs"=(4294968039),"gpuc"=0,"pci"=4294967808,"agdp"=0,"tsa"=1472743508,"tgp"=1472771,"cc"=2,"tgd"=995835,"flags"=2986344480,"tds"=0})
+  | }
+  | 
+  +-o AppleGraphicsDeviceControlPlugin  <class AppleGraphicsDeviceControlPlugin, id 0x10000012e, registered, matched, active, busy 0 (0 ms), retain 5>
+  |   {
+  |   }
+  |   
+  +-o AppleGPUWranglerClient  <class AppleGPUWranglerClient, id 0x1000003c1, !registered, !matched, active, busy 0, retain 5>
+  |   {
+  |     "IOUserClientCreator" = "pid 190, WindowServer"
+  |     "IOUserClientDefaultLocking" = Yes
+  |   }
+  |   
+  +-o AppleGPUWranglerClient  <class AppleGPUWranglerClient, id 0x1000003ca, !registered, !matched, active, busy 0, retain 5>
+  |   {
+  |     "IOUserClientCreator" = "pid 190, WindowServer"
+  |     "IOUserClientDefaultLocking" = Yes
+  |   }
+  |   
+  +-o AppleGPUWranglerClient  <class AppleGPUWranglerClient, id 0x10000044b, !registered, !matched, active, busy 0, retain 5>
+      {
+        "IOUserClientCreator" = "pid 562, SafeEjectGPUServ"
+        "IOUserClientDefaultLocking" = Yes
+      }
+      
+
+===== IOMobileFramebuffer
+===== IOPresentment
+===== IOSurfaceRoot
++-o IOSurfaceRoot  <class IOSurfaceRoot, id 0x1000001e9, registered, matched, active, busy 0 (4 ms), retain 68>
+  | {
+  |   "IOProbeScore" = 0
+  |   "CFBundleIdentifier" = "com.apple.iokit.IOSurface"
+  |   "IOMatchCategory" = "IOSurfaceRoot"
+  |   "IOClass" = "IOSurfaceRoot"
+  |   "IOProviderClass" = "IOResources"
+  |   "CFBundleIdentifierKernel" = "com.apple.iokit.IOSurface"
+  |   "IOMatchedAtBoot" = Yes
+  |   "IOResourceMatch" = "IOBSD"
+  | }
+  | 
+  +-o IOSurfaceRootUserClient  <class IOSurfaceRootUserClient, id 0x1000003ce, !registered, !matched, active, busy 0, retain 5>
+  |   {
+  |     "IOUserClientDefaultLocking" = No
+  |     "IOUserClientCreator" = "pid 190, WindowServer"
+  |     "IOUserClientDefaultLockingSingleThreadExternalMethod" = No
+  |     "IOUserClientEntitlements" = No
+  |     "IOUserClientDefaultLockingSetProperties" = Yes
+  |   }
+  |   
+  +-o IOSurfaceRootUserClient  <class IOSurfaceRootUserClient, id 0x10000041c, !registered, !matched, active, busy 0, retain 5>
+  |   {
+  |     "IOUserClientEntitlements" = No
+  |     "IOUserClientDefaultLockingSetProperties" = Yes
+  |     "IOUserClientDefaultLockingSingleThreadExternalMethod" = No
+  |     "IOUserClientCreator" = "pid 197, loginwindow"
+  |     "IOUserClientDefaultLocking" = No
+  |     "gpu-policies" = {"GPUSelectionPolicy"="avoidRemovable"}
+  |     "gpu-policies-info" = {"GPUSelectionPolicy"="bundle"}
+  |   }
+  |   
+  +-o IOSurfaceRootUserClient  <class IOSurfaceRootUserClient, id 0x100000451, !registered, !matched, active, busy 0, retain 5>
+  |   {
+  |     "IOUserClientDefaultLocking" = No
+  |     "IOUserClientCreator" = "pid 562, SafeEjectGPUServ"
+  |     "IOUserClientDefaultLockingSingleThreadExternalMethod" = No
+  |     "IOUserClientEntitlements" = No
+  |     "IOUserClientDefaultLockingSetProperties" = Yes
+  |   }
+  |   
+  +-o IOSurfaceRootUserClient  <class IOSurfaceRootUserClient, id 0x100000479, !registered, !matched, active, busy 0, retain 5>
+  |   {
+  |     "IOUserClientDefaultLocking" = No
+  |     "IOUserClientCreator" = "pid 546, Finder"
+  |     "IOUserClientDefaultLockingSingleThreadExternalMethod" = No
+  |     "IOUserClientEntitlements" = No
+  |     "IOUserClientDefaultLockingSetProperties" = Yes
+  |   }
+  |   
+  +-o IOSurfaceRootUserClient  <class IOSurfaceRootUserClient, id 0x100000488, !registered, !matched, active, busy 0, retain 5>
+  |   {
+  |     "IOUserClientDefaultLocking" = No
+  |     "IOUserClientCreator" = "pid 624, TextInputMenuAge"
+  |     "IOUserClientDefaultLockingSingleThreadExternalMethod" = No
+  |     "IOUserClientEntitlements" = No
+  |     "IOUserClientDefaultLockingSetProperties" = Yes
+  |   }
+  |   
+  +-o IOSurfaceRootUserClient  <class IOSurfaceRootUserClient, id 0x100000496, !registered, !matched, active, busy 0, retain 5>
+  |   {
+  |     "IOUserClientDefaultLocking" = No
+  |     "IOUserClientCreator" = "pid 622, Siri AI"
+  |     "IOUserClientDefaultLockingSingleThreadExternalMethod" = No
+  |     "IOUserClientEntitlements" = No
+  |     "IOUserClientDefaultLockingSetProperties" = Yes
+  |   }
+  |   
+  +-o IOSurfaceRootUserClient  <class IOSurfaceRootUserClient, id 0x10000049b, !registered, !matched, active, busy 0, retain 5>
+  |   {
+  |     "IOUserClientDefaultLocking" = No
+  |     "IOUserClientCreator" = "pid 506, MenuBarAgent"
+  |     "IOUserClientDefaultLockingSingleThreadExternalMethod" = No
+  |     "IOUserClientEntitlements" = No
+  |     "IOUserClientDefaultLockingSetProperties" = Yes
+  |   }
+  |   
+  +-o IOSurfaceRootUserClient  <class IOSurfaceRootUserClient, id 0x10000049d, !registered, !matched, active, busy 0, retain 5>
+  |   {
+  |     "IOUserClientDefaultLocking" = No
+  |     "IOUserClientCreator" = "pid 614, NotificationCent"
+  |     "IOUserClientDefaultLockingSingleThreadExternalMethod" = No
+  |     "IOUserClientEntitlements" = No
+  |     "IOUserClientDefaultLockingSetProperties" = Yes
+  |   }
+  |   
+  +-o IOSurfaceRootUserClient  <class IOSurfaceRootUserClient, id 0x1000004a5, !registered, !matched, active, busy 0, retain 5>
+  |   {
+  |     "IOUserClientDefaultLocking" = No
+  |     "IOUserClientCreator" = "pid 577, iconservicesagen"
+  |     "IOUserClientDefaultLockingSingleThreadExternalMethod" = No
+  |     "IOUserClientEntitlements" = No
+  |     "IOUserClientDefaultLockingSetProperties" = Yes
+  |   }
+  |   
+  +-o IOSurfaceRootUserClient  <class IOSurfaceRootUserClient, id 0x1000004ac, !registered, !matched, active, busy 0, retain 5>
+  |   {
+  |     "IOUserClientDefaultLocking" = No
+  |     "IOUserClientCreator" = "pid 688, CursorUIViewServ"
+  |     "IOUserClientDefaultLockingSingleThreadExternalMethod" = No
+  |     "IOUserClientEntitlements" = No
+  |     "IOUserClientDefaultLockingSetProperties" = Yes
+  |   }
+  |   
+  +-o IOSurfaceRootUserClient  <class IOSurfaceRootUserClient, id 0x1000004b1, !registered, !matched, active, busy 0, retain 5>
+  |   {
+  |     "IOUserClientDefaultLocking" = No
+  |     "IOUserClientCreator" = "pid 674, TextInputSwitche"
+  |     "IOUserClientDefaultLockingSingleThreadExternalMethod" = No
+  |     "IOUserClientEntitlements" = No
+  |     "IOUserClientDefaultLockingSetProperties" = Yes
+  |   }
+  |   
+  +-o IOSurfaceRootUserClient  <class IOSurfaceRootUserClient, id 0x1000004b3, !registered, !matched, active, busy 0, retain 5>
+  |   {
+  |     "IOUserClientDefaultLocking" = No
+  |     "IOUserClientCreator" = "pid 711, avconferenced"
+  |     "IOUserClientDefaultLockingSingleThreadExternalMethod" = No
+  |     "IOUserClientEntitlements" = No
+  |     "IOUserClientDefaultLockingSetProperties" = Yes
+  |   }
+  |   
+  +-o IOSurfaceRootUserClient  <class IOSurfaceRootUserClient, id 0x1000004c1, !registered, !matched, active, busy 0, retain 5>
+  |   {
+  |     "IOUserClientDefaultLocking" = No
+  |     "IOUserClientCreator" = "pid 765, WallpaperLegacyE"
+  |     "IOUserClientDefaultLockingSingleThreadExternalMethod" = No
+  |     "IOUserClientEntitlements" = No
+  |     "IOUserClientDefaultLockingSetProperties" = Yes
+  |   }
+  |   
+  +-o IOSurfaceRootUserClient  <class IOSurfaceRootUserClient, id 0x1000004c5, !registered, !matched, active, busy 0, retain 5>
+  |   {
+  |     "IOUserClientDefaultLocking" = No
+  |     "IOUserClientCreator" = "pid 541, ControlCenter"
+  |     "IOUserClientDefaultLockingSingleThreadExternalMethod" = No
+  |     "IOUserClientEntitlements" = No
+  |     "IOUserClientDefaultLockingSetProperties" = Yes
+  |   }
+  |   
+  +-o IOSurfaceRootUserClient  <class IOSurfaceRootUserClient, id 0x1000004f2, !registered, !matched, active, busy 0, retain 5>
+  |   {
+  |     "IOUserClientDefaultLocking" = No
+  |     "IOUserClientCreator" = "pid 585, visualintelligen"
+  |     "IOUserClientDefaultLockingSingleThreadExternalMethod" = No
+  |     "IOUserClientEntitlements" = No
+  |     "IOUserClientDefaultLockingSetProperties" = Yes
+  |   }
+  |   
+  +-o IOSurfaceRootUserClient  <class IOSurfaceRootUserClient, id 0x100000502, !registered, !matched, active, busy 0, retain 5>
+  |   {
+  |     "IOUserClientDefaultLocking" = No
+  |     "IOUserClientCreator" = "pid 685, duetexpertd"
+  |     "IOUserClientDefaultLockingSingleThreadExternalMethod" = No
+  |     "IOUserClientEntitlements" = No
+  |     "IOUserClientDefaultLockingSetProperties" = Yes
+  |   }
+  |   
+  +-o IOSurfaceRootUserClient  <class IOSurfaceRootUserClient, id 0x10000053c, !registered, !matched, active, busy 0, retain 5>
+  |   {
+  |     "IOUserClientDefaultLocking" = No
+  |     "IOUserClientCreator" = "pid 470, CoreServicesUIAg"
+  |     "IOUserClientDefaultLockingSingleThreadExternalMethod" = No
+  |     "IOUserClientEntitlements" = No
+  |     "IOUserClientDefaultLockingSetProperties" = Yes
+  |   }
+  |   
+  +-o IOSurfaceRootUserClient  <class IOSurfaceRootUserClient, id 0x10000056c, !registered, !matched, active, busy 0, retain 5>
+  |   {
+  |     "IOUserClientDefaultLocking" = No
+  |     "IOUserClientCreator" = "pid 1650, DockHelper"
+  |     "IOUserClientDefaultLockingSingleThreadExternalMethod" = No
+  |     "IOUserClientEntitlements" = No
+  |     "IOUserClientDefaultLockingSetProperties" = Yes
+  |   }
+  |   
+  +-o IOSurfaceRootUserClient  <class IOSurfaceRootUserClient, id 0x10000056e, !registered, !matched, active, busy 0, retain 5>
+  |   {
+  |     "IOUserClientDefaultLocking" = No
+  |     "IOUserClientCreator" = "pid 1671, Terminal"
+  |     "IOUserClientDefaultLockingSingleThreadExternalMethod" = No
+  |     "IOUserClientEntitlements" = No
+  |     "IOUserClientDefaultLockingSetProperties" = Yes
+  |   }
+  |   
+  +-o IOSurfaceRootUserClient  <class IOSurfaceRootUserClient, id 0x100000575, !registered, !matched, active, busy 0, retain 5>
+  |   {
+  |     "IOUserClientDefaultLocking" = No
+  |     "IOUserClientCreator" = "pid 1700, Claude"
+  |     "IOUserClientDefaultLockingSingleThreadExternalMethod" = No
+  |     "IOUserClientEntitlements" = No
+  |     "IOUserClientDefaultLockingSetProperties" = Yes
+  |   }
+  |   
+  +-o IOSurfaceRootUserClient  <class IOSurfaceRootUserClient, id 0x10000057a, !registered, !matched, active, busy 0, retain 5>
+      {
+        "IOUserClientDefaultLocking" = No
+        "IOUserClientCreator" = "pid 1730, Claude Helper"
+        "IOUserClientDefaultLockingSingleThreadExternalMethod" = No
+        "IOUserClientEntitlements" = No
+        "IOUserClientDefaultLockingSetProperties" = Yes
+      }
+      
+
+===== IOGPU
