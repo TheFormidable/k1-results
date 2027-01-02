@@ -1,0 +1,100 @@
+# base eb9b430e6fdd057514453421e4b72dd4282a8de3
+diff --git a/metal/shader/nvg_shader.c b/metal/shader/nvg_shader.c
+index 7ca7050db..8ae280c46 100644
+--- a/metal/shader/nvg_shader.c
++++ b/metal/shader/nvg_shader.c
+@@ -448,6 +448,7 @@ static int stage_nvuc(struct nvg_shader *s, const struct nvg_shader_fn *fn, int
+     uint8_t key[32];
+     struct nvg_shader_scope *sc = scope_top;
+     if (s->cache || sc) stage_key(s, stage, gstage, &gs, n, a, fn->air, fn->air_len, key);
++    for (const char *p = getenv("NVG_BIS"); (s->cache || sc) && p && *p; p++) key[(size_t)(p - getenv("NVG_BIS")) % 32] ^= (uint8_t)*p;   /* COPIA DE PRUEBA: cache por variante */
+     struct nvg_sc_entry e;
+     int found = 0;
+     for (unsigned i = 0; sc && i < sc->n_archives && !found; i++) found = nvg_shader_cache_get(sc->archives[i], key, &e) == NVG_SC_OK;
+diff --git a/shader/nvvm_graphics/air2nvvm/air2nvvm.cpp b/shader/nvvm_graphics/air2nvvm/air2nvvm.cpp
+index edc6843c2..2f4e3e7ff 100644
+--- a/shader/nvvm_graphics/air2nvvm/air2nvvm.cpp
++++ b/shader/nvvm_graphics/air2nvvm/air2nvvm.cpp
+@@ -4412,7 +4412,7 @@ static std::string build(const Ctx &X, const std::string &bc, const Opts &o) {
+     if (section(y, s, a, z)) y.replace(a, z - a, text); else y += text;
+   }
+   // level 2 is the driver's; --opt overrides it (nvg_shader.c's retry without optimization depends on that)
+-  const std::string level = "NVVM_OPT_LEVEL_" + (o.opt.empty() ? std::string("2") : o.opt);
++  const std::string level = "NVVM_OPT_LEVEL_" + (getenv("NVG_BIS_OPT") ? std::string(getenv("NVG_BIS_OPT")) : o.opt.empty() ? std::string("2") : o.opt);
+   for (auto kv : {std::make_pair("glvOptLevel", level.c_str()), std::make_pair("glvDebugInfoLevel", "NVVM_DEBUG_INFO_NONE")}) {
+     size_t vs, ve, c;
+     if (fieldAt(y, kv.first, vs, ve, c)) y.replace(c + 1, ve - c - 1, std::string(" ") + kv.second);
+@@ -6218,6 +6218,73 @@ static int run(int argc, const char *const *argv, Io *io) {
+         }
+       }
+ 
++    // COPIA DE PRUEBA (biseccion), no subir
++    if (const char *bis = getenv("NVG_BIS"); bis && X.stage == "kernel") {
++      std::string v = std::string(",") + bis + ",";
++      auto on = [&](const char *k) { return v.find(std::string(",") + k + ",") != std::string::npos; };
++      unsigned nfma = 0, nvol = 0, nun = 0;
++      for (Function &f : M) {
++        if (f.isDeclaration()) continue;
++        if (on("nofma") || on("nocontract") || on("nofast")) for (auto a : {"unsafe-fp-math", "approx-func-fp-math"}) f.removeFnAttr(a);
++        std::vector<Instruction *> ins;
++        for (BasicBlock &bb : f) for (Instruction &I : bb) ins.push_back(&I);
++        for (Instruction *I : ins) {
++          if (isa<FPMathOperator>(I)) {
++            FastMathFlags fl = I->getFastMathFlags();
++            if (on("nofast")) fl.clear(); else if (on("nocontract") || on("nofma")) fl.setAllowContract(false);
++            if (on("nofast") || on("nocontract") || on("nofma")) I->copyFastMathFlags(FastMathFlags()), I->setFastMathFlags(fl);
++          }
++          if (on("nofma")) if (auto *c = dyn_cast<IntrinsicInst>(I)) if (c->getIntrinsicID() == Intrinsic::fma || c->getIntrinsicID() == Intrinsic::fmuladd) {
++            IRBuilder<> b(c);
++            Value *m = b.CreateFMul(c->getArgOperand(0), c->getArgOperand(1));
++            c->replaceAllUsesWith(b.CreateFAdd(m, c->getArgOperand(2))); c->eraseFromParent(); nfma++; continue;
++          }
++          Value *ptr = nullptr;
++          if (auto *l = dyn_cast<LoadInst>(I)) ptr = l->getPointerOperand(); else if (auto *st = dyn_cast<StoreInst>(I)) ptr = st->getPointerOperand();
++          if (ptr && ((on("volpriv") && isa<AllocaInst>(getUnderlyingObject(ptr, 0))) || (on("volshared") && ptr->getType()->getPointerAddressSpace() == 3))) {
++            if (auto *l = dyn_cast<LoadInst>(I)) l->setVolatile(true); else cast<StoreInst>(I)->setVolatile(true);
++            nvol++;
++          }
++        }
++        {
++          std::vector<Instruction *> all;
++          for (BasicBlock &bb : f) for (Instruction &I : bb) all.push_back(&I);
++          for (Instruction *I : all) {
++            Value *ptr = nullptr;
++            if (auto *l = dyn_cast<LoadInst>(I)) ptr = l->getPointerOperand(); else if (auto *st = dyn_cast<StoreInst>(I)) ptr = st->getPointerOperand();
++            if (ptr) if (auto *al = dyn_cast<AllocaInst>(getUnderlyingObject(ptr, 0))) {
++              uint64_t n = M.getDataLayout().getTypeAllocSize(al->getAllocatedType());
++              bool nested = al->getAllocatedType()->isArrayTy() && al->getAllocatedType()->getArrayElementType()->isArrayTy();
++              if ((on("volacc") && n == 32) || (on("volq") && n == 64 && nested) || (on("volxs") && n == 64 && !nested) || (on("volsc") && n == 8)) {
++                if (auto *l = dyn_cast<LoadInst>(I)) l->setVolatile(true); else cast<StoreInst>(I)->setVolatile(true);
++                nvol++;
++              }
++            }
++            if (on("notbaa")) for (unsigned k : {(unsigned)LLVMContext::MD_tbaa, (unsigned)LLVMContext::MD_alias_scope, (unsigned)LLVMContext::MD_noalias}) I->setMetadata(k, nullptr);
++          }
++          for (Instruction *I : all) if (auto *c = dyn_cast<IntrinsicInst>(I)) {
++            if (on("nolife") && c->isLifetimeStartOrEnd()) { c->eraseFromParent(); nun++; continue; }
++          }
++          if (on("volexit")) {   // cada resultado de fma que sale del bucle pasa por un hueco volatile
++            std::vector<IntrinsicInst *> fm;
++            for (BasicBlock &bb : f) for (Instruction &I : bb) if (auto *c = dyn_cast<IntrinsicInst>(&I)) if (c->getIntrinsicID() == Intrinsic::fma) fm.push_back(c);
++            for (IntrinsicInst *c : fm) {
++              std::vector<Use *> out; for (Use &u : c->uses()) if (cast<Instruction>(u.getUser())->getParent() != c->getParent()) out.push_back(&u);
++              if (out.empty()) continue;
++              IRBuilder<> eb(&*f.getEntryBlock().getFirstInsertionPt()); AllocaInst *slot = eb.CreateAlloca(c->getType());
++              IRBuilder<>(c->getNextNode()).CreateStore(c, slot, true);
++              for (Use *u : out) { auto *ui = cast<Instruction>(u->getUser()); u->set(IRBuilder<>(ui).CreateLoad(c->getType(), slot, true)); nfma++; }
++            }
++          }
++        }
++        if (on("nounroll")) {
++          DominatorTree dt(f); LoopInfo li(dt);
++          for (Loop *l : li.getLoopsInPreorder()) { l->setLoopAlreadyUnrolled(); nun++; }
++        }
++      }
++      fprintf(stderr, "BIS %s: fma=%u volatile=%u loops=%u\n", bis, nfma, nvol, nun);
++    }
++
+     std::string verr; raw_string_ostream vos(verr);
+     if (verifyModule(M, &vos)) fail("legalization", "verifier: " + vos.str().substr(0, 400));
+ 

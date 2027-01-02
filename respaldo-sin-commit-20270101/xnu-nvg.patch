@@ -1,0 +1,76 @@
+# base 11f8d8e5e98a49e6d20d01c9fc5d8f90e1757294
+diff --git a/metal/video/gpu/vthw.m b/metal/video/gpu/vthw.m
+index 262d4d232..d1917811d 100644
+--- a/metal/video/gpu/vthw.m
++++ b/metal/video/gpu/vthw.m
+@@ -59,6 +59,17 @@ static CMVideoFormatDescriptionRef ivf_format(const uint8_t *d, size_t n, int *n
+ static int clip(const char *path, int sw)
+ {
+     NSString *P = @(path); int hevc = [P hasSuffix:@".265"], ivf = [P hasSuffix:@".ivf"]; got = [NSMutableArray array]; errs = 0;
++<<<<<<< Updated upstream
++=======
++    {   /* two bytes a sample in the reference: 10-bit (framemd5: "#dimensions 0: WxH", then lines with the frame's size) */
++        int w = 0, h = 0; long size = 0;
++        for (NSString *l in [M componentsSeparatedByString:@"\n"]) {
++            if ([l hasPrefix:@"#dimensions 0: "]) sscanf(l.UTF8String + 15, "%dx%d", &w, &h);
++            else if (l.length && ![l hasPrefix:@"#"]) { size = [[l componentsSeparatedByString:@","][4] integerValue]; break; }
++        }
++        ten = w && size > 2L * w * h;
++    }
++>>>>>>> Stashed changes
+     NSData *D = [NSData dataWithContentsOfFile:P]; NSString *M = [NSString stringWithContentsOfFile:[[P stringByDeletingPathExtension] stringByAppendingString:@".md5"] encoding:4 error:0];
+     if (!D || !M) { printf("%s: cannot read\n", path); return 1; }
+     /* 10 bits from the .md5 itself: FFmpeg's frame size is w*h*3 for 4:2:0 at 10 bits (av1_globalmotion has no "10" in its name) */
+@@ -78,8 +89,12 @@ static int clip(const char *path, int sw)
+     OSStatus s = ivf ? ((fd = ivf_format(D.bytes, D.length, &nfr)) ? 0 : -1) : hevc ? CMVideoFormatDescriptionCreateFromHEVCParameterSets(0, 3, ps, pn, 4, 0, &fd) : CMVideoFormatDescriptionCreateFromH264ParameterSets(0, 2, ps, pn, 4, &fd);
+     if (s) { printf("%s: format description %d: FAIL\n", path, (int)s); return 1; }
+     VTDecompressionSessionRef v = NULL; VTDecompressionOutputCallbackRecord r = { cb, 0 };
++<<<<<<< Updated upstream
+     NSDictionary *spec = sw == 1 ? @{ (id)kVTVideoDecoderSpecification_EnableHardwareAcceleratedVideoDecoder: @NO }
+                        : sw == 2 ? @{} : @{ (id)kVTVideoDecoderSpecification_RequireHardwareAcceleratedVideoDecoder: @YES };
++=======
++    NSDictionary *spec = sw == 2 ? @{} : sw ? @{ (id)kVTVideoDecoderSpecification_EnableHardwareAcceleratedVideoDecoder: @NO } : @{ (id)kVTVideoDecoderSpecification_RequireHardwareAcceleratedVideoDecoder: @YES };
++>>>>>>> Stashed changes
+     s = VTDecompressionSessionCreate(0, fd, (__bridge CFDictionaryRef)spec, (__bridge CFDictionaryRef)@{ (id)kCVPixelBufferPixelFormatTypeKey: @(ten ? kCVPixelFormatType_420YpCbCr10BiPlanarVideoRange : kCVPixelFormatType_420YpCbCr8BiPlanarVideoRange) }, &r, &v);
+     if (s) { printf("%s: session %d%s: FAIL\n", path, (int)s, s == -12906 ? " (no hardware decoder offered)" : ""); return 1; }
+     CFTypeRef hw = NULL; VTSessionCopyProperty(v, kVTDecompressionPropertyKey_UsingHardwareAcceleratedVideoDecoder, 0, &hw);
+@@ -113,13 +128,21 @@ static int clip(const char *path, int sw)
+ int main(int c, char **a)
+ {
+     setvbuf(stdout, 0, _IOLBF, 0); int sw = 0, f = 0, i = 1;
++<<<<<<< Updated upstream
+     VTRegisterSupplementalVideoDecoderIfAvailable('vp09');   /* VideoToolbox offers no VP9 decoder until a process asks, as browsers do */
++=======
++    VTRegisterSupplementalVideoDecoderIfAvailable('vp09');   /* VideoToolbox hides VP9 (-12906) from a process that has not asked for it */
++>>>>>>> Stashed changes
+     const char *p = getenv("NVGVIDEO_PLUGIN");          /* register our decoder in this process */
+     if (p) { void *h = dlopen(p, RTLD_NOW); OSStatus (*r)(void) = h ? dlsym(h, "NVGVideoDecoder_Register") : NULL; int e = r ? r() : -1;
+              printf("plugin: register %d%s%s, hardware H.264 %d HEVC %d AV1 %d VP9 %d\n", e, r ? "" : " ", r ? "" : dlerror(), VTIsHardwareDecodeSupported('avc1'), VTIsHardwareDecodeSupported('hvc1'), VTIsHardwareDecodeSupported('av01'), VTIsHardwareDecodeSupported('vp09')); }
+     for (; i < c && a[i][0] == '-'; i++) {
+         if (!strcmp(a[i], "--sw")) sw = 1;
++<<<<<<< Updated upstream
+         else if (!strcmp(a[i], "--any")) sw = 2;     /* as most apps: no decoder specification, VideoToolbox picks by VTRating */
++=======
++        else if (!strcmp(a[i], "--any")) sw = 2;   /* no requirement, as most apps: VideoToolbox chooses */
++>>>>>>> Stashed changes
+         else if (!strcmp(a[i], "--metal")) {   /* as an app: the Metal devices first; NVGMetal registers the decoder on a queue */
+             NSArray *d = MTLCopyAllDevices(); int k = 0;
+             while (k++ < 200 && !VTIsHardwareDecodeSupported('avc1')) usleep(10000);
+diff --git a/metal/video/vtplugin/NVGVideoDecoder.c b/metal/video/vtplugin/NVGVideoDecoder.c
+index 930b02810..8143f1a32 100644
+--- a/metal/video/vtplugin/NVGVideoDecoder.c
++++ b/metal/video/vtplugin/NVGVideoDecoder.c
+@@ -306,9 +306,13 @@ OSStatus NVGVideoDecoder_Register(void)
+     static unsigned done;                                   /* codecs registered; a second call adds nothing */
+     OSStatus e = NVG_VT_OK;
+     pthread_mutex_lock(&m);
++<<<<<<< Updated upstream
+     /* VTRating 400, as Apple's hardware decoders (census plugins.json); at 100 VideoToolbox took its H.264 software decoder (200)
+      * whenever an app did not require hardware (K1 12-dic: HEVC, AV1 and VP9 came here, H.264 did not). */
+     CFNumberRef rating = num(400);
++=======
++    CFNumberRef rating = num(400);       /* what Apple's hardware decoders declare; its software H.264 has 200 and won over 100 (K1 12-dic) */
++>>>>>>> Stashed changes
+     for (; !e && done < sizeof c / sizeof *c; done += !e) {
+         const void *k[] = { CFSTR("CMClassImplementationID"), CFSTR("CMClassImplementationName"), CFSTR("VTIsHardwareAccelerated"), CFSTR("VTRating") };
+         const void *v[] = { c[done].id, CFSTR("NVGVideo H.264/HEVC/AV1/VP9 (Vulkan Video)"), kCFBooleanTrue, rating };

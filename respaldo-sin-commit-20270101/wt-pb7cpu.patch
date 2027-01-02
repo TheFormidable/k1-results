@@ -1,0 +1,76 @@
+# base fe3dbed66845655dfc1839d06d0ca39e09902365
+diff --git a/metal/shader/ws_pipelines.c b/metal/shader/ws_pipelines.c
+index a8fd613a5..fdbad9bc0 100644
+--- a/metal/shader/ws_pipelines.c
++++ b/metal/shader/ws_pipelines.c
+@@ -3,7 +3,7 @@
+  * through the same plan NVGMetal runs before it calls the driver (nvg_shader_compute_plan / nvg_shader_render_plan:
+  * AIR -> NVVM -> GLVC with the state keys -> NVIDIA's compiler -> NVuc -> the measured S3 state of the bundle's
+  * layouts), then the S3 blob each would be (nvg_s3_blob_build, nvg_s3_blob_build_graphics_state: what
+- * nvg_s3_pipeline hands the driver). Linux, the unmodified 620.70.06 libraries, no GPU.
++ * nvg_s3_pipeline hands the driver). Linux, the unmodified 620.85.02 libraries, no GPU.
+  * Driven by ws_pipelines.py, which picks the function constants, the render states and the vertex/fragment pairs.
+  *
+  * usage:
+@@ -148,16 +148,16 @@ static int run(int argc, char **argv)
+         setenv("NVG_OFFLINE_COMPILE", "1", 1);
+         void *f = dlopen(argv[2], RTLD_NOW | RTLD_LOCAL);
+         void *(*vs)(const char *, const char *) = f ? (void *(*)(const char *, const char *))dlsym(f, "nvg_backend_vendor_symbol_v1") : NULL;
+-        if (vs) { lookup = vs("libnvidia-glvkspirv.so.620.70.06", "__nvvm_p9Q27wN5qg");
+-                  getif = vs("libnvidia-gpucomp.so.620.70.06", "nvGetCompilerInterface"); }
++        if (vs) { lookup = vs("libnvidia-glvkspirv.so.620.85.02", "__nvvm_p9Q27wN5qg");
++                  getif = vs("libnvidia-gpucomp.so.620.85.02", "nvGetCompilerInterface"); }
+         if (!lookup || !getif) {
+             const char *(*err)(void) = f ? (const char *(*)(void))dlsym(f, "nvg_backend_error_v1") : NULL;
+             fprintf(stderr, "facade: %s\n", !f ? dlerror() : err ? err() : "no vendor symbols"); return 2;
+         }
+     } else {
+-        snprintf(p, sizeof p, "%s/libnvidia-gpucomp.so.620.70.06", argv[2]);
++        snprintf(p, sizeof p, "%s/libnvidia-gpucomp.so.620.85.02", argv[2]);
+         void *gc = dlopen(p, RTLD_NOW | RTLD_LOCAL);
+-        snprintf(p, sizeof p, "%s/libnvidia-glvkspirv.so.620.70.06", argv[2]);
++        snprintf(p, sizeof p, "%s/libnvidia-glvkspirv.so.620.85.02", argv[2]);
+         void *gv = dlopen(p, RTLD_NOW | RTLD_LOCAL);
+         if (!gc || !gv) { fprintf(stderr, "dlopen: %s\n", dlerror()); return 2; }
+         lookup = dlsym(gv, "__nvvm_p9Q27wN5qg"); getif = dlsym(gc, "nvGetCompilerInterface");
+@@ -184,8 +184,11 @@ static int run(int argc, char **argv)
+         if (!strcmp(f[0], "K")) {
+             size_t an = 0; uint8_t *air = slurp(f[2], &an);
+             if (!air) { printf("%s\tFAIL\tinput\tread %s\n", f[1], f[2]); fflush(stdout); continue; }
+-            const char *a[2]; int na = fc_args(f[4], a);
++            const char *a[4]; int na = fc_args(f[4], a);
++            /* LOCAL PB7: the runtime's variant (NVGMTLResources build_variant): local size and threadgroup lengths */
++            if (getenv("WS_TG")) { a[na++] = "--tg-len"; a[na++] = getenv("WS_TG"); }
+             struct nvg_shader_fn fn = { air, an, f[3], { 0, 0, 0 }, na, a };
++            if (getenv("WS_LOCAL")) sscanf(getenv("WS_LOCAL"), "%u,%u,%u", &fn.local[0], &fn.local[1], &fn.local[2]);
+             struct nvg_shader_stage k; uint8_t st[NVG_S3_STATE_SIZE]; int has = 0;
+             v = nvg_shader_compute_plan(s, &fn, &k, st, &has, &err);
+             if (v) {
+@@ -202,6 +205,7 @@ static int run(int argc, char **argv)
+                 else if (br) printf("%s\tFAIL\tblob\tnvg_s3_blob_build %d%s\n", f[1], br, has ? "" : " (no measured state)");
+                 else printf("%s\tOK\tnvuc %zu blob %zu local %u,%u,%u tg %u use 0x%x\n", f[1], k.nvuc_len, bn, k.info.local[0],
+                             k.info.local[1], k.info.local[2], k.info.shared_bytes, k.use);
++                if (getenv("S3DBG_NVUC")) put_stage(getenv("S3DBG_NVUC"), f[1], "kernel", &k);   /* LOCAL PB7 */
+                 if (br && dump) put_stage(dump, f[1], "kernel", &k);
+                 nvg_shader_stage_free(&k);
+             }
+diff --git a/research/nvvm_graphics/air2nvvm/air2nvvm.cpp b/research/nvvm_graphics/air2nvvm/air2nvvm.cpp
+index f73975c05..560305505 100644
+--- a/research/nvvm_graphics/air2nvvm/air2nvvm.cpp
++++ b/research/nvvm_graphics/air2nvvm/air2nvvm.cpp
+@@ -5871,7 +5871,14 @@ static int run(int argc, const char *const *argv, Io *io) {
+     std::string verr; raw_string_ostream vos(verr);
+     if (verifyModule(M, &vos)) fail("legalization", "verifier: " + vos.str().substr(0, 400));
+ 
+-    if (io) { raw_string_ostream bs(io->bc); WriteBitcodeToFile(M, bs); }
++    std::unique_ptr<Module> localLL;   // LOCAL PB7 BISECT (not to commit): the translated module's text, edited by hand
++    if (const char *ll = getenv("A2N_LOCAL_LL"); ll && StructType::getTypeByName(M.getContext(), "struct.MPSNDArrayConvolution2DParams")) {
++      SMDiagnostic err; localLL = parseIRFile(ll, err, M.getContext());
++      if (!localLL) fail("stage", "A2N_LOCAL_LL: " + err.getMessage().str());
++      std::string verr2; raw_string_ostream vos2(verr2);
++      if (verifyModule(*localLL, &vos2)) fail("legalization", "A2N_LOCAL_LL verifier: " + vos2.str().substr(0, 400));
++    }
++    if (io) { raw_string_ostream bs(io->bc); WriteBitcodeToFile(localLL ? *localLL : M, bs); }
+     if (!out.empty() && out != "-") {
+       std::error_code ec; raw_fd_ostream os(out, ec);
+       if (ec) fail("stage", "cannot write " + out);
